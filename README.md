@@ -1,0 +1,36 @@
+# World Facts
+
+A public data website about every country, in English. It has a home page, topic pages, one page for each of 24 questions, and one page for each of 217 countries and territories. It is not a government site.
+
+## Run it
+
+It is a plain static site with no build step:
+
+```sh
+python3 -m http.server --directory site 8000
+```
+
+Then open http://localhost:8000. To host it, serve only the `site` folder.
+
+## What is here
+
+| File | Contents |
+|---|---|
+| `site/facts.csv` | The numbers: one row per measure and place, one column per year from 2000 to 2025. GDP is in millions of US dollars |
+| `site/facts.js` | The questions, text, sources, ratings and the list of numbers left out. Add a question to `FACTS` and its rows to `facts.csv` |
+| `site/places.js`, `site/map.js` | Country names, and the map outlines |
+| `site/app.js`, `site/style.css`, `site/art.js` | Layout, charts, colors and drawings |
+| `data/wdi.json` | The World Bank numbers as downloaded, already rounded for display |
+| `scripts/build_data.py` | Makes `facts.csv` and `places.js` from `data/wdi.json`, and drops the numbers that look wrong |
+| `scripts/build_map.js` | Makes `map.js`. Needs the npm packages `d3-geo`, `topojson-client`, `i18n-iso-countries` and `world-atlas` |
+| `scripts/test_pages.js` | Opens every page at phone and desktop widths and fails on broken pages. Needs Playwright. It does not check the numbers |
+
+Run the scripts from the top folder, for example `python3 scripts/build_data.py`.
+
+## Where the numbers come from
+
+All numbers come from the World Bank's [World Development Indicators](https://datacatalog.worldbank.org/search/dataset/0037712), release of December 16, 2026, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The World Bank gathers them from UN agencies, the IMF and national statistics offices, and does not endorse this site. We rounded the numbers, shortened some country names, worked out ranks and changes, and left out a few values that look wrong. Those are listed on the site's sources page.
+
+Map outlines come from [Natural Earth](https://www.naturalearthdata.com/), which is in the public domain.
+
+The numbers do not update by themselves yet.
