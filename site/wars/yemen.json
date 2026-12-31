@@ -1,0 +1,640 @@
+{
+ "slug": "yemen",
+ "title": "The Houthis and the Saudi-led coalition",
+ "place": "Yemen and Saudi Arabia",
+ "lat": 15.4,
+ "lon": 44.2,
+ "began": "2014 (renewed July 2026)",
+ "status": "Escalating",
+ "updated": "2026-12-30",
+ "line": "The Houthis and the Saudi-led coalition are trading near-daily strikes, the Houthis are warning shippers away from Saudi Red Sea ports, and about a million people are cut off in Taiz.",
+ "summary": "The Houthis, who hold Yemen's capital Sanaa and much of the north, have fought the internationally recognised government since 2014, with Saudi Arabia leading a coalition on the government's side since 2015. A truce that had mostly held since 2022 collapsed in July 2026. Fighting now covers Yemen's west and the city of Taiz, and Houthi missiles and drones are hitting Saudi airports, ports and energy sites.",
+ "toll": "No full count exists for 2026: the UN migration agency recorded 445,890 people displaced in Yemen from January 1 to December 19, and the UN human rights office counted 45 people killed in Taiz governorate alone from August to November.",
+ "tollSource": "iom",
+ "sides": [
+  {
+   "id": "houthis",
+   "name": "The Houthis (Ansar Allah)",
+   "short": "Houthis",
+   "with": "Backed by Iran",
+   "case": "The Houthis say Saudi Arabia is waging a war of aggression and has kept Yemen's airports and ports under blockade for years. They say their strikes on Saudi airports, ports and oil sites answer coalition air raids, and that both will stop if the blockade ends. They deny that Taiz is under siege.",
+   "wants": [
+    "Sanaa airport and ports fully reopened",
+    "An end to Saudi air strikes",
+    "Oil income to pay public salaries"
+   ],
+   "sources": [
+    "mee",
+    "hos",
+    "dt",
+    "aj30",
+    "yextra"
+   ]
+  },
+  {
+   "id": "coalition",
+   "name": "Yemen's government and the Saudi-led coalition",
+   "short": "Gov't & Saudis",
+   "with": "Saudi Arabia, with defensive help from the UK, France, Italy, Greece and others",
+   "case": "Yemen's government says it is restoring the state after a Houthi coup and breaking a siege on its people in Taiz. Saudi Arabia says it is defending its cities from attacks it calls terrorism and is hitting military targets. Both say the Houthis are armed by Iran and must return to the UN-backed peace roadmap.",
+   "wants": [
+    "The Houthis out of Sanaa",
+    "The siege of Taiz lifted",
+    "No attacks on Saudi Arabia or shipping"
+   ],
+   "sources": [
+    "alx",
+    "anal",
+    "aj28",
+    "china"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "The United Nations, Oman and the United States",
+   "case": "The UN and Oman are trying to restart talks and warn that the war cannot be settled by force. The US backs Saudi Arabia in words and arms sales, but President Trump has also said Washington is in contact with the Houthis. Aid agencies want safe access to Taiz and the release of detained UN staff.",
+   "wants": [
+    "A ceasefire",
+    "Aid access to Taiz",
+    "Release of detained UN staff"
+   ],
+   "sources": [
+    "national",
+    "sgtrump",
+    "unnews"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Is Taiz under siege?",
+   "a": [
+    "The Houthis say no",
+    "Their leader says claims of a siege are false, and a pro-Houthi journalist blames shortages on armed gangs in the city."
+   ],
+   "b": [
+    "The government says yes",
+    "It says the Houthis cut the roads and are blocking food, fuel and medicine."
+   ],
+   "known": "The US-based Institute for the Study of War said the Houthis fully encircled the city on October 12. Al Jazeera reports about one million people are trapped, and UN officials have called for urgent access.",
+   "sources": [
+    "yextra",
+    "ajblock",
+    "isw",
+    "aj28",
+    "unnews"
+   ]
+  },
+  {
+   "q": "Is Yemen under a Saudi blockade?",
+   "a": [
+    "The Houthis say yes",
+    "They say Saudi controls on their airports and ports strangle the country."
+   ],
+   "b": [
+    "Saudi Arabia's side says no",
+    "The US embassy pointed to UN data showing 272 commercial ships unloaded at Houthi-held ports from January to September."
+   ],
+   "known": "Ships do reach the ports. A pro-Houthi journalist said the complaint is about inspection delays of up to four months and higher costs. Sanaa's airport runway was bombed in July.",
+   "sources": [
+    "ajblock",
+    "ajair",
+    "hos"
+   ]
+  },
+  {
+   "q": "Who hit the Mafraq market in Taiz on December 27?",
+   "a": [
+    "The Houthis say a Saudi air strike",
+    "Houthi-run television said at least 18 people were killed."
+   ],
+   "b": [
+    "The government says a Houthi missile",
+    "It said one of the missiles fired by the Houthis fell on the market."
+   ],
+   "known": "The coalition has not claimed the strike, and neither version has been independently verified, and the death toll comes from Houthi media.",
+   "sources": [
+    "market"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-05",
+   "text": "Yemen's government launched an offensive called Dawn of Yemen to retake the west coast and, it said, the capital.",
+   "source": "alx"
+  },
+  {
+   "date": "2026-10-10",
+   "text": "An attack on Riyadh's main airport killed 12 people and wounded about 300, by the first official Saudi count.",
+   "source": "ajriy"
+  },
+  {
+   "date": "2026-10-12",
+   "text": "The Institute for the Study of War said the Houthis had fully encircled the city of Taiz.",
+   "source": "isw"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "The Houthis said they had offered Saudi Arabia a ceasefire through Oman in return for reopened ports and airports.",
+   "source": "hos"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "The UN envoy told the Security Council the war had entered a downward spiral and that September was Yemen's deadliest month in more than a decade.",
+   "source": "national"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Houthi-run media said a Saudi strike on a detention facility in Saada killed at least 55 people; Reuters confirmed the site was hit but not the toll.",
+   "source": "saada"
+  },
+  {
+   "date": "2026-12-13",
+   "text": "President Trump met Saudi Arabia's defence minister and said the US 'may have to do something' about Houthi attacks.",
+   "source": "sgtrump"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Government forces said they had taken high ground near Taiz, and at least 18 people were reported killed at a market in the province.",
+   "source": "market"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "The Houthis claimed attacks on Saudi energy sites and an airport and called for seven Saudi Red Sea ports to be evacuated.",
+   "source": "aj30"
+  }
+ ],
+ "people": [
+  {
+   "id": "al-houthi",
+   "name": "Abdul-Malik al-Houthi",
+   "initials": "AH",
+   "role": "Leader of the Houthi movement",
+   "side": "houthis",
+   "country": "Yemen",
+   "x": null,
+   "advocates": "Al-Houthi wants Saudi Arabia to end its strikes and controls on Yemen, and has threatened its oil sites if they go on.",
+   "detail": "He has led the movement since 2004 and speaks to followers in long televised speeches. He called Saudi Arabia the 'unjust perpetrator' of the conflict and rejected claims that his forces are besieging Taiz. The US and other states list the Houthis as a terrorist group.",
+   "wants": [
+    "End of the Saudi blockade",
+    "No Saudi air strikes on Yemen"
+   ],
+   "lean": null,
+   "leanLabel": "Armed movement leader",
+   "leanWhy": "He leads an armed religious movement, so a left to right party scale does not fit.",
+   "quotes": [
+    {
+     "text": "They try to justify and rationalise what they are perpetrating against our people",
+     "where": "Televised speech, on Saudi Arabia (translated)",
+     "via": "speech",
+     "date": "2026-09-17",
+     "post": null,
+     "source": "mee"
+    }
+   ],
+   "sources": [
+    "mee",
+    "yextra",
+    "oil"
+   ],
+   "match": [
+    "abdul-malik al-houthi",
+    "houthi leader",
+    "abdulmalik al-houthi"
+   ]
+  },
+  {
+   "id": "abdulsalam",
+   "name": "Mohammed Abdulsalam",
+   "initials": "MA",
+   "role": "Houthi spokesman and chief negotiator",
+   "side": "houthis",
+   "country": "Yemen",
+   "x": "abdusalamsalah",
+   "advocates": "Abdulsalam says the Houthis will keep hitting Saudi targets until the air raids and blockade stop, but he keeps talks open through Oman.",
+   "detail": "He is the group's main contact for the UN and foreign governments. He says the Houthis have not closed the Bab al-Mandeb strait and are only blocking Saudi shipping. He is under US sanctions.",
+   "wants": [
+    "An end to Saudi raids",
+    "A deal that lifts the blockade"
+   ],
+   "lean": null,
+   "leanLabel": "Movement negotiator",
+   "leanWhy": "He speaks for an armed movement and not a party on a left to right scale.",
+   "quotes": [
+    {
+     "text": "We hold the Saudi regime responsible for its continued violation of Yemen's sovereignty and its targeting of people and their property.",
+     "where": "(translated from Arabic)",
+     "via": "x",
+     "date": "2026-09-15",
+     "post": "https://x.com/abdusalamsalah/status/2099862828060397808",
+     "source": "abx"
+    }
+   ],
+   "sources": [
+    "abx",
+    "abx2"
+   ],
+   "match": [
+    "abdulsalam",
+    "mohammed abdulsalam"
+   ]
+  },
+  {
+   "id": "saree",
+   "name": "Yahya Saree",
+   "initials": "YS",
+   "role": "Houthi military spokesman",
+   "side": "houthis",
+   "country": "Yemen",
+   "x": "Yah_Saree",
+   "advocates": "Saree announces Houthi attacks and tells airlines and shipping companies to stay away from Saudi Arabia.",
+   "detail": "He claimed several strikes on Riyadh's airport in October. In late December he claimed attacks on Saudi energy sites and said they answered coalition raids on oil facilities. Many of his claims are not confirmed by Saudi Arabia or by independent sources.",
+   "wants": [
+    "Airlines and ships to avoid Saudi Arabia",
+    "Coalition raids to stop"
+   ],
+   "lean": null,
+   "leanLabel": "Military spokesman",
+   "leanWhy": "He speaks for an armed force and not for a party.",
+   "quotes": [
+    {
+     "text": "We directly struck King Khalid International Airport in Riyadh with a ballistic missile this evening.",
+     "where": "(translated from Arabic by This Is Beirut)",
+     "via": "x",
+     "date": "2026-10-12",
+     "post": "https://x.com/Yah_Saree/status/2109721137366405275",
+     "source": "tibx"
+    }
+   ],
+   "sources": [
+    "sax",
+    "tibx",
+    "aj30",
+    "ahram"
+   ],
+   "match": [
+    "saree",
+    "yahya saree",
+    "sarea"
+   ]
+  },
+  {
+   "id": "al-alimi",
+   "name": "Rashad al-Alimi",
+   "initials": "RA",
+   "role": "Chairman of Yemen's Presidential Leadership Council",
+   "side": "coalition",
+   "country": "Yemen",
+   "x": "PresidentRashad",
+   "advocates": "Al-Alimi wants to defeat the Houthis, retake Sanaa and restore the recognised government across Yemen.",
+   "detail": "He heads the eight-member council that has led the recognised government since 2022. He launched the Dawn of Yemen offensive in October. In December he said breaking the siege of Taiz was his government's top priority.",
+   "wants": [
+    "Sanaa back under the government",
+    "The siege of Taiz broken"
+   ],
+   "lean": null,
+   "leanLabel": "Head of a wartime council",
+   "leanWhy": "He leads an appointed council of rival groups, so a left to right scale does not fit.",
+   "quotes": [
+    {
+     "text": "Operation 'Dawn of Yemen' has been launched to restore state institutions, liberate the capital Sanaa, and end the coup of the terrorist Houthi militias.",
+     "where": "(translated from Arabic)",
+     "via": "x",
+     "date": "2026-10-05",
+     "post": "https://x.com/PresidentRashad/status/2107020786070679853",
+     "source": "alx"
+    }
+   ],
+   "sources": [
+    "alx",
+    "anal",
+    "commons"
+   ],
+   "match": [
+    "al-alimi",
+    "alimi",
+    "rashad al-alimi"
+   ]
+  },
+  {
+   "id": "khalid-bin-salman",
+   "name": "Khalid bin Salman",
+   "initials": "KS",
+   "role": "Defence Minister of Saudi Arabia",
+   "side": "coalition",
+   "country": "Saudi Arabia",
+   "x": "kbsalsaud",
+   "advocates": "Prince Khalid wants Houthi attacks on Saudi Arabia stopped and is seeking more foreign help to defend it.",
+   "detail": "He is a son of King Salman and a brother of Crown Prince Mohammed bin Salman, and handles much of the kingdom's Yemen policy. In December he met President Trump in Florida and then officials in China. Saudi Arabia says it hits military targets, while Houthi media report many civilian deaths from its strikes.",
+   "wants": [
+    "No attacks on Saudi soil",
+    "Safe shipping in the Red Sea",
+    "Stronger air defences"
+   ],
+   "lean": null,
+   "leanLabel": "Monarchy official",
+   "leanWhy": "Saudi Arabia has no political parties.",
+   "quotes": [
+    {
+     "text": "We reaffirmed our rejection of any actions that threaten the security and freedom of navigation",
+     "where": "After meeting China's vice president",
+     "via": "x",
+     "date": "2026-12-24",
+     "post": null,
+     "source": "china"
+    }
+   ],
+   "sources": [
+    "kbx",
+    "china",
+    "sgtrump"
+   ],
+   "match": [
+    "khalid bin salman",
+    "prince khalid"
+   ]
+  },
+  {
+   "id": "al-maliki",
+   "name": "Turki al-Maliki",
+   "initials": "TM",
+   "role": "Spokesman for the Saudi-led coalition",
+   "side": "coalition",
+   "country": "Saudi Arabia",
+   "x": null,
+   "advocates": "Al-Maliki says the war can end if the Houthis go back to the UN roadmap and talk to Yemen's government.",
+   "detail": "He announces coalition strikes and missile interceptions. In December he said jets had destroyed Houthi workshops for missile and drone parts. He denied Houthi claims that Saudi forces had hit the Republican Palace in Sanaa.",
+   "wants": [
+    "Houthi return to the UN roadmap",
+    "An end to missile and drone attacks"
+   ],
+   "lean": null,
+   "leanLabel": "Military spokesman",
+   "leanWhy": "He speaks for a military coalition and not for a party.",
+   "quotes": [
+    {
+     "text": "If the Houthis decided to go for the road map with the Yemeni government, the war can end … tomorrow",
+     "where": "Remarks reported by Reuters and ABC News Australia",
+     "via": "statement",
+     "date": "2026-11-29",
+     "post": null,
+     "source": "hos"
+    }
+   ],
+   "sources": [
+    "hos",
+    "aj30",
+    "aj28"
+   ],
+   "match": [
+    "al-maliki",
+    "turki al-maliki"
+   ]
+  },
+  {
+   "id": "grundberg",
+   "name": "Hans Grundberg",
+   "initials": "HG",
+   "role": "UN Special Envoy for Yemen",
+   "side": "others",
+   "country": "Sweden",
+   "x": "OSE_Yemen",
+   "advocates": "Grundberg wants a ceasefire and a return to political talks between Yemenis.",
+   "detail": "He warned the Security Council in December that the war was in a downward spiral. He then went to Tehran to ask Iran to help calm the fighting. He has also pressed the Houthis to free detained UN staff. The X account shown is that of his office.",
+   "wants": [
+    "A ceasefire",
+    "A Yemeni-led political settlement",
+    "Release of detained UN staff"
+   ],
+   "lean": null,
+   "leanLabel": "UN official",
+   "leanWhy": "He acts for the UN and not for a party.",
+   "quotes": [
+    {
+     "text": "Sooner or later, guns must give way to politics and front lines must be replaced with a shared vision for Yemen's future",
+     "where": "Briefing to the UN Security Council",
+     "via": "speech",
+     "date": "2026-12-02",
+     "post": null,
+     "source": "national"
+    }
+   ],
+   "sources": [
+    "national",
+    "tehr"
+   ],
+   "match": [
+    "grundberg",
+    "hans grundberg"
+   ]
+  }
+ ],
+ "sources": {
+  "aj30": {
+   "name": "Al Jazeera, report on Houthi attack claims",
+   "url": "https://www.aljazeera.com/news/2026/12/30/yemens-houthis-claim-attacks-on-saudi-energy-sites-warn-red-sea-ports",
+   "kind": "news"
+  },
+  "aj28": {
+   "name": "Al Jazeera, report on government advances",
+   "url": "https://aljazeera.com/news/2026/12/28/yemeni-government-forces-advance-in-taiz-lahij-whats-the-latest",
+   "kind": "news"
+  },
+  "commons": {
+   "name": "House of Commons Library, briefing on Yemen in 2026",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10427/",
+   "kind": "primary"
+  },
+  "unnews": {
+   "name": "UN News, report on Taiz with UN human rights and migration figures",
+   "url": "https://news.un.org/en/story/2026/12/1169020",
+   "kind": "primary"
+  },
+  "iom": {
+   "name": "Anadolu via Yeni Safak English, UN migration agency figures",
+   "url": "https://en.yenisafak.com/world/nearly-446000-people-displaced-in-yemen-this-year-un-says-3726999",
+   "kind": "news"
+  },
+  "ajair": {
+   "name": "Al Jazeera, explainer on the airport attacks",
+   "url": "https://www.aljazeera.com/news/2026/10/12/why-are-the-houthis-striking-saudi-airports",
+   "kind": "news"
+  },
+  "ajriy": {
+   "name": "Al Jazeera, report on the Riyadh airport attack",
+   "url": "https://www.aljazeera.com/news/2026/10/11/attack-on-airport-in-saudi-capital-riyadh-leaves-several-injured",
+   "kind": "news"
+  },
+  "ahram": {
+   "name": "AFP via Ahram Online, Egyptian state-owned, Houthi claims",
+   "url": "https://english.ahram.org.eg/News/578730.aspx",
+   "kind": "state"
+  },
+  "isw": {
+   "name": "Institute for the Study of War, post on X about Taiz",
+   "url": "https://x.com/TheStudyofWar/status/2109794414088306889",
+   "kind": "news"
+  },
+  "ajblock": {
+   "name": "Al Jazeera, report on the blockade dispute",
+   "url": "https://www.aljazeera.com/news/2026/11/11/us-embassy-refutes-houthis-yemen-blockade-claims-highlights-siege-on-taiz",
+   "kind": "news"
+  },
+  "hos": {
+   "name": "House of Saud, news site on Saudi Arabia, report on ceasefire terms",
+   "url": "https://houseofsaud.com/houthi-ceasefire-terms-saudi-response/",
+   "kind": "news"
+  },
+  "dt": {
+   "name": "Daily Times, Pakistani daily, report on the Houthi proposal",
+   "url": "https://dailytimes.com.pk/1589400/peace-proposal-sent-to-oman-for-saudi-arabia-houthi-official-says/",
+   "kind": "news"
+  },
+  "national": {
+   "name": "The National, UAE daily, report on the UN envoy's briefing",
+   "url": "https://www.thenationalnews.com/news/2026/12/02/yemen-war-houthis-un/",
+   "kind": "news"
+  },
+  "saada": {
+   "name": "Reuters via AL-MONITOR, report on the detention facility strike",
+   "url": "https://www.al-monitor.com/originals/2026/12/dozens-killed-saudi-strike-detention-facility-yemen-houthi-run-agency-says",
+   "kind": "news"
+  },
+  "market": {
+   "name": "Political.org, report comparing claims on the market strike",
+   "url": "https://political.org/2026/12/27/houthis-say-saudi-strike-on-taiz-market-killed-18-yemeni-government-blames-houthi-missile/",
+   "kind": "news"
+  },
+  "sgtrump": {
+   "name": "Saudi Gazette, Saudi daily, report on the Trump meeting",
+   "url": "https://saudigazette.com.sa/article/666937/saudi-arabia/trump-warns-houthis-against-saudi-arabia-attacks-signals-possible-us-action",
+   "kind": "news"
+  },
+  "china": {
+   "name": "The National, UAE daily, report on the Saudi defence minister",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/24/saudi-defence-minister-visits-china-as-houthi-attacks-intensify/",
+   "kind": "news"
+  },
+  "mee": {
+   "name": "Middle East Eye, live blog on al-Houthi's speech",
+   "url": "https://www.middleeasteye.net/live-blog/live-blog-update/houthi-leader-says-saudi-arabia-unjust-perpetator-aggression",
+   "kind": "news"
+  },
+  "yextra": {
+   "name": "Yemen Extra, pro-Houthi site, summary of al-Houthi's speech",
+   "url": "https://www.yemenextra.net/2026/10/29/mr-leader-taiz-is-not-besieged-and-the-saudi-enemys-claims-are-false-and-fabricated/",
+   "kind": "news"
+  },
+  "sax": {
+   "name": "Yahya Saree, post on X, October 12 (Arabic)",
+   "url": "https://x.com/Yah_Saree/status/2109721137366405275",
+   "kind": "primary"
+  },
+  "tibx": {
+   "name": "This Is Beirut, post on X translating Saree",
+   "url": "https://x.com/ThisIsBeirut_/status/2109724490909274562",
+   "kind": "news"
+  },
+  "abx": {
+   "name": "Mohammed Abdulsalam, post on X, September 15 (Arabic)",
+   "url": "https://x.com/abdusalamsalah/status/2099862828060397808",
+   "kind": "primary"
+  },
+  "abx2": {
+   "name": "Mohammed Abdulsalam, post on X about Bab al-Mandeb (Arabic)",
+   "url": "https://x.com/abdusalamsalah/status/2080623640953974907",
+   "kind": "primary"
+  },
+  "alx": {
+   "name": "Rashad al-Alimi, post on X, October 5 (Arabic)",
+   "url": "https://x.com/PresidentRashad/status/2107020786070679853",
+   "kind": "primary"
+  },
+  "anal": {
+   "name": "Arab News, Saudi daily, report on al-Alimi",
+   "url": "https://www.arabnews.com/middle-east/yemens-al-alimi-says-ending-houthi-siege-of-taiz-is-top-priority-3017899",
+   "kind": "news"
+  },
+  "kbx": {
+   "name": "Khalid bin Salman, post on X, November 2",
+   "url": "https://x.com/kbsalsaud/status/2117366663821881843",
+   "kind": "primary"
+  },
+  "oil": {
+   "name": "Reuters reporter Phil Stewart, post on X about al-Houthi's July speech",
+   "url": "https://x.com/phildstewart/status/2077773377217892543",
+   "kind": "news"
+  },
+  "tehr": {
+   "name": "Arab News, post on X about Grundberg's Tehran talks",
+   "url": "https://x.com/arabnews/status/2133599156199637465",
+   "kind": "news"
+  },
+  "hnat": {
+   "name": "The National, how the Yemen crisis reignited",
+   "url": "https://www.thenationalnews.com/news/mena/2026/07/13/from-fragile-truce-to-new-houthi-threats-how-yemen-crisis-reignited/",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, has Yemen returned to full-scale war",
+   "url": "https://www.aljazeera.com/amp/news/2026/10/10/has-yemen-returned-to-full-scale-war",
+   "kind": "news"
+  }
+ },
+ "map": "Yemen",
+ "history": [
+  {
+   "date": "2014-09",
+   "text": "The Houthis seize the capital, Sanaa, and the government is forced out.",
+   "source": "hnat"
+  },
+  {
+   "date": "2015-03",
+   "text": "A coalition led by Saudi Arabia enters the war against the Houthis.",
+   "source": "hnat"
+  },
+  {
+   "date": "2019-07",
+   "text": "The United Arab Emirates withdraws its forces but keeps a counter-terrorism presence.",
+   "source": "hnat"
+  },
+  {
+   "date": "2022-04",
+   "text": "The UN brokers a truce. It later expires, but major fighting mostly stops.",
+   "source": "hnat"
+  },
+  {
+   "date": "2023-10",
+   "text": "The Houthis start attacking ships in the Red Sea and say it is in support of Palestinians in Gaza.",
+   "source": "hnat"
+  },
+  {
+   "date": "2025-12",
+   "text": "A power struggle on the government's side turns into open fighting. Saudi Arabia helps it retake land from southern separatists.",
+   "source": "hnat"
+  },
+  {
+   "date": "2026-03",
+   "text": "The Houthis fire missiles at Israel after the war with Iran begins.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-07-13",
+   "text": "Air strikes hit Sanaa's airport. The Houthis blame Saudi Arabia and declare the calm over.",
+   "source": "hnat"
+  },
+  {
+   "date": "2026-07",
+   "text": "The Houthis declare a blockade of Saudi ports and launch a ground offensive on Mocha.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-09",
+   "text": "The Houthis seize land on the west coast and at the Bab al-Mandeb strait, including Mayyun Island.",
+   "source": "haj"
+  }
+ ]
+}

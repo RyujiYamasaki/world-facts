@@ -1,0 +1,251 @@
+{
+ "updated": "2026-12-30",
+ "wars": [
+  {
+   "slug": "ukraine",
+   "keywords": [
+    "ukraine",
+    "ukrainian",
+    "ukrainians",
+    "kyiv",
+    "zelensky",
+    "donbas",
+    "zelenskyy"
+   ],
+   "facing": [
+    {
+     "person": "putin",
+     "quote": 0
+    },
+    {
+     "person": "drapatyi",
+     "quote": 0
+    }
+   ],
+   "label": "r"
+  },
+  {
+   "slug": "iran",
+   "keywords": [
+    "iran",
+    "iranian",
+    "iranians",
+    "tehran",
+    "hormuz"
+   ],
+   "facing": [
+    {
+     "person": "trump",
+     "quote": 0
+    },
+    {
+     "person": "rezaei",
+     "quote": 1
+    }
+   ],
+   "label": "r"
+  },
+  {
+   "slug": "gaza-lebanon",
+   "keywords": [
+    "gaza",
+    "west bank",
+    "hamas",
+    "hezbollah",
+    "lebanon",
+    "lebanese",
+    "palestinian",
+    "palestinians"
+   ],
+   "facing": [
+    {
+     "person": "eisenkot",
+     "quote": 0
+    },
+    {
+     "person": "al-hayya",
+     "quote": 0
+    }
+   ],
+   "label": "l"
+  },
+  {
+   "slug": "sudan",
+   "keywords": [
+    "sudan",
+    "sudanese",
+    "rapid support forces",
+    "darfur",
+    "khartoum"
+   ],
+   "ignore": [
+    "south sudan"
+   ],
+   "facing": [
+    {
+     "person": "burhan",
+     "quote": 0
+    },
+    {
+     "person": "hemedti",
+     "quote": 0
+    }
+   ],
+   "label": "l"
+  },
+  {
+   "slug": "yemen",
+   "keywords": [
+    "yemen",
+    "yemeni",
+    "houthi",
+    "houthis",
+    "sanaa",
+    "taiz"
+   ],
+   "facing": [
+    {
+     "person": "al-houthi",
+     "quote": 0
+    },
+    {
+     "person": "al-maliki",
+     "quote": 0
+    }
+   ],
+   "label": "r"
+  },
+  {
+   "slug": "cuba",
+   "keywords": [
+    "cuba",
+    "cuban",
+    "cubans",
+    "havana",
+    "la habana"
+   ],
+   "facing": [
+    {
+     "person": "trump",
+     "quote": 2
+    },
+    {
+     "person": "diaz-canel",
+     "quote": 1
+    }
+   ],
+   "label": "r"
+  },
+  {
+   "slug": "congo",
+   "keywords": [
+    "dr congo",
+    "drc",
+    "congolese",
+    "m23",
+    "kinshasa",
+    "goma",
+    "uvira"
+   ],
+   "facing": [
+    {
+     "person": "muyaya",
+     "quote": 0
+    },
+    {
+     "person": "kabila",
+     "quote": 0
+    }
+   ],
+   "label": "l"
+  },
+  {
+   "slug": "ethiopia",
+   "keywords": [
+    "ethiopia",
+    "ethiopian",
+    "tigray",
+    "tplf",
+    "eritrea",
+    "eritrean"
+   ],
+   "facing": [
+    {
+     "person": "gedion",
+     "quote": 0
+    },
+    {
+     "person": "yemane",
+     "quote": 1
+    }
+   ],
+   "label": "b"
+  },
+  {
+   "slug": "sahel",
+   "keywords": [
+    "mali",
+    "malian",
+    "bamako",
+    "jnim",
+    "burkina faso",
+    "sahel",
+    "azawad"
+   ],
+   "facing": [
+    {
+     "person": "diop",
+     "quote": 0
+    },
+    {
+     "person": "ag-acherif",
+     "quote": 0
+    }
+   ],
+   "label": "l"
+  },
+  {
+   "slug": "pakistan-afghanistan",
+   "keywords": [
+    "afghanistan",
+    "afghan",
+    "taliban",
+    "ttp",
+    "kabul"
+   ],
+   "facing": [
+    {
+     "person": "asif",
+     "quote": 0
+    },
+    {
+     "person": "muttaqi",
+     "quote": 1
+    }
+   ],
+   "label": "r"
+  },
+  {
+   "slug": "myanmar",
+   "keywords": [
+    "myanmar",
+    "burma",
+    "arakan army",
+    "rakhine",
+    "rohingya",
+    "kachin"
+   ],
+   "facing": [
+    {
+     "person": "min-aung-hlaing",
+     "quote": 0
+    },
+    {
+     "person": "twan-mrat-naing",
+     "quote": 0
+    }
+   ],
+   "label": "l"
+  }
+ ]
+}

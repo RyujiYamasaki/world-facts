@@ -1,0 +1,607 @@
+{
+ "slug": "myanmar",
+ "title": "Myanmar's civil war",
+ "place": "Southeast Asia",
+ "lat": 21.0,
+ "lon": 96.0,
+ "began": "February 2021",
+ "status": "Active",
+ "updated": "2026-12-30",
+ "line": "The military-backed government ended three days of regional peace meetings on December 30 without the main armed groups, while its air strikes continued.",
+ "summary": "The military seized power in February 2021 and has fought pro-democracy forces and ethnic armies since. Its former chief, Min Aung Hlaing, became president in April 2026 after an election that UN experts called a sham. The military is pressing offensives and offering talks, which the main resistance groups reject while the bombing goes on.",
+ "toll": "The monitoring group ACLED had counted at least 100,114 deaths since the 2021 coup by July 2026, and UN refugee agency figures cited in December show over 4 million people displaced inside the country.",
+ "tollSource": "asianews",
+ "sides": [
+  {
+   "id": "military",
+   "name": "Myanmar's military and government",
+   "short": "Myanmar's military",
+   "with": "China and Russia defend it at the UN",
+   "case": "The government says it is restoring order against terrorism and that armed groups should give up fighting and negotiate. Its defense minister has described current operations as steps toward peace. It says strikes target armed groups, not civilians.",
+   "wants": [
+    "Armed groups to disarm and join talks",
+    "A peace conference in February",
+    "International recognition"
+   ],
+   "sources": [
+    "crph",
+    "dvb-rakhine",
+    "mmnow",
+    "nst"
+   ]
+  },
+  {
+   "id": "resistance",
+   "name": "Resistance and ethnic armies",
+   "short": "Resistance",
+   "with": "National Unity Government, People's Defence Forces, Arakan Army, Kachin and Karen forces",
+   "case": "These groups say they are defending their people against an illegal takeover and daily air strikes. They say an offer of talks means nothing while civilians are bombed. They are separate forces with different goals, from a federal democracy to wide self-rule in their own regions.",
+   "wants": [
+    "An end to military rule",
+    "A halt to air strikes before talks",
+    "Self-rule or a federal system"
+   ],
+   "sources": [
+    "irr-aa",
+    "aj-mm",
+    "irr-kia",
+    "rfa"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "UN, ASEAN, China",
+   "case": "The UN and ASEAN call for an end to violence and for talks that include all sides. ASEAN still bars Myanmar's leaders from its top meetings. China has ties with both the government and some border armies.",
+   "wants": [
+    "A halt to violence",
+    "Inclusive talks",
+    "Compliance with the World Court ruling"
+   ],
+   "sources": [
+    "scr",
+    "mmnow",
+    "rfa"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Who was hit in the Magway school strike in November?",
+   "a": [
+    "The military says fighters",
+    "It said it struck a People's Defence Force gathering on a tip from a civilian and that no civilians were harmed."
+   ],
+   "b": [
+    "Opposition groups say civilians",
+    "They said at least 20 civilians were killed at the school."
+   ],
+   "known": "The UN human rights chief said nearly 80 people, including children, were killed in a few days of strikes on a school, a wedding venue and a residential area. The military's claim that no civilians were harmed has not been independently confirmed.",
+   "sources": [
+    "nst",
+    "scr"
+   ]
+  },
+  {
+   "q": "Did Myanmar commit genocide against the Rohingya?",
+   "a": [
+    "The government says no",
+    "It called the World Court ruling unfair and described the 2017 operations as counter-terrorism."
+   ],
+   "b": [
+    "Opponents say the ruling must be obeyed",
+    "The Arakan Army said it would stand for truth and justice, though it is itself accused of abuses against Rohingya."
+   ],
+   "known": "The International Court of Justice ruled 9 to 6 on November 19 that Myanmar committed genocide in 2017. The ruling is binding, but the government has not agreed to carry it out.",
+   "sources": [
+    "manila-icj",
+    "scr",
+    "bni-icj"
+   ]
+  },
+  {
+   "q": "Are the government's peace talks genuine?",
+   "a": [
+    "The government says yes",
+    "It paused offensives for Christmas and plans a national peace conference for February 5 to 9."
+   ],
+   "b": [
+    "The resistance says no",
+    "The Arakan Army said no one believes talk of peace while civilians are bombed every day."
+   ],
+   "known": "The Arakan Army and the main Kachin and Karen groups were absent from the December meetings. Air strikes reportedly killed seven civilians in Kachin State on December 26 and 27.",
+   "sources": [
+    "irr-talks",
+    "rfa",
+    "irr-aa",
+    "aj-mm"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-16",
+   "text": "Defense Minister Yar Pyae defended the military's air campaign as a step toward peace.",
+   "source": "crph"
+  },
+  {
+   "date": "2026-11-15",
+   "text": "ASEAN leaders kept their five-point peace plan and Myanmar's exclusion from top meetings, but said this could be eased step by step.",
+   "source": "scr"
+  },
+  {
+   "date": "2026-11-19",
+   "text": "The World Court ruled 9 to 6 that Myanmar committed genocide against the Rohingya in 2017.",
+   "source": "scr"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "Three days of air strikes on a wedding venue, a school and homes left more than 70 people reported dead.",
+   "source": "scr"
+  },
+  {
+   "date": "2026-12-07",
+   "text": "The UN Security Council held an open meeting on Myanmar, where China and Russia defended the military and no joint statement followed.",
+   "source": "mmnow"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "President Min Aung Hlaing urged armed groups in Rakhine to give up fighting and negotiate.",
+   "source": "dvb-rakhine"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "The Arakan Army was reported to have rejected the call, saying the military must first stop killing civilians.",
+   "source": "irr-aa"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Min Aung Hlaing announced a short Christmas halt to offensives, which the opposition government dismissed.",
+   "source": "aj-mm"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "The government opened three days of regional peace meetings without the main ethnic armies.",
+   "source": "irr-talks"
+  }
+ ],
+ "people": [
+  {
+   "id": "min-aung-hlaing",
+   "name": "Min Aung Hlaing",
+   "initials": "MH",
+   "role": "President of Myanmar and former army chief",
+   "side": "military",
+   "country": "Myanmar",
+   "x": null,
+   "advocates": "Armed groups laying down their weapons and joining talks on the government's terms.",
+   "detail": "Min Aung Hlaing led the 2021 coup and became president in April 2026. He has offered a peace conference in February while offensives continue. He also reportedly said Myanmar would not follow parts of the World Court ruling it finds inappropriate.",
+   "wants": [
+    "Disarmament of ethnic armies",
+    "A February peace conference",
+    "Acceptance of his government abroad"
+   ],
+   "lean": null,
+   "leanLabel": "Military ruler",
+   "leanWhy": "He took power in a coup and then through an election without real competition.",
+   "quotes": [
+    {
+     "text": "I urge them to abandon the armed struggle, engage in political dialogue and negotiations",
+     "where": "Rakhine State Day message (translated)",
+     "via": "statement",
+     "date": "2026-12-15",
+     "post": null,
+     "source": "dvb-rakhine"
+    },
+    {
+     "text": "May all concerned be able to celebrate the Christmas festival in peace and happiness during this period",
+     "where": "Televised speech on state media (translated)",
+     "via": "speech",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "dvb-xmas"
+    }
+   ],
+   "sources": [
+    "dvb-rakhine",
+    "dvb-xmas",
+    "aj-mm",
+    "scr"
+   ],
+   "match": [
+    "min aung hlaing"
+   ]
+  },
+  {
+   "id": "ye-win-oo",
+   "name": "Ye Win Oo",
+   "initials": "YW",
+   "role": "Commander-in-Chief of Myanmar's armed forces",
+   "side": "military",
+   "country": "Myanmar",
+   "x": null,
+   "advocates": "Continuing the military campaign, backed by conscription and tighter control of borders.",
+   "detail": "Ye Win Oo took over from Min Aung Hlaing as commander-in-chief on March 30, 2026. In early December he defended the unpopular conscription law at the military academy. In August he pressed Thailand to cut supply lines used by resistance groups.",
+   "wants": [
+    "Conscription kept in place",
+    "Rebel supply lines cut"
+   ],
+   "lean": null,
+   "leanLabel": "Military commander",
+   "leanWhy": "He is a serving officer, not a party politician.",
+   "quotes": [
+    {
+     "text": "just wars",
+     "where": "Speech at the Defence Services Academy, describing operations against armed groups (translated)",
+     "via": "speech",
+     "date": "2026-12-03",
+     "post": null,
+     "source": "irr-dsa"
+    }
+   ],
+   "sources": [
+    "irr-dsa",
+    "irr-thai",
+    "wiki-2026"
+   ],
+   "match": [
+    "ye win oo"
+   ]
+  },
+  {
+   "id": "twan-mrat-naing",
+   "name": "Twan Mrat Naing",
+   "initials": "TM",
+   "role": "Commander-in-Chief of the Arakan Army",
+   "side": "resistance",
+   "country": "Myanmar",
+   "x": null,
+   "advocates": "Taking the rest of Rakhine State and refusing talks while the military bombs civilians.",
+   "detail": "He co-founded the Arakan Army in 2009. The force now holds 14 of Rakhine's 17 townships and is fighting around Sittwe and Kyaukphyu. Rights groups and Rohingya activists accuse it of abuses, which he denies.",
+   "wants": [
+    "Control of all of Rakhine State",
+    "A halt to air strikes",
+    "Talks that reflect the front lines"
+   ],
+   "lean": null,
+   "leanLabel": "Ethnic armed leader",
+   "leanWhy": "He leads an armed movement for Rakhine self-rule, not a party on a left-right scale.",
+   "quotes": [
+    {
+     "text": "As long as the military keeps bombing civilians, it will be very difficult for us to explore the political process.",
+     "where": "Interview with The Diplomat",
+     "via": "interview",
+     "date": "2026-05-06",
+     "post": null,
+     "source": "bni-twan"
+    },
+    {
+     "text": "Negotiations shouldn't be disconnected from the ground reality",
+     "where": "Interview with The Diplomat",
+     "via": "interview",
+     "date": "2026-05-06",
+     "post": null,
+     "source": "bni-twan"
+    }
+   ],
+   "sources": [
+    "bni-twan",
+    "irr-aa",
+    "shan",
+    "irr-mah"
+   ],
+   "match": [
+    "twan mrat naing",
+    "arakan army"
+   ]
+  },
+  {
+   "id": "gun-maw",
+   "name": "Gun Maw",
+   "initials": "GM",
+   "role": "Vice chairman of the Kachin Independence Council",
+   "side": "resistance",
+   "country": "Myanmar",
+   "x": null,
+   "advocates": "Joint talks that include all resistance groups, never separate deals with the military.",
+   "detail": "Lieutenant General Gun Maw is a senior leader of the Kachin movement in the north. He says the Kachin have told the military that peace cannot come from talking to them alone. Kachin forces were absent from the December peace meetings.",
+   "wants": [
+    "All-party talks only",
+    "Cooperation with other resistance forces"
+   ],
+   "lean": null,
+   "leanLabel": "Ethnic armed leader",
+   "leanWhy": "He speaks for a Kachin armed movement, not a party on a left-right scale.",
+   "quotes": [
+    {
+     "text": "Our policy is to work together with all revolutionary groups",
+     "where": "Online address for the 65th anniversary of the Kachin Revolution (translated)",
+     "via": "speech",
+     "date": "2026-02-09",
+     "post": null,
+     "source": "irr-kia"
+    }
+   ],
+   "sources": [
+    "irr-kia",
+    "irr-talks",
+    "rfa"
+   ],
+   "match": [
+    "gun maw",
+    "kachin independence"
+   ]
+  },
+  {
+   "id": "duwa-lashi-la",
+   "name": "Duwa Lashi La",
+   "initials": "DL",
+   "role": "Acting President of the National Unity Government",
+   "side": "resistance",
+   "country": "Myanmar",
+   "x": null,
+   "advocates": "A complete end to military rule instead of a place in the military's political system.",
+   "detail": "He heads the parallel government formed by lawmakers and allies after the 2021 coup. In March 2026 he spoke against the new military-backed parliament. His government's spokesperson dismissed the Christmas pause in December as untrustworthy.",
+   "wants": [
+    "An end to military dictatorship",
+    "A federal democracy"
+   ],
+   "lean": null,
+   "leanLabel": "Opposition leader",
+   "leanWhy": "He heads a broad anti-coup alliance rather than a party with a left-right platform.",
+   "quotes": [
+    {
+     "text": "We must not view these as ordinary events, we need to think deeply and respond effectively.",
+     "where": "Speech on the new military-backed parliament (translated)",
+     "via": "speech",
+     "date": "2026-03-16",
+     "post": null,
+     "source": "mizzima"
+    }
+   ],
+   "sources": [
+    "mizzima",
+    "aj-mm"
+   ],
+   "match": [
+    "duwa lashi la",
+    "national unity government"
+   ]
+  },
+  {
+   "id": "bishop",
+   "name": "Julie Bishop",
+   "initials": "JB",
+   "role": "UN Special Envoy on Myanmar",
+   "side": "others",
+   "country": "Australia",
+   "x": null,
+   "advocates": "Protection for civilians and a full Security Council response to the World Court ruling.",
+   "detail": "Bishop briefed the Security Council on December 7 in its first open meeting on Myanmar since April 2024. The meeting ended without a joint statement. She was previously Australia's foreign minister.",
+   "wants": [
+    "Accountability for abuses",
+    "Protection of civilians",
+    "Inclusive talks"
+   ],
+   "lean": null,
+   "leanLabel": "UN envoy",
+   "leanWhy": "She serves here as a UN envoy, though she was earlier a center-right Australian politician.",
+   "quotes": [
+    {
+     "text": "The victims of genocide are counting on this council to respond comprehensively and effectively to the court's judgment.",
+     "where": "Briefing to the UN Security Council",
+     "via": "speech",
+     "date": "2026-12-07",
+     "post": null,
+     "source": "mmnow"
+    },
+    {
+     "text": "Accountability and protection are inseparable.",
+     "where": "Briefing to the UN Security Council",
+     "via": "speech",
+     "date": "2026-12-07",
+     "post": null,
+     "source": "mmnow"
+    }
+   ],
+   "sources": [
+    "mmnow",
+    "un-1207"
+   ],
+   "match": [
+    "julie bishop"
+   ]
+  }
+ ],
+ "sources": {
+  "asianews": {
+   "name": "AsiaNews, Catholic news agency, on ACLED's death count",
+   "url": "https://www.asianews.it/en/south-east-asia/myanmar/more-than-100000-killed-in-five-years-makes-myanmar-s-war-the-most-violent-after-palestine",
+   "kind": "news"
+  },
+  "scr": {
+   "name": "Security Council Report, independent UN monitor, December briefing",
+   "url": "https://www.securitycouncilreport.org/monthly-forecast/2026-12/myanmar-5.php",
+   "kind": "news"
+  },
+  "aj-mm": {
+   "name": "Al Jazeera, report on the Christmas pause",
+   "url": "https://www.aljazeera.com/news/2026/12/23/myanmar-to-pause-offensives-over-christmas-as-air-strikes-continue",
+   "kind": "news"
+  },
+  "nst": {
+   "name": "Reuters via New Straits Times, on the central offensive",
+   "url": "https://www.nst.com.my/amp/world/region/2026/12/1590116/myanmar-military-strikes-central-heartland-crush-resistance",
+   "kind": "news"
+  },
+  "crph": {
+   "name": "CRPH Support Group Norway, pro-resistance site, quoting Yar Pyae",
+   "url": "https://www.crphsupportgroup.no/post/myanmar-regime-defense-minister-claims-airstrikes-are-aimed-at-achieving-peace",
+   "kind": "news"
+  },
+  "dvb-rakhine": {
+   "name": "DVB, independent Myanmar outlet, on the Rakhine message",
+   "url": "https://english.dvb.no/min-aung-hlaing-urges-armed-groups-to-abandon-armed-struggle-on-52nd-rakhine-state-day/",
+   "kind": "news"
+  },
+  "dvb-xmas": {
+   "name": "Reuters via DVB, on the Christmas pause",
+   "url": "https://english.dvb.no/myanmar-regime-leader-orders-military-to-stop-offensive-for-two-days-during-christmas/",
+   "kind": "news"
+  },
+  "mmnow": {
+   "name": "Myanmar Now, independent Myanmar outlet, on the UN meeting",
+   "url": "https://myanmar-now.org/en/news/china-and-russia-defend-myanmars-military-as-un-debates-genocide-ruling/",
+   "kind": "news"
+  },
+  "un-1207": {
+   "name": "UN News, report on the December 7 meeting",
+   "url": "https://news.un.org/en/story/2026/12/1168947",
+   "kind": "primary"
+  },
+  "rfa": {
+   "name": "Radio Free Asia, US-funded outlet, on the peace meetings",
+   "url": "https://www.rfa.org/english/myanmar/2026/12/30/myanmar-junta-peace-talk-skepticism/",
+   "kind": "news"
+  },
+  "irr-talks": {
+   "name": "The Irrawaddy, independent Myanmar outlet, on the peace meetings",
+   "url": "https://www.irrawaddy.com/news/burma/myanmar-regime-launches-peace-talks-as-airstrikes-pound-civilians.html",
+   "kind": "news"
+  },
+  "irr-aa": {
+   "name": "The Irrawaddy, on the Arakan Army's reply",
+   "url": "https://www.irrawaddy.com/news/burma/arakan-army-rejects-myanmar-regime-boss-demand-to-lay-down-arms.html",
+   "kind": "news"
+  },
+  "irr-mah": {
+   "name": "The Irrawaddy, on Min Aung Hlaing's message to the Arakan Army",
+   "url": "https://www.irrawaddy.com/news/politics/min-aung-hlaing-urges-aa-to-abandon-armed-struggle-as-airstrikes-continue.html",
+   "kind": "news"
+  },
+  "irr-kia": {
+   "name": "The Irrawaddy, on the Kachin position on talks",
+   "url": "https://www.irrawaddy.com/news/war-against-the-junta/kia-rejects-one-to-one-peace-talks-with-myanmar-junta.html",
+   "kind": "news"
+  },
+  "irr-dsa": {
+   "name": "The Irrawaddy, on Ye Win Oo's academy speech",
+   "url": "https://www.irrawaddy.com/news/burma/myanmar-military-chief-defends-despised-conscription-law-in-dsa-address.html",
+   "kind": "news"
+  },
+  "irr-thai": {
+   "name": "The Irrawaddy, on Ye Win Oo and Thailand",
+   "url": "https://www.irrawaddy.com/news/politics/myanmar-military-chief-ups-pressure-on-thailand-to-cut-rebel-supply-lines.html",
+   "kind": "news"
+  },
+  "wiki-2026": {
+   "name": "Wikipedia, list of 2026 events and office holders in Myanmar",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Myanmar",
+   "kind": "news"
+  },
+  "manila-icj": {
+   "name": "The Manila Times, on Myanmar's reply to the ruling",
+   "url": "https://www.manilatimes.net/2026/11/21/world/asia-oceania/myanmar-dismisses-the-un-courts-ruling-on-its/2475396",
+   "kind": "news"
+  },
+  "bni-icj": {
+   "name": "Burma News International, on the Arakan Army and the ruling",
+   "url": "https://www.bnionline.net/en/news/arakan-army-vows-stand-truth-and-justice-following-icj-genocide-ruling",
+   "kind": "news"
+  },
+  "bni-twan": {
+   "name": "Burma News International, quoting Twan Mrat Naing's interview",
+   "url": "https://www.bnionline.net/en/news/ongoing-bombing-arakan-people-makes-dialogue-impossible-says-aa-commander-chief",
+   "kind": "news"
+  },
+  "shan": {
+   "name": "Shan Herald Agency for News, profile of Twan Mrat Naing",
+   "url": "https://english.shannews.org/archives/30431",
+   "kind": "news"
+  },
+  "mizzima": {
+   "name": "Mizzima, independent Myanmar outlet, quoting Duwa Lashi La",
+   "url": "https://mizzimaenglish.blogspot.com/2026/03/nug-acting-president-duwa-lashi-la.html",
+   "kind": "news"
+  },
+  "hdvb": {
+   "name": "DVB, Myanmar's decade of turmoil",
+   "url": "https://english.dvb.no/myanmars-decade-of-turmoil-elections-coup-and-conflict/",
+   "kind": "news"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Myanmar",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/rohingya-crisis-myanmar",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, Myanmar's war as elections are held",
+   "url": "https://www.aljazeera.com/news/2025/12/27/whats-happening-in-myanmars-civil-war-as-military-holds-elections",
+   "kind": "news"
+  }
+ },
+ "map": "Myanmar",
+ "history": [
+  {
+   "date": "2015-11",
+   "text": "Aung San Suu Kyi's party wins a landslide in a national election.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2020-11-08",
+   "text": "Her party claims another landslide. A party backed by the army alleges irregularities.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2021-02-01",
+   "text": "The military seizes power and arrests Suu Kyi and other leaders.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2021-04",
+   "text": "After a violent crackdown on protests, ousted politicians and activists form the National Unity Government.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2022-12-30",
+   "text": "Suu Kyi's jail terms reach 33 years. They are later cut to 27.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2023-10-27",
+   "text": "Ethnic armed groups launch a joint offensive, Operation 1027, near the Chinese border.",
+   "source": "hdvb"
+  },
+  {
+   "date": "2024-02",
+   "text": "The military announces compulsory service.",
+   "source": "haj"
+  },
+  {
+   "date": "2024-08",
+   "text": "The armed groups take the military's regional headquarters in Lashio.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2024-12",
+   "text": "The Arakan Army wins the battle for Maungdaw in Rakhine State.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-04",
+   "text": "China brokers a deal for an armed group to hand Lashio back.",
+   "source": "haj"
+  },
+  {
+   "date": "2025-12",
+   "text": "Voting in a staged election begins late in the month. It is cancelled in 65 of 330 townships.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-04",
+   "text": "Min Aung Hlaing, who led the coup, becomes president under a government that is civilian in name.",
+   "source": "hcfr"
+  }
+ ]
+}

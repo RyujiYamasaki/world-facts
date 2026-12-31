@@ -6,7 +6,7 @@ const {chromium}=require('playwright'), base=process.argv[2]||'http://127.0.0.1:
 for(const w of [390,1280]){const p=await b.newPage({viewport:{width:w,height:844}});let at='';p.on('pageerror',e=>fail(w,at,'script error: '+e.message));
  p.on('response',r=>{if(r.status()>399&&r.url().startsWith(base))fail(w,at,'missing file: '+r.url())});await p.route(/fonts\.g/,r=>r.abort());
  await p.goto(base);await p.waitForSelector('#hmap');
- const pages=await p.evaluate(some=>{const F=Object.keys(FACTS),C=PLACES.map(x=>x[0].toLowerCase());return ['home','sources','countries',...Object.keys(TOPICS),...F,...F.flatMap(k=>some.map(c=>k+'-'+c.toLowerCase())),...C]},some);
+ const pages=await p.evaluate(some=>{const F=Object.keys(FACTS),C=PLACES.map(x=>x[0].toLowerCase());return ['home','sources','countries','wars',...Object.keys(TOPICS),...F,...F.flatMap(k=>some.map(c=>k+'-'+c.toLowerCase())),...C]},some);
  for(const h of pages){at='#'+h;n++;const r=await p.evaluate(async h=>{location.hash=h;await new Promise(r=>setTimeout(r,60));const m=document.querySelector('#main'),t=m.innerText,o=[];
   if(/undefined|NaN|Infinity|\[object/.test(t))o.push('broken text');if(t.length<100)o.push('almost empty');if(document.documentElement.scrollWidth>innerWidth)o.push('wider than the screen');
   if(h!=='home'&&!location.hash.endsWith(h))o.push('address became '+location.hash);if(h!=='home'&&m.querySelector('.hero'))o.push('opened the home page');

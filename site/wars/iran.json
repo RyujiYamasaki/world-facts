@@ -1,0 +1,884 @@
+{
+ "slug": "iran",
+ "title": "The US and Israel against Iran",
+ "place": "Persian Gulf and Iran",
+ "lat": 27.0,
+ "lon": 55.0,
+ "began": "February 2026",
+ "status": "Escalating",
+ "updated": "2026-12-30",
+ "line": "Iran is hitting tankers around the Strait of Hormuz and vows to break the US blockade, while large-scale US and Israeli air strikes on Iran stay paused and direct talks have not begun.",
+ "summary": "The US and Israel launched strikes on Iran on February 28, 2026, killing Supreme Leader Ali Khamenei, and Iran struck back at Israel, US bases and Gulf states. A June agreement collapsed within weeks, and the US restarted a naval blockade of Iranian ports on July 14. The fight is now mostly at sea, with Iran restricting traffic through Hormuz and both sides saying the other must move first.",
+ "toll": "Counts differ and most date from the spring: Iran's government reported 3,528 people killed there and the rights group HRANA 3,684, while the UN shipping agency counted at least 26 civilian seafarers killed in the region by early December.",
+ "tollSource": "cas",
+ "sides": [
+  {
+   "id": "us-israel",
+   "name": "United States and Israel",
+   "short": "US and Israel",
+   "with": "Gulf states host US forces and have come under Iranian fire; the UK and others give defensive support",
+   "case": "The US and Israel say the war was needed to stop Iran getting a nuclear weapon and to weaken its missiles and allied armed groups. Washington says the blockade is a way to force a deal without more bombing, and that its navy is keeping world shipping moving. Israel says it will also act if Iran develops chemical weapons or enriches uranium to weapons grade.",
+   "wants": [
+    "No Iranian nuclear or chemical weapons",
+    "Free passage through Hormuz",
+    "A deal on US terms, with no upfront sanctions relief"
+   ],
+   "sources": [
+    "axmeet",
+    "cbsnov",
+    "axletter",
+    "toi23"
+   ]
+  },
+  {
+   "id": "iran",
+   "name": "Iran",
+   "short": "Iran",
+   "with": "Allied with Hezbollah, Yemen's Houthis and Iraqi armed groups",
+   "case": "Iran says it was attacked without cause in the middle of diplomacy and is defending itself under international law. It says the blockade is itself an act of war that cuts off nearly 90 million people. It says ships must follow its rules in Hormuz until the blockade ends, and that it will talk once its conditions are met.",
+   "wants": [
+    "End of the naval blockade",
+    "Sanctions lifted",
+    "An end to fighting on all fronts, including Lebanon",
+    "Compensation for war damage"
+   ],
+   "sources": [
+    "un",
+    "saudig",
+    "ibt",
+    "arx2",
+    "pzx"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "Qatar, Pakistan, Oman, Egypt and the United Nations",
+   "case": "Qatar and Pakistan carry messages between Tehran and Washington and say dialogue is the only lasting way out. The UN says ships and crews must never be targets and that passage through Hormuz must be free. Gulf states also say they are being hit in a war they did not start.",
+   "wants": [
+    "Direct or indirect talks",
+    "Safe passage for ships",
+    "No return to full-scale strikes"
+   ],
+   "sources": [
+    "qatar",
+    "un"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Why are tankers burning in the Strait of Hormuz?",
+   "a": [
+    "US side says Iranian attacks",
+    "The US says Iran is firing on and mining merchant shipping, and that US forces are protecting vessels on international routes."
+   ],
+   "b": [
+    "Iran says rule-breaking and mines",
+    "Iran's Revolutionary Guard says ships hit mines after using a 'fake' or unauthorised route that it has not cleared."
+   ],
+   "known": "Security sources told Reuters that Iran hit at least eight tankers in one 24-hour period in mid-December. The British-run maritime agency UKMTO usually reports an 'unknown projectile' and does not name an attacker, and CBS found no independent confirmation of one Iranian mine claim.",
+   "sources": [
+    "reuters17",
+    "cbsdec",
+    "gulf30"
+   ]
+  },
+  {
+   "q": "Who broke the June agreement?",
+   "a": [
+    "US says Iran did",
+    "Trump called an attack on the cargo ship Ever Lovely on June 25 'a foolish violation', and the US military said its June 27 strikes were a response."
+   ],
+   "b": [
+    "Iran says the US did",
+    "Tehran said the US strikes broke the agreement's first article, and that Washington suspended its own commitments."
+   ],
+   "known": "The ship was hit first. Iran did not claim that attack but did not deny it. Analysts told Al Jazeera the text was vague about who controlled the shipping route.",
+   "sources": [
+    "mou"
+   ]
+  },
+  {
+   "q": "Is Iran trying to build a nuclear weapon?",
+   "a": [
+    "US and Israel say yes",
+    "They say Iran must be stopped by force or pressure from getting a bomb, and Eisenkot says it is also seeking other unconventional weapons."
+   ],
+   "b": [
+    "Iran says no",
+    "Iran says its nuclear work is a right under international law."
+   ],
+   "known": "The head of the UN nuclear watchdog said in December that inspectors cannot verify what has happened to Iran's enriched uranium. That means neither claim can be checked on the ground.",
+   "sources": [
+    "iaea",
+    "toi23",
+    "pzx"
+   ]
+  },
+  {
+   "q": "Who is holding up talks?",
+   "a": [
+    "US says Iran",
+    "Trump says Iran is 'desperate' for a deal, and US officials wrote to Tehran in December proposing direct talks within days."
+   ],
+   "b": [
+    "Iran says the US",
+    "Iran's foreign ministry says the letter was meant to 'create the impression' that Washington wants diplomacy while it keeps the blockade."
+   ],
+   "known": "Axios reported that the letter offered no immediate relief from sanctions or the blockade. An outlet close to the Revolutionary Guard said Iran ignored it. Qatar says mediation continues.",
+   "sources": [
+    "axletter",
+    "ibt",
+    "qatar"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-08",
+   "text": "President Trump said the US would not resume strikes on Iran before the November 3 midterm elections.",
+   "source": "apoct"
+  },
+  {
+   "date": "2026-10-09",
+   "text": "A projectile hit the crude tanker Gem No. 2 off the UAE, days before an oil spill reached the country's beaches.",
+   "source": "spill"
+  },
+  {
+   "date": "2026-11-10",
+   "text": "US Secretary of State Marco Rubio said economic pressure on Iran was working so well that major combat was not needed for now.",
+   "source": "cbsnov"
+  },
+  {
+   "date": "2026-11-21",
+   "text": "Bahrain said an Iranian attack caused a fire at an industrial site; Iran said it had targeted US radar.",
+   "source": "bahrain"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "UN Secretary-General Antonio Guterres told the Security Council that civilian seafarers face intolerable risks, as the UN shipping agency counted 150 attacks on vessels.",
+   "source": "un"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Gadi Eisenkot replaced Benjamin Netanyahu as Israel's prime minister and put stopping Iran's nuclear programme ahead of regime change.",
+   "source": "ajc"
+  },
+  {
+   "date": "2026-12-15",
+   "text": "Iran's security chief Mohsen Rezaei said the armed forces had been ordered to start breaking the US blockade.",
+   "source": "saudig"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Reuters sources said Iran had hit at least eight oil tankers in 24 hours, the most in a day since the war began.",
+   "source": "reuters17"
+  },
+  {
+   "date": "2026-12-22",
+   "text": "Trump and Eisenkot met in Florida, and Trump said he had no immediate plan for new strikes on Iran.",
+   "source": "axmeet"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "A tanker was hit entering the Strait of Hormuz, and an adviser to Iran's supreme leader said the strait would not reopen.",
+   "source": "gulf30"
+  }
+ ],
+ "people": [
+  {
+   "id": "trump",
+   "name": "Donald Trump",
+   "initials": "DT",
+   "role": "President of the United States",
+   "side": "us-israel",
+   "country": "United States",
+   "x": null,
+   "advocates": "Trump wants Iran to accept a deal that rules out nuclear weapons, using the blockade as pressure and keeping the threat of new strikes.",
+   "detail": "He ordered the first strikes on February 28 with Israel. In December he swung between saying no agreement was needed and saying one was very close. He posts mainly on Truth Social as realDonaldTrump, and he blames Democrats for making a deal harder.",
+   "wants": [
+    "No Iranian nuclear weapon",
+    "Keep the blockade",
+    "A deal on US terms"
+   ],
+   "lean": 2,
+   "leanLabel": "Right",
+   "leanWhy": "He leads the Republican Party, the main right-wing party in the US.",
+   "quotes": [
+    {
+     "text": "We are on the one yard line with Iran",
+     "where": "",
+     "via": "truth",
+     "date": "2026-12-29",
+     "post": "https://truthsocial.com/@realDonaldTrump/117870064469828702",
+     "source": "truth"
+    },
+    {
+     "text": "I am thinking about it. But nothing urgent. Nothing quick.",
+     "where": "Phone interview with Axios, on new strikes",
+     "via": "interview",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "axmeet"
+    },
+    {
+     "text": "We don't think we need an agreement any longer.",
+     "where": "Remarks to reporters",
+     "via": "statement",
+     "date": "2026-12-01",
+     "post": null,
+     "source": "cbsdec"
+    }
+   ],
+   "sources": [
+    "truth",
+    "axmeet",
+    "cbsdec",
+    "ibt"
+   ],
+   "match": [
+    "trump",
+    "donald trump"
+   ]
+  },
+  {
+   "id": "rubio",
+   "name": "Marco Rubio",
+   "initials": "MR",
+   "role": "US Secretary of State and national security adviser",
+   "side": "us-israel",
+   "country": "United States",
+   "x": "SecRubio",
+   "advocates": "Rubio wants to squeeze Iran's economy until it accepts US terms, with military force held in reserve.",
+   "detail": "He told G7 ministers in November that the economic campaign had made major combat unnecessary for now. He has also called Iran's demands unacceptable. He rejects any Iranian tolls or fees on ships in Hormuz.",
+   "wants": [
+    "Keep economic pressure",
+    "Open passage through Hormuz"
+   ],
+   "lean": 2,
+   "leanLabel": "Right",
+   "leanWhy": "He is a Republican and serves in the Trump administration.",
+   "quotes": [
+    {
+     "text": "so devastating that right now there is no need for major combat operations",
+     "where": "Remarks after a G7 meeting in Paris, on the economic campaign",
+     "via": "statement",
+     "date": "2026-11-10",
+     "post": null,
+     "source": "cbsnov"
+    }
+   ],
+   "sources": [
+    "cbsnov",
+    "axmeet",
+    "rubx"
+   ],
+   "match": [
+    "rubio",
+    "marco rubio"
+   ]
+  },
+  {
+   "id": "eisenkot",
+   "name": "Gadi Eisenkot",
+   "initials": "GE",
+   "role": "Prime Minister of Israel since December 10, 2026",
+   "side": "us-israel",
+   "country": "Israel",
+   "x": "gadi_eisenkot",
+   "advocates": "Eisenkot wants to stop Iran's nuclear and chemical weapons work in close step with Washington, rather than make regime change the goal.",
+   "detail": "He is a former military chief who heads the Yashar party and leads a minority government. Israeli media reported that he and Trump agreed on 'red lines' that would trigger military action. He denies his government cancelled a strike that Netanyahu had ordered.",
+   "wants": [
+    "No nuclear or chemical weapons in Iran",
+    "Coordination with the US"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "His Yashar party is described as center to center-right, and his coalition spans left and right.",
+   "quotes": [
+    {
+     "text": "The Iranians are not content with nuclear capabilities, and they are trying to develop unconventional capabilities",
+     "where": "Briefing to Israeli reporters in Florida",
+     "via": "statement",
+     "date": "2026-12-22",
+     "post": null,
+     "source": "toi23"
+    }
+   ],
+   "sources": [
+    "toi23",
+    "ajc",
+    "axmeet"
+   ],
+   "match": [
+    "eisenkot",
+    "gadi eisenkot"
+   ]
+  },
+  {
+   "id": "netanyahu",
+   "name": "Benjamin Netanyahu",
+   "initials": "BN",
+   "role": "Leader of the opposition in Israel, prime minister until December 10, 2026",
+   "side": "us-israel",
+   "country": "Israel",
+   "x": "netanyahu",
+   "advocates": "Netanyahu wants Israel to strike Iran again, alone if needed, and to seek the end of its ruling system.",
+   "detail": "He launched the war with Trump in February. He says he ordered a new strike in his last days in office and that his successor cancelled it. Eisenkot's party denies that, and Foreign Minister Yair Lapid accused him of harming the country.",
+   "wants": [
+    "A new strike on Iran",
+    "The fall of the Islamic Republic"
+   ],
+   "lean": 2,
+   "leanLabel": "Right",
+   "leanWhy": "He leads Likud, Israel's main right-wing party.",
+   "quotes": [
+    {
+     "text": "12 days ago, I ordered a massive strike on Iran. Eisenkot and Lieberman canceled it. History will judge them. It’s not too late to do the right thing.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-21",
+     "post": "https://x.com/netanyahu/status/2135030670451700031",
+     "source": "nyx"
+    }
+   ],
+   "sources": [
+    "nyx",
+    "jta",
+    "axmeet"
+   ],
+   "match": [
+    "netanyahu",
+    "benjamin netanyahu",
+    "bibi"
+   ]
+  },
+  {
+   "id": "mojtaba-khamenei",
+   "name": "Mojtaba Khamenei",
+   "initials": "MK",
+   "role": "Supreme Leader of Iran since March 2026",
+   "side": "iran",
+   "country": "Iran",
+   "x": "MKhamenei_ir",
+   "advocates": "Khamenei wants Iran to hold out against the US and Israel and to keep its people united against them.",
+   "detail": "He was named leader on March 8 after his father, Ali Khamenei, was killed in the opening strikes. He communicates mostly through written messages and posts. In December he urged unity between Sunni and Shia Muslims and warned against losing sight of the main enemy.",
+   "wants": [
+    "No surrender to US pressure",
+    "National and religious unity"
+   ],
+   "lean": null,
+   "leanLabel": "Clerical leader",
+   "leanWhy": "He holds an unelected religious office above party politics, so a left to right scale does not fit.",
+   "quotes": [
+    {
+     "text": "Their miscalculations have therefore resulted in enormous costs being imposed on the American people and the US government's client states.",
+     "where": "On US leaders",
+     "via": "x",
+     "date": "2026-11-04",
+     "post": "https://x.com/MKhamenei_ir/status/2117947212764529137",
+     "source": "mkx"
+    },
+    {
+     "text": "arrogance, hegemony, and brutality are an integral part of the American mindset.",
+     "where": "On the US strikes on Cuba, as quoted by Prensa Latina",
+     "via": "x",
+     "date": "2026-12-30",
+     "post": null,
+     "source": "prensa"
+    }
+   ],
+   "sources": [
+    "mkx",
+    "prensa",
+    "ctp9"
+   ],
+   "match": [
+    "mojtaba khamenei",
+    "khamenei",
+    "supreme leader"
+   ]
+  },
+  {
+   "id": "rezaei",
+   "name": "Mohsen Rezaei",
+   "initials": "MR",
+   "role": "Secretary of Iran's Supreme National Security Council",
+   "side": "iran",
+   "country": "Iran",
+   "x": "ir_rezaee",
+   "advocates": "Rezaei wants to break the US blockade by force if needed and to talk only after Iran's seven conditions are met.",
+   "detail": "He is a former Revolutionary Guard commander and now one of the main voices on war policy. He said in December that US warships that come too close to Iranian vessels will be hit. He also said he had not answered a letter sent by US Vice President JD Vance in October.",
+   "wants": [
+    "End the blockade",
+    "US acceptance of Iran's seven conditions"
+   ],
+   "lean": null,
+   "leanLabel": "Security official",
+   "leanWhy": "He holds a security post in a system without Western-style parties.",
+   "quotes": [
+    {
+     "text": "Alongside measures to Neutralize the blockade, steps to BREAK it are already underway. The armed forces have received their orders, and the next steps will be carried out according to a predetermined timeline.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-15",
+     "post": "https://x.com/ir_rezaee/status/2132931213237137883",
+     "source": "rzx"
+    },
+    {
+     "text": "The Iranian nation, armed forces, and the entire state apparatus remain firmly determined to break the blockade and respond with full force to any new aggression.",
+     "where": "",
+     "via": "x",
+     "date": "2026-11-24",
+     "post": null,
+     "source": "rzx2"
+    }
+   ],
+   "sources": [
+    "rzx",
+    "rzx2",
+    "saudig"
+   ],
+   "match": [
+    "rezaei",
+    "rezaee",
+    "mohsen rezaei"
+   ]
+  },
+  {
+   "id": "araghchi",
+   "name": "Abbas Araghchi",
+   "initials": "AA",
+   "role": "Foreign Minister of Iran",
+   "side": "iran",
+   "country": "Iran",
+   "x": "araghchi",
+   "advocates": "Araghchi says Iran will return to diplomacy if the US meets its conditions first, and warns that Iran will keep fighting if not.",
+   "detail": "He is Iran's main public voice abroad and posts often in English. He said in December that messages were being passed with Washington but that no serious negotiation was under way. He says Iran's terms will harden if fighting gets worse.",
+   "wants": [
+    "An end to war on all fronts",
+    "Proof of US good faith before talks"
+   ],
+   "lean": null,
+   "leanLabel": "Career diplomat",
+   "leanWhy": "He is a career diplomat in a system without Western-style parties.",
+   "quotes": [
+    {
+     "text": "Iran is prepared to give diplomacy another chance if we see strong evidence of a sincere desire by US to build trust & reach a just solution. But if US chooses war over diplomacy, it'll certainly result in an even greater strategic failure.",
+     "where": "",
+     "via": "x",
+     "date": "2026-10-21",
+     "post": "https://x.com/araghchi/status/2112957675235353086",
+     "source": "arx"
+    },
+    {
+     "text": "American voters have made their choice. Time for the White House to make its own. Our 2-day proposal stands: meet the requirements, including end to war on all fronts, and you will see results.",
+     "where": "",
+     "via": "x",
+     "date": "2026-11-08",
+     "post": "https://x.com/araghchi/status/2119476334250373250",
+     "source": "arx2"
+    }
+   ],
+   "sources": [
+    "arx",
+    "arx2",
+    "qatar"
+   ],
+   "match": [
+    "araghchi",
+    "araqchi",
+    "abbas araghchi"
+   ]
+  },
+  {
+   "id": "pezeshkian",
+   "name": "Masoud Pezeshkian",
+   "initials": "MP",
+   "role": "President of Iran",
+   "side": "iran",
+   "country": "Iran",
+   "x": "drpezeshkian",
+   "advocates": "Pezeshkian says Iran is ready for dialogue but will not give up what it sees as its legal rights.",
+   "detail": "He signed the June agreement with Trump that later collapsed. He has a softer public tone than Iran's security chiefs, but the supreme leader has the final say. His government is also facing inflation above 90 percent.",
+   "wants": [
+    "Dialogue without threats",
+    "Relief from sanctions"
+   ],
+   "lean": null,
+   "leanLabel": "Moderate within the system",
+   "leanWhy": "He favours talks more openly than Iran's security officials, but the Western left to right scale does not fit Iran's system.",
+   "quotes": [
+    {
+     "text": "Iran seeks nothing beyond its rights, what it is entitled to, under international law.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-06",
+     "post": "https://x.com/drpezeshkian/status/2129611803961221503",
+     "source": "pzx"
+    },
+    {
+     "text": "Despite this, the Islamic Republic of Iran is still ready for dialogue and welcomes your proposals",
+     "where": "Speech at the ECO summit in Iran (translated)",
+     "via": "speech",
+     "date": "2026-12-04",
+     "post": null,
+     "source": "pzr"
+    }
+   ],
+   "sources": [
+    "pzx",
+    "pzr",
+    "iranintl30",
+    "mou"
+   ],
+   "match": [
+    "pezeshkian",
+    "masoud pezeshkian"
+   ]
+  },
+  {
+   "id": "al-thani",
+   "name": "Mohammed bin Abdulrahman Al Thani",
+   "initials": "MA",
+   "role": "Prime Minister and Foreign Minister of Qatar",
+   "side": "others",
+   "country": "Qatar",
+   "x": "MBA_AlThani_",
+   "advocates": "He wants to keep a channel open between Tehran and Washington and reach a full agreement that prevents another round of strikes.",
+   "detail": "Qatar mediates with Pakistan, although it hosts US forces and has itself been hit by Iranian fire. A Qatari team took a letter from JD Vance to Tehran in October. He has said that Qatar's ties with the US do not justify attacks on it.",
+   "wants": [
+    "Restraint from all sides",
+    "A comprehensive US and Iran deal"
+   ],
+   "lean": null,
+   "leanLabel": "Gulf monarchy official",
+   "leanWhy": "Qatar has no political parties.",
+   "quotes": [
+    {
+     "text": "Dialogue is the only means of reaching sustainable solutions to all regional and international crises.",
+     "where": "Interview with the Qatar News Agency",
+     "via": "interview",
+     "date": "2026-12-18",
+     "post": null,
+     "source": "qatar"
+    }
+   ],
+   "sources": [
+    "qatar",
+    "qx"
+   ],
+   "match": [
+    "al thani",
+    "mohammed bin abdulrahman",
+    "qatari prime minister"
+   ]
+  },
+  {
+   "id": "guterres",
+   "name": "António Guterres",
+   "initials": "AG",
+   "role": "UN Secretary-General until December 31, 2026",
+   "side": "others",
+   "country": "United Nations",
+   "x": "antonioguterres",
+   "advocates": "Guterres wants ships and crews protected, free passage through Hormuz and a negotiated end to the war.",
+   "detail": "He has criticised attacks by the US, Israel and Iran alike. His term ends with the year. Catherine Pollard of Guyana takes over as caretaker on January 1 because the Security Council has not agreed on a permanent successor.",
+   "wants": [
+    "Free navigation",
+    "No attacks on civilian ships",
+    "A negotiated settlement"
+   ],
+   "lean": null,
+   "leanLabel": "UN official",
+   "leanWhy": "He acts for the UN and not for a party.",
+   "quotes": [
+    {
+     "text": "They must never be targeted, and must never be pawns in geopolitical disputes",
+     "where": "Speech at the UN Security Council, on seafarers",
+     "via": "speech",
+     "date": "2026-12-03",
+     "post": null,
+     "source": "un"
+    }
+   ],
+   "sources": [
+    "un",
+    "gux",
+    "unsg"
+   ],
+   "match": [
+    "guterres",
+    "antonio guterres",
+    "secretary-general"
+   ]
+  }
+ ],
+ "sources": {
+  "iranintl30": {
+   "name": "Iran International, Persian-language news outlet based in London, critical of Tehran",
+   "url": "https://www.iranintl.com/en/202612300921",
+   "kind": "news"
+  },
+  "gulf30": {
+   "name": "Gulf News, UAE daily, live report",
+   "url": "https://gulfnews.com/world/mena/middle-east-war-iran-urges-cuba-to-resist-us-as-another-tanker-is-struck-in-strait-of-hormuz-1.500800076",
+   "kind": "news"
+  },
+  "cas": {
+   "name": "Wikipedia, table of casualty counts by source",
+   "url": "https://en.wikipedia.org/wiki/Casualties_of_the_2026_Iran_war",
+   "kind": "news"
+  },
+  "mou": {
+   "name": "Al Jazeera, explainer on the June agreement",
+   "url": "https://aljazeera.com/news/2026/8/17/us-iran-memorandum-of-understanding-expires-how-and-why-it-fell-apart",
+   "kind": "news"
+  },
+  "saudig": {
+   "name": "Saudi Gazette, Saudi daily, report on Rezaei's remarks",
+   "url": "https://saudigazette.com.sa/article/666999/world/iran-moves-to-break-us-naval-blockade-as-orders-go-out-to-armed-forces",
+   "kind": "news"
+  },
+  "cbsdec": {
+   "name": "CBS News, live updates December 1 to 3",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
+   "kind": "news"
+  },
+  "cbsnov": {
+   "name": "CBS News, live updates November 9 to 10",
+   "url": "https://www.cbsnews.com/live-updates/iran-war-us-trump-deal-negotiations/",
+   "kind": "news"
+  },
+  "reuters17": {
+   "name": "Reuters via BOE Report, record day of tanker attacks",
+   "url": "https://boereport.com/2026/12/17/iran-hits-at-least-eight-oil-tankers-in-a-day-sources-say/",
+   "kind": "news"
+  },
+  "un": {
+   "name": "United Nations, Security Council meeting record of December 3",
+   "url": "https://press.un.org/en/2026/sc16524.doc.htm",
+   "kind": "primary"
+  },
+  "axletter": {
+   "name": "Axios, report on the US letter to Iran",
+   "url": "https://www.axios.com/2026/12/27/vance-bessent-iran-direct-talks",
+   "kind": "news"
+  },
+  "axmeet": {
+   "name": "Axios, report and interview after the Trump and Eisenkot meeting",
+   "url": "https://www.axios.com/2026/12/23/eisenkot-trump-meeting-iran-strikes",
+   "kind": "news"
+  },
+  "toi23": {
+   "name": "Times of Israel, report on Eisenkot's US trip",
+   "url": "https://www.timesofisrael.com/eisenkot-lands-in-israel-following-us-trip-said-to-agree-on-iran-red-lines-with-trump/",
+   "kind": "news"
+  },
+  "ibt": {
+   "name": "IBTimes UK, report on Trump's statements and Iran's response",
+   "url": "https://www.ibtimes.co.uk/trump-blames-disunity-stalled-iran-deal-1841706",
+   "kind": "news"
+  },
+  "truth": {
+   "name": "Trump's Truth, archive of Donald Trump's Truth Social posts",
+   "url": "https://www.trumpstruth.org/statuses/44117",
+   "kind": "primary"
+  },
+  "ajc": {
+   "name": "American Jewish Committee, guide to Israel's new government",
+   "url": "https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government",
+   "kind": "news"
+  },
+  "jta": {
+   "name": "Jewish Telegraphic Agency, report on Netanyahu's claims",
+   "url": "https://www.jta.org/2026/12/22/israel/netanyahu-takes-war-against-eisenkot-to-fox-news",
+   "kind": "news"
+  },
+  "nyx": {
+   "name": "Benjamin Netanyahu, post on X",
+   "url": "https://x.com/netanyahu/status/2135030670451700031",
+   "kind": "primary"
+  },
+  "mkx": {
+   "name": "Mojtaba Khamenei, post on X",
+   "url": "https://x.com/MKhamenei_ir/status/2117947212764529137",
+   "kind": "primary"
+  },
+  "prensa": {
+   "name": "Prensa Latina, Cuban state news agency",
+   "url": "https://www.plenglish.com/news/2026/12/30/khamenei-condemned-us-attack-on-cuba/",
+   "kind": "state"
+  },
+  "ctp9": {
+   "name": "Critical Threats Project, US research group, update of December 9",
+   "url": "https://www.criticalthreats.org/analysis/iran-update-december-9-2026",
+   "kind": "news"
+  },
+  "rzx": {
+   "name": "Mohsen Rezaei, post on X, December 15",
+   "url": "https://x.com/ir_rezaee/status/2132931213237137883",
+   "kind": "primary"
+  },
+  "rzx2": {
+   "name": "Mohsen Rezaei, post on X, November 24",
+   "url": "https://x.com/ir_rezaee/status/2125292898732183590?a=6JTSWtO7n_2Cstcl_fE&amp=",
+   "kind": "primary"
+  },
+  "arx": {
+   "name": "Abbas Araghchi, post on X, October 21",
+   "url": "https://x.com/araghchi/status/2112957675235353086",
+   "kind": "primary"
+  },
+  "arx2": {
+   "name": "Abbas Araghchi, post on X, November 8",
+   "url": "https://x.com/araghchi/status/2119476334250373250",
+   "kind": "primary"
+  },
+  "pzx": {
+   "name": "Masoud Pezeshkian, post on X, December 6",
+   "url": "https://x.com/drpezeshkian/status/2129611803961221503",
+   "kind": "primary"
+  },
+  "pzr": {
+   "name": "Reuters via Yahoo News, report on the ECO summit",
+   "url": "https://www.yahoo.com/news/articles/iranian-president-says-iran-ready-154510266.html",
+   "kind": "news"
+  },
+  "qatar": {
+   "name": "The National, UAE daily, report on Qatar's mediation",
+   "url": "https://www.thenationalnews.com/news/mena/2026/12/18/qatari-pm-says-mediation-efforts-between-us-and-iran-continuing/",
+   "kind": "news"
+  },
+  "qx": {
+   "name": "Qatar's foreign ministry, post on X naming the prime minister's account",
+   "url": "https://x.com/MofaQatar_EN/status/2118392210999709929",
+   "kind": "primary"
+  },
+  "gux": {
+   "name": "Antonio Guterres, post on X",
+   "url": "https://x.com/antonioguterres/status/2128534002009055401",
+   "kind": "primary"
+  },
+  "unsg": {
+   "name": "Wikipedia, 2026 selection of the UN secretary-general",
+   "url": "https://en.wikipedia.org/wiki/2026_United_Nations_Secretary-General_selection",
+   "kind": "news"
+  },
+  "apoct": {
+   "name": "AP via ADN, report on Trump's pledge",
+   "url": "https://www.adn.com/nation-world/2026/10/08/trump-says-us-will-not-resume-military-strikes-on-iran-before-the-nov-3-midterm-elections/",
+   "kind": "news"
+  },
+  "spill": {
+   "name": "Euronews, report on the oil spill",
+   "url": "https://www.euronews.com/2026/10/23/oil-spill-hits-uae-beaches-as-tanker-attacks-multiply-near-hormuz",
+   "kind": "news"
+  },
+  "bahrain": {
+   "name": "Al Jazeera, report on the attack in Bahrain",
+   "url": "https://aljazeera.com/news/2026/11/21/bahrain-says-iranian-attack-causes-fire-at-industrial-facility",
+   "kind": "news"
+  },
+  "iaea": {
+   "name": "Fox News, interview with the head of the UN nuclear watchdog",
+   "url": "https://www.foxnews.com/world/radioactive-material-iran-poses-troubling-mystery-trump-seeks-deal-un-nuclear-chief-warns",
+   "kind": "news"
+  },
+  "rubx": {
+   "name": "Marco Rubio, post on X about Hormuz",
+   "url": "https://x.com/SecRubio/status/2085052661187948613",
+   "kind": "primary"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Iran",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/confrontation-between-united-states-and-iran",
+   "kind": "news"
+  },
+  "hap": {
+   "name": "AP via WTOP, timeline of the conflict and talks",
+   "url": "https://wtop.com/national/2026/07/is-an-iran-deal-over-and-war-back-on-a-timeline-of-the-conflict-and-talks/",
+   "kind": "news"
+  },
+  "hgs": {
+   "name": "GlobalSecurity.org, Iran war update for July 30",
+   "url": "https://www.globalsecurity.org/military/ops/iran-war-20260730.htm",
+   "kind": "news"
+  }
+ },
+ "map": "Iran",
+ "history": [
+  {
+   "date": "2018-05",
+   "text": "The US leaves the 2015 nuclear deal with Iran and brings back sanctions.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2020-01",
+   "text": "The US kills Iranian commander Qasem Soleimani in Baghdad, and Iran drops its remaining commitments under the nuclear deal.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2024-04",
+   "text": "An Israeli strike in Damascus kills two Iranian generals. Iran answers with more than 300 drones and missiles fired at Israel.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-06-13",
+   "text": "Israel strikes Iran's nuclear sites, missile factories and military leaders.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-06-21",
+   "text": "The US strikes the Fordow, Isfahan and Natanz nuclear sites. Trump announces a ceasefire two days later.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2026-01",
+   "text": "Iran cuts off the internet during mass protests. Estimates say the crackdown killed more than 6,000 protesters.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2026-02-28",
+   "text": "The US and Israel attack Iran and kill Supreme Leader Ali Khamenei. Iran strikes back and asserts control over the Strait of Hormuz.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-03-08",
+   "text": "Iran names Khamenei's son Mojtaba as supreme leader.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-04-07",
+   "text": "The US and Iran agree a two-week ceasefire, which Trump later extends.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-04-13",
+   "text": "Trump announces a US blockade of Iranian ports.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-06-17",
+   "text": "Trump signs an interim agreement under which Iran would dilute its enriched uranium and could sell oil again.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-07-07",
+   "text": "Iran is accused of striking three ships in the strait. The US hits dozens of Iranian targets and restores oil sanctions.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-07-08",
+   "text": "Trump declares the ceasefire over but says talks can continue.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-07-29",
+   "text": "The US ends a five-night pause with a heavy wave of strikes, a day after Iran fired ballistic missiles that were intercepted over Jordan.",
+   "source": "hgs"
+  }
+ ]
+}

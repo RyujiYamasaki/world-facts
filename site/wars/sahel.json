@@ -1,0 +1,569 @@
+{
+ "slug": "sahel",
+ "title": "Mali's army, jihadist groups and Tuareg rebels",
+ "place": "Mali and the central Sahel, West Africa",
+ "lat": 17.0,
+ "lon": -2.5,
+ "began": "2012 (new nationwide offensive since April 2026)",
+ "status": "Active",
+ "updated": "2026-12-30",
+ "line": "Mali's army and its Russian partners hold the northern city of Kidal again, but al-Qaeda-linked fighters are blockading towns and drone attacks are rising on all sides.",
+ "summary": "Mali's military government is fighting JNIM, a group linked to al-Qaeda, and the Azawad Liberation Front (FLA), a Tuareg-led separatist movement. The two groups launched joint attacks in April 2026 that killed the defence minister and took the northern city of Kidal. The army, backed by Russia's Africa Corps, retook Kidal in October, while neighbours Burkina Faso and Niger face the same jihadist groups.",
+ "toll": "The UN reports about 8,700 people killed in Burkina Faso, Mali and western Niger in the first nine months of 2026 and more than 3 million displaced, the Associated Press said on December 23.",
+ "tollSource": "apaes",
+ "sides": [
+  {
+   "id": "mali",
+   "name": "Mali's military government and Sahel allies",
+   "short": "Mali",
+   "with": "Allied with Burkina Faso and Niger, and with Russia's Africa Corps",
+   "case": "The government says it is defending the country's unity against terrorists. It says foreign powers, including Ukraine, are helping the armed groups. It says its choice of partners is a matter of sovereignty that is not open to negotiation.",
+   "wants": [
+    "Control of all of Mali",
+    "Respect for its choice of partners",
+    "An end to foreign support for armed groups"
+   ],
+   "sources": [
+    "ajkidal",
+    "unga",
+    "leadership",
+    "infomatin"
+   ]
+  },
+  {
+   "id": "jnim",
+   "name": "JNIM, al-Qaeda's Sahel branch",
+   "short": "JNIM",
+   "with": "Worked with the FLA in the April and July offensives",
+   "case": "JNIM calls the military rulers a terrorist junta and has urged Malians to rise up and unite against them. It says it wants an Islamic government and rule by sharia. It uses blockades to press towns and the capital.",
+   "wants": [
+    "The military governments removed",
+    "Foreign troops out",
+    "Rule by sharia"
+   ],
+   "sources": [
+    "egyptian",
+    "icg"
+   ]
+  },
+  {
+   "id": "fla",
+   "name": "Azawad Liberation Front",
+   "short": "FLA",
+   "with": "Worked with JNIM in the April and July offensives; reported to have had Ukrainian drone training",
+   "case": "The FLA says it is fighting for the freedom of Azawad, its name for northern Mali. It says the government set out to destroy its people. It described leaving Kidal as a temporary step to save lives under Russian air attack.",
+   "wants": [
+    "Self-rule for northern Mali",
+    "Russian fighters out"
+   ],
+   "sources": [
+    "ajkidal",
+    "sahelfla",
+    "enquete"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Did the army drive the rebels out of Kidal?",
+   "a": [
+    "The government says it took the city",
+    "It said troops had consolidated their positions with Russian support."
+   ],
+   "b": [
+    "The FLA says it chose to leave",
+    "It called this a strategic, controlled and temporary withdrawal."
+   ],
+   "known": "The groups that held Kidal say the army entered without a fight on October 6 after days of air strikes. An analyst told Reuters the change of control was largely symbolic.",
+   "sources": [
+    "ajkidal",
+    "cnbc"
+   ]
+  },
+  {
+   "q": "Did an army drone strike kill civilians on December 19?",
+   "a": [
+    "The army says it hit targets there",
+    "A regional official said the army never kills civilians and an inquiry should finish first."
+   ],
+   "b": [
+    "Relatives and local officials say yes",
+    "They say 10 civilians in a vehicle were killed, including at least four children."
+   ],
+   "known": "The army confirmed to AFP that it struck the area in northern Mali. Security sources also told AFP that 10 civilians died. The result of the inquiry is not known.",
+   "sources": [
+    "citizen"
+   ]
+  },
+  {
+   "q": "Is Ukraine helping the rebels?",
+   "a": [
+    "Mali says yes",
+    "It accuses Ukraine of sponsoring terrorism in the Sahel."
+   ],
+   "b": [
+    "Ukraine denies it",
+    "It rejected the accusations again in November. The FLA says a first group trained in Ukraine but that this has ended."
+   ],
+   "known": "The Washington Post reported on December 21 that Ukraine had supplied drones and training to the FLA, citing Western and Malian officials and an FLA member. No government has confirmed it.",
+   "sources": [
+    "milafrica",
+    "leadership"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-06",
+   "text": "Mali's army and Russian fighters entered Kidal after the FLA pulled out.",
+   "source": "ajkidal"
+  },
+  {
+   "date": "2026-11-12",
+   "text": "Unidentified gunmen killed at least 37 civilians on their way to a market near Tera in western Niger, local sources told AFP.",
+   "source": "sahelwatch"
+  },
+  {
+   "date": "2026-11-21",
+   "text": "A convoy of 756 fuel tankers reached Bamako, which has faced a JNIM blockade.",
+   "source": "sahelwatch"
+  },
+  {
+   "date": "2026-11-28",
+   "text": "JNIM began a blockade of the town of Tonka in the Timbuktu region after telling residents to leave.",
+   "source": "sahelwatch"
+  },
+  {
+   "date": "2026-12-17",
+   "text": "Drones reportedly targeted a Russian Africa Corps base in the northern city of Gao.",
+   "source": "adf"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "An army drone strike near the Mauritanian border killed 10 civilians, relatives and local officials said.",
+   "source": "citizen"
+  },
+  {
+   "date": "2026-12-21",
+   "text": "The Washington Post reported that Ukraine had supplied drones and training to the FLA.",
+   "source": "milafrica"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "The rulers of Mali, Burkina Faso and Niger met in Burkina Faso, and Niger's leader took over the chair of their alliance.",
+   "source": "apaes"
+  }
+ ],
+ "people": [
+  {
+   "id": "goita",
+   "name": "Assimi Goïta",
+   "initials": "AG",
+   "role": "Military ruler and defence minister of Mali",
+   "side": "mali",
+   "country": "Mali",
+   "x": null,
+   "advocates": "He is pushing for military victory with Russian help and closer ties with Burkina Faso and Niger.",
+   "detail": "He heads the military government and took over the defence ministry in May after the minister was killed. In December he said that army and court action alone cannot stop extremism, and asked traditional and religious leaders to do more.",
+   "wants": [
+    "State control of the whole country",
+    "A stronger Sahel alliance",
+    "Local mediation against extremism"
+   ],
+   "lean": null,
+   "leanLabel": "Military ruler",
+   "leanWhy": "He rules through the army and does not stand in party politics.",
+   "quotes": [
+    {
+     "text": "The situation is under control",
+     "where": "Remarks after the April attacks (translated, reported April 29)",
+     "via": "statement",
+     "date": "2026-04-29",
+     "post": null,
+     "source": "rfi"
+    },
+    {
+     "text": "From now on, the profits will be shared under the conditions set by our states.",
+     "where": "Speech at the Sahel alliance summit in Ouagadougou, on mining (translated)",
+     "via": "speech",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "burkina24"
+    }
+   ],
+   "sources": [
+    "rfi",
+    "koaci",
+    "burkina24",
+    "wikimali"
+   ],
+   "match": [
+    "goïta",
+    "goita"
+   ]
+  },
+  {
+   "id": "diop",
+   "name": "Abdoulaye Diop",
+   "initials": "AD",
+   "role": "Foreign minister of Mali",
+   "side": "mali",
+   "country": "Mali",
+   "x": null,
+   "advocates": "He argues that foreign powers are backing armed groups in the Sahel and that Mali must choose its own partners.",
+   "detail": "He put Mali's case at the UN in September and at the Doha Forum in December. He accuses Ukraine of sponsoring terrorism, which Ukraine denies.",
+   "wants": [
+    "Respect for Mali's sovereignty",
+    "An end to foreign backing of armed groups"
+   ],
+   "lean": null,
+   "leanLabel": "Government minister",
+   "leanWhy": "He serves in a military-led government.",
+   "quotes": [
+    {
+     "text": "Mali's sovereignty is very precious to us, and it is not negotiable",
+     "where": "Speech at the UN General Assembly (translated)",
+     "via": "speech",
+     "date": "2026-09-28",
+     "post": null,
+     "source": "unga"
+    },
+    {
+     "text": "there are no good or bad terrorists",
+     "where": "Speech at the UN General Assembly (translated)",
+     "via": "speech",
+     "date": "2026-09-28",
+     "post": null,
+     "source": "infomatin"
+    }
+   ],
+   "sources": [
+    "unga",
+    "infomatin",
+    "leadership"
+   ],
+   "match": [
+    "abdoulaye diop"
+   ]
+  },
+  {
+   "id": "traore",
+   "name": "Ibrahim Traoré",
+   "initials": "IT",
+   "role": "Military ruler of Burkina Faso",
+   "side": "mali",
+   "country": "Burkina Faso",
+   "x": null,
+   "advocates": "He wants the three allied states to run their own security without Western involvement.",
+   "detail": "His country faces JNIM attacks and hosted the December summit of the Sahel alliance. The allies announced a joint force, but a Crisis Group analyst said it had not yet been seen deployed.",
+   "wants": [
+    "Western powers out of the Sahel",
+    "A joint Sahel force"
+   ],
+   "lean": null,
+   "leanLabel": "Military ruler",
+   "leanWhy": "He rules through the army and does not stand in party politics.",
+   "quotes": [
+    {
+     "text": "I have this advice for our Western friends: Leave us alone and go plunder somewhere else.",
+     "where": "Remarks to reporters, quoted by the Associated Press (translated)",
+     "via": "statement",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "apaes"
+    }
+   ],
+   "sources": [
+    "apaes"
+   ],
+   "match": [
+    "ibrahim traoré",
+    "ibrahim traore"
+   ]
+  },
+  {
+   "id": "ag-ghali",
+   "name": "Iyad Ag Ghali",
+   "initials": "IG",
+   "role": "Leader of JNIM",
+   "side": "jnim",
+   "country": "Mali",
+   "x": null,
+   "advocates": "His group wants to bring down the military governments of the Sahel and impose its form of Islamic rule.",
+   "detail": "He has led JNIM since it was formed in 2017. The International Criminal Court wants him on charges of war crimes and crimes against humanity. No recent public statement by him was found, so none is quoted here.",
+   "wants": [
+    "The military governments removed",
+    "Rule by sharia"
+   ],
+   "lean": null,
+   "leanLabel": "Jihadist leader",
+   "leanWhy": "He leads an armed group linked to al-Qaeda, not a political party.",
+   "quotes": [],
+   "sources": [
+    "icg",
+    "wikighali"
+   ],
+   "match": [
+    "ag ghali",
+    "ag ghaly"
+   ]
+  },
+  {
+   "id": "ag-acherif",
+   "name": "Bilal Ag Acherif",
+   "initials": "BA",
+   "role": "Leader of the Azawad Liberation Front",
+   "side": "fla",
+   "country": "Mali",
+   "x": null,
+   "advocates": "He wants northern Mali, which the group calls Azawad, freed from the military government's control.",
+   "detail": "He led an earlier Tuareg separatist movement and merged it into the FLA in November 2024. His forces held Kidal from April to October 2026. The quote below is from 2023, when fighting with the army had resumed.",
+   "wants": [
+    "Self-rule for Azawad",
+    "Protection for the people of the north"
+   ],
+   "lean": null,
+   "leanLabel": "Separatist leader",
+   "leanWhy": "He leads an armed separatist movement.",
+   "quotes": [
+    {
+     "text": "We are fighting to protect our people and to protect our very existence.",
+     "where": "Interview with Jeune Afrique, republished by EnQuete+ (translated)",
+     "via": "interview",
+     "date": "2023-10-25",
+     "post": null,
+     "source": "enquete"
+    }
+   ],
+   "sources": [
+    "enquete",
+    "wikiacherif",
+    "sahelfla"
+   ],
+   "match": [
+    "ag acherif"
+   ]
+  },
+  {
+   "id": "ramadane",
+   "name": "Mohamed Elmaouloud Ramadane",
+   "initials": "MR",
+   "role": "Spokesperson for the Azawad Liberation Front",
+   "side": "fla",
+   "country": "Mali",
+   "x": "MohmedRAMADANE",
+   "advocates": "He presents the FLA as a self-defence movement and rejects what he calls false accusations against it.",
+   "detail": "He is the group's main public voice. He confirmed that a first group of fighters trained in Ukraine but denied that Ukraine still trains or supplies them.",
+   "wants": [
+    "Outside understanding of the FLA's cause"
+   ],
+   "lean": null,
+   "leanLabel": "Separatist spokesperson",
+   "leanWhy": "He speaks for an armed separatist movement.",
+   "quotes": [
+    {
+     "text": "We firmly reject this accusation",
+     "where": "Statement on remarks by Algeria's foreign minister, quoted in an X post by the outlet Wasl News (translated)",
+     "via": "statement",
+     "date": "2026-11-28",
+     "post": null,
+     "source": "xwasl"
+    }
+   ],
+   "sources": [
+    "xramadane",
+    "xwasl",
+    "milafrica"
+   ],
+   "match": [
+    "ramadane",
+    "mouloud ramadan"
+   ]
+  }
+ ],
+ "sources": {
+  "apaes": {
+   "name": "Associated Press via Yahoo News, Sahel alliance summit",
+   "url": "https://www.yahoo.com/news/world/articles/sahel-junta-leaders-vow-fight-170445222.html",
+   "kind": "news"
+  },
+  "ajkidal": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Kidal report",
+   "url": "https://www.aljazeera.com/news/2026/10/6/tuareg-rebels-withdraw-from-strategic-town-of-kidal-in-northern-mali",
+   "kind": "news"
+  },
+  "cnbc": {
+   "name": "Reuters via CNBC Africa, FLA withdrawal",
+   "url": "https://www.cnbcafrica.com/2026/mali-separatists-announce-withdrawal-from-strategic-northern-mali-town",
+   "kind": "news"
+  },
+  "unga": {
+   "name": "allAfrica, Diop at the UN",
+   "url": "https://allafrica.com/stories/202610010132.html",
+   "kind": "news"
+  },
+  "infomatin": {
+   "name": "Info-Matin, Malian newspaper, Diop at the UN",
+   "url": "https://info-matin.ml/actualite/tribune-des-nations-unies-diop-reaffirme-la-main-tendue-du-mali-aux-groupes-armes/",
+   "kind": "news"
+  },
+  "leadership": {
+   "name": "Leadership, Nigerian newspaper, Diop on Ukraine",
+   "url": "https://leadership.ng/mali-renews-accusation-against-ukraine-over-sahel-insecurity/",
+   "kind": "news"
+  },
+  "egyptian": {
+   "name": "Reuters via Egyptian Gazette, JNIM statement",
+   "url": "https://egyptian-gazette.com/world/al-qaeda-linked-group-urges-mali-uprising-for-sharia-rule/",
+   "kind": "news"
+  },
+  "icg": {
+   "name": "International Crisis Group, November briefing on JNIM",
+   "url": "https://www.crisisgroup.org/brf/africa/burkina-faso-mali-niger/b213-handling-jnims-threat-sahels-urban-heartlands",
+   "kind": "news"
+  },
+  "sahelfla": {
+   "name": "Sahel Watch, regional monitoring site, FLA profile",
+   "url": "https://sahel.watch/en/fla-mali-azawad-liberation-front-2026/",
+   "kind": "news"
+  },
+  "sahelwatch": {
+   "name": "Sahel Watch, regional monitoring site, December overview",
+   "url": "https://sahel.watch/en/west-africa-geopolitical-economic-security-overview-december-2026/",
+   "kind": "news"
+  },
+  "adf": {
+   "name": "Africa Defense Forum, US military-funded magazine",
+   "url": "https://adf-magazine.com/2026/12/militant-groups-drone-attacks-surge-in-mali/",
+   "kind": "news"
+  },
+  "citizen": {
+   "name": "AFP via Citizen Digital, drone strike report",
+   "url": "https://citizen.digital/article/mali-military-strike-kills-10-civilians-relatives-local-officials-n395928",
+   "kind": "news"
+  },
+  "milafrica": {
+   "name": "Military Africa, on the Washington Post report",
+   "url": "https://www.military.africa/2026/12/ukraine-drones-training-mali-fla-rebels-washington-post/",
+   "kind": "news"
+  },
+  "rfi": {
+   "name": "RFI via allAfrica, French public broadcaster",
+   "url": "https://allafrica.com/stories/202604290105.html",
+   "kind": "news"
+  },
+  "koaci": {
+   "name": "KOACI, West African news site, Goita on extremism",
+   "url": "https://www.koaci.com/article/2026/12/04/mali/politique/mali-face-aux-chefs-coutumiers-assimi-goita-estime-que-la-reponse-militaire-ne-suffit-pas_203358.html",
+   "kind": "news"
+  },
+  "burkina24": {
+   "name": "Burkina24, Burkinabe news site, summit speech",
+   "url": "https://burkina24.com/2026/12/23/sommet-de-laes-le-general-darmee-assimi-goita-appelle-a-transformer-la-souverainete-politique-en-puissance-economique/",
+   "kind": "news"
+  },
+  "enquete": {
+   "name": "EnQuete+, Senegalese newspaper, Ag Acherif interview",
+   "url": "https://www.enqueteplus.com/content/interview-bilal-ag-acherif-%E2%80%9Cdepuis-son-arriv%C3%A9e-au-pouvoir-la-junte-dirig%C3%A9e-par-assimi-go%C3%AFta",
+   "kind": "news"
+  },
+  "wikimali": {
+   "name": "Wikipedia, 2026 in Mali",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Mali",
+   "kind": "news"
+  },
+  "wikighali": {
+   "name": "Wikipedia, Iyad Ag Ghali",
+   "url": "https://en.wikipedia.org/wiki/Iyad_Ag_Ghali",
+   "kind": "news"
+  },
+  "wikiacherif": {
+   "name": "Wikipedia, Bilal Ag Acherif",
+   "url": "https://en.wikipedia.org/wiki/Bilal_Ag_Acherif",
+   "kind": "news"
+  },
+  "xramadane": {
+   "name": "X, account of Mohamed Elmaouloud Ramadane",
+   "url": "https://x.com/mohmedramadane",
+   "kind": "primary"
+  },
+  "xwasl": {
+   "name": "X, post by Wasl News quoting the FLA spokesperson",
+   "url": "https://x.com/waslnew/status/2126720552752574586",
+   "kind": "news"
+  },
+  "hnv": {
+   "name": "New Vision, Mali's turmoil since 2012",
+   "url": "https://www.newvision.co.ug/category/world/malis-jihadist-and-rebel-turmoil-since-2012-NV_232604_042026",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, Mali one week after the April attacks",
+   "url": "https://www.aljazeera.com/news/2026/5/5/whats-happening-in-mali-one-week-after-attack-by-armed-groups-all-we-know",
+   "kind": "news"
+  }
+ },
+ "map": "Sahel",
+ "history": [
+  {
+   "date": "2012-03",
+   "text": "Soldiers overthrow Mali's president over his handling of a Tuareg-led rebellion and the Islamist advance in the north.",
+   "source": "hnv"
+  },
+  {
+   "date": "2013",
+   "text": "France sends troops, who partly push the jihadists back.",
+   "source": "hnv"
+  },
+  {
+   "date": "2015",
+   "text": "The government and northern separatist groups sign a peace agreement.",
+   "source": "hnv"
+  },
+  {
+   "date": "2020",
+   "text": "Soldiers overthrow President Ibrahim Boubacar Keita.",
+   "source": "hnv"
+  },
+  {
+   "date": "2021",
+   "text": "A second coup brings General Assimi Goita to power.",
+   "source": "hnv"
+  },
+  {
+   "date": "2021-12",
+   "text": "Goita invites the Russian mercenary group Wagner to support his government.",
+   "source": "haj"
+  },
+  {
+   "date": "2023-11",
+   "text": "The army and Wagner fighters capture Kidal, a rebel stronghold.",
+   "source": "hnv"
+  },
+  {
+   "date": "2024-01",
+   "text": "The military government ends the 2015 peace agreement.",
+   "source": "hnv"
+  },
+  {
+   "date": "2024-07",
+   "text": "The army and its Russian allies suffer heavy losses near Tinzaouatene.",
+   "source": "hnv"
+  },
+  {
+   "date": "2025-09",
+   "text": "JNIM starts blocking towns and fuel convoys to choke Mali's economy.",
+   "source": "hnv"
+  },
+  {
+   "date": "2026-04-25",
+   "text": "JNIM and the FLA attack military sites across Mali, including in Bamako, and say they have captured Kidal. Defence Minister Sadio Camara is killed.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-05-04",
+   "text": "State TV reports that Goita has taken over as defence minister.",
+   "source": "haj"
+  }
+ ]
+}

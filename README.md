@@ -21,6 +21,7 @@ Then open http://localhost:8000. To host it, serve only the `site` folder.
 | `site/places.js`, `site/map.js` | Country names, and the map outlines |
 | `site/offices.js`, `site/offices.css` | The national statistics office of each place, with its website, and the look of that list. A 0 after a link means it did not open when checked |
 | `site/app.js`, `site/style.css`, `site/art.js` | Layout, charts, colors and drawings |
+| `site/wars-map.js`, `site/wars/` | The Wars tab: the map, and one file per war with each side's case, quotes, history and sources. Both are copied from the war news project, so change them there first |
 | `data/wdi.json` | The World Bank numbers as downloaded, already rounded for display |
 | `scripts/build_data.py` | Makes `facts.csv` and `places.js` from `data/wdi.json`, and drops the numbers that look wrong |
 | `scripts/build_map.js` | Makes `map.js`. Needs the npm packages `d3-geo`, `topojson-client`, `i18n-iso-countries` and `world-atlas` |
@@ -29,6 +30,8 @@ Then open http://localhost:8000. To host it, serve only the `site` folder.
 Run the scripts from the top folder, for example `python3 scripts/build_data.py`.
 
 ## Where the numbers come from
+
+The Wars tab is separate: it is based on news reports and official statements, each linked on the page.
 
 All numbers come from the World Bank's [World Development Indicators](https://datacatalog.worldbank.org/search/dataset/0037712), release of December 16, 2026, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The World Bank gathers them from UN agencies, the IMF and national statistics offices, and does not endorse this site. We rounded the numbers, shortened some country names, worked out ranks and changes, and left out a few values that look wrong. Those are listed on the site's sources page.
 

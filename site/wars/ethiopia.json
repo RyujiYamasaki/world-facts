@@ -1,0 +1,650 @@
+{
+ "slug": "ethiopia",
+ "title": "Ethiopia and the Tigrayan-led alliance",
+ "place": "Northern Ethiopia, Horn of Africa",
+ "lat": 14.0,
+ "lon": 38.8,
+ "began": "September 2026 (renewed; earlier war 2020 to 2022)",
+ "status": "Active",
+ "updated": "2026-12-30",
+ "line": "Ethiopia's army holds Tigray's main cities, but Tigrayan fighters are carrying out ambushes near the Eritrean border and there is no ceasefire.",
+ "summary": "Fighting resumed on September 23, 2026 between Ethiopia's federal government and an alliance led by the Tigray People's Liberation Front (TPLF), four years after a peace deal ended their last war. Federal forces took the regional capital, Mekelle, in early October and set up an interim administration that the TPLF rejects. Ethiopia accuses Eritrea of joining the war, Eritrea accuses Ethiopia of aggression, and the two have cut diplomatic ties.",
+ "toll": "There is no verified toll for the renewed war: a doctor told the BBC that 52 civilians were killed in and around Alamata in three days in late September. UNHCR counted 761,284 displaced people in Tigray at the end of August 2026, before the fighting resumed.",
+ "tollSource": "govuk",
+ "sides": [
+  {
+   "id": "federal",
+   "name": "Ethiopian federal government",
+   "short": "Ethiopia",
+   "with": "With the Tigray Peace Force and Amhara regional forces",
+   "case": "The government says the TPLF joined with outside forces to overthrow it and broke the 2022 peace deal. It says it acted to restore order in Tigray and to defend the country from an Eritrean invasion. It says it is still committed to the peace deal.",
+   "wants": [
+    "TPLF disarmed",
+    "A new regional government after an interim period",
+    "Eritrean troops out",
+    "Red Sea access through talks"
+   ],
+   "sources": [
+    "ajmek",
+    "aj109",
+    "xreda",
+    "intelli"
+   ]
+  },
+  {
+   "id": "tigray",
+   "name": "TPLF and the Alliance for Survival",
+   "short": "TPLF alliance",
+   "with": "Amhara Fano National Movement, Oromo Liberation Army and others; Ethiopia says Eritrea, Egypt and Sudan back it, which all three deny",
+   "case": "The TPLF says the 2022 peace deal has in effect collapsed and that its people face a threat to their existence. The alliance says it took up arms because no peaceful path was left. It says it wants a transitional government in place of Prime Minister Abiy Ahmed's.",
+   "wants": [
+    "Abiy's government removed",
+    "An inclusive transitional government",
+    "Aid access to conflict areas"
+   ],
+   "sources": [
+    "ajmek",
+    "umdally",
+    "eadaily"
+   ]
+  },
+  {
+   "id": "eritrea",
+   "name": "Eritrea",
+   "short": "Eritrea",
+   "with": "Joint declarations with Egypt, Sudan and Somalia",
+   "case": "Eritrea says Ethiopia is the aggressor and wants to seize its Red Sea port of Assab. It denies backing the TPLF. It says Ethiopia uses a claim of self-defence to cover its own war plans.",
+   "wants": [
+    "Its sovereignty and coastline respected",
+    "No Ethiopian claim on Assab"
+   ],
+   "sources": [
+    "aj109",
+    "aj107",
+    "xyem1007"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Others",
+   "with": "United Nations, African Union, United States",
+   "case": "The UN is calling for an immediate end to the fighting and a return to dialogue under the 2022 peace deal. The United States has urged Ethiopia and Eritrea to carry out their 2000 border agreement in full.",
+   "wants": [
+    "An end to hostilities",
+    "Return to the Pretoria peace deal",
+    "Aid access"
+   ],
+   "sources": [
+    "un1010",
+    "intelli"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Did Eritrea invade northern Ethiopia?",
+   "a": [
+    "Ethiopia says yes",
+    "It told the UN that Eritrean troops had advanced up to 60 km into Tigray."
+   ],
+   "b": [
+    "Eritrea rejects this",
+    "It says Ethiopia has waged a war of aggression against it for more than three years."
+   ],
+   "known": "Witnesses told Reuters they saw dozens of Eritrean soldiers drive through Adigrat on October 7. The UN chief said he was deeply worried by reports of Eritrean forces in the country. The size of the force is not independently confirmed.",
+   "sources": [
+    "aj109",
+    "aj107",
+    "un1010"
+   ]
+  },
+  {
+   "q": "Is the war in Tigray over?",
+   "a": [
+    "A federal adviser said it was",
+    "Getachew Reda said in October that the war was over and the TPLF could not come back."
+   ],
+   "b": [
+    "The TPLF says it is still fighting",
+    "Its leader said after losing Mekelle that his forces would go on."
+   ],
+   "known": "Research group Critical Threats was still recording ambushes, clashes and drone strikes in Tigray in December. Most casualty claims come from the two sides and are not verified.",
+   "sources": [
+    "umdreda",
+    "stdeb",
+    "ctpdec22"
+   ]
+  },
+  {
+   "q": "Who killed 14 civilians at Rama?",
+   "a": [
+    "Federal authorities have not explained",
+    "Human Rights Watch said the defence ministry did not reply to its questions."
+   ],
+   "b": [
+    "Witnesses blame an Ethiopian drone",
+    "They said the TPLF had already left the town and no forces were there."
+   ],
+   "known": "Human Rights Watch interviewed witnesses and reviewed photos and videos. It said the October 30 strike appeared to come from an Ethiopian government drone and should be investigated as a possible war crime.",
+   "sources": [
+    "hrw"
+   ]
+  },
+  {
+   "q": "Do Eritrea, Egypt and Sudan back the Tigrayan alliance?",
+   "a": [
+    "Ethiopia says yes",
+    "It accuses all three of supporting the armed groups."
+   ],
+   "b": [
+    "All three deny it",
+    "Eritrea says Ethiopia blames its neighbours for conflicts it caused itself."
+   ],
+   "known": "Critical Threats reported that open-source analysis placed Tigrayan bases inside Eritrea in December. It could not confirm claims that Eritrean forces took part in Tigrayan attacks.",
+   "sources": [
+    "aj107",
+    "ctpdec22",
+    "ctpdec8",
+    "xyem0928"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-01",
+   "text": "Ethiopia said it would close its embassy in Asmara and expel 10 Eritrean diplomats, and Eritrea cut all ties.",
+   "source": "aj102"
+  },
+  {
+   "date": "2026-10-03",
+   "text": "Federal and allied forces entered Mekelle after the TPLF withdrew.",
+   "source": "ajmek"
+  },
+  {
+   "date": "2026-10-08",
+   "text": "Ethiopia accused Eritrea of an invasion in a letter to the UN Security Council; Eritrea rejected the charge.",
+   "source": "aj109"
+  },
+  {
+   "date": "2026-10-09",
+   "text": "The UN Secretary-General called for an immediate end to the fighting in northern Ethiopia.",
+   "source": "un1010"
+  },
+  {
+   "date": "2026-10-30",
+   "text": "A drone strike on a grain truck in Rama killed 14 civilians, Human Rights Watch later reported.",
+   "source": "hrw"
+  },
+  {
+   "date": "2026-11-26",
+   "text": "Prime Minister Abiy Ahmed told parliament Ethiopia would seek Red Sea access through talks and would not invade Eritrea.",
+   "source": "intelli"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "Federal and Tigrayan forces clashed at Dawhan near the Eritrean border, where a strike reportedly caused civilian casualties.",
+   "source": "ctpdec8"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "Tigrayan forces claimed an ambush near Rama, as one conflict tracker reported federal troops pulling back from the town.",
+   "source": "ctpdec22"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Sudan declared Ethiopia an aggressor state over fighting on their shared border, adding to regional tension.",
+   "source": "intelli"
+  }
+ ],
+ "people": [
+  {
+   "id": "abiy",
+   "name": "Abiy Ahmed",
+   "initials": "AA",
+   "role": "Prime minister of Ethiopia",
+   "side": "federal",
+   "country": "Ethiopia",
+   "x": "AbiyAhmedAli",
+   "advocates": "He wants the TPLF out of power in Tigray and says Ethiopia must gain access to the Red Sea through talks.",
+   "detail": "He was sworn in for another five-year term in October 2026 as his army took Tigray's main towns. He set up an interim administration for Tigray. He denies planning to invade Eritrea.",
+   "wants": [
+    "Federal control of Tigray",
+    "Red Sea access",
+    "A stronger army to deter attack"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "He leads the Prosperity Party, a broad governing party that does not campaign on a clear left or right platform.",
+   "quotes": [
+    {
+     "text": "We will not invade. There is no need for invasion, we want it peacefully, through talks.",
+     "where": "Speech to parliament (translated)",
+     "via": "speech",
+     "date": "2026-11-26",
+     "post": null,
+     "source": "intelli"
+    },
+    {
+     "text": "Our comprehensive efforts to sustainably ensure our country's peace and security have reached a new milestone today.",
+     "where": "",
+     "via": "x",
+     "date": "2026-10-28",
+     "post": "https://x.com/AbiyAhmedAli/status/2115391210256785580",
+     "source": "xabiy1028"
+    }
+   ],
+   "sources": [
+    "intelli",
+    "aj107",
+    "xabiy1028"
+   ],
+   "match": [
+    "abiy"
+   ]
+  },
+  {
+   "id": "gedion",
+   "name": "Gedion Timothewos",
+   "initials": "GT",
+   "role": "Foreign minister of Ethiopia",
+   "side": "federal",
+   "country": "Ethiopia",
+   "x": null,
+   "advocates": "He is asking the UN to recognise Ethiopia's right to defend itself against Eritrea.",
+   "detail": "In October he wrote to the Security Council that Eritrean troops had moved up to 60 km into Tigray and must leave. Eritrea rejects the claim.",
+   "wants": [
+    "Eritrean withdrawal",
+    "UN backing for Ethiopia's case"
+   ],
+   "lean": null,
+   "leanLabel": "Government minister",
+   "leanWhy": "He serves in the Prosperity Party government, which has no clear left or right platform.",
+   "quotes": [
+    {
+     "text": "It is a blatant act of aggression that engages Ethiopia's inherent right to self-defence",
+     "where": "Letter to the UN Security Council",
+     "via": "statement",
+     "date": "2026-10-08",
+     "post": null,
+     "source": "aj109"
+    }
+   ],
+   "sources": [
+    "aj109"
+   ],
+   "match": [
+    "gedion",
+    "gideon timoth"
+   ]
+  },
+  {
+   "id": "getachew",
+   "name": "Getachew Reda",
+   "initials": "GR",
+   "role": "Adviser to the prime minister; former interim president of Tigray",
+   "side": "federal",
+   "country": "Ethiopia",
+   "x": "reda_getachew",
+   "advocates": "He wants the TPLF leadership shut out of Tigray and new regional elections held.",
+   "detail": "He was once a senior TPLF figure and broke with its leaders. In October he said the war was over. Clashes have continued since then.",
+   "wants": [
+    "TPLF leaders removed",
+    "Regional elections",
+    "Displaced people returned"
+   ],
+   "lean": null,
+   "leanLabel": "Government adviser",
+   "leanWhy": "His public role is about Tigray and security, not left or right policy.",
+   "quotes": [
+    {
+     "text": "an alliance with internal and external forces with an axe to grind against the Ethiopian federal government",
+     "where": "(excerpt), on what he says the TPLF had denied entering",
+     "via": "x",
+     "date": "2026-08-08",
+     "post": "https://x.com/reda_getachew/status/2086183182223728951",
+     "source": "xreda"
+    },
+    {
+     "text": "Where we have a clear knowledge of the presence, we clearly instructed RSF forces to leave Ethiopian territory",
+     "where": "Interview with Al Jazeera on the Sudan border dispute (reported December 27)",
+     "via": "interview",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "aj1227"
+    }
+   ],
+   "sources": [
+    "umdreda",
+    "xreda",
+    "aj1227"
+   ],
+   "match": [
+    "getachew reda",
+    "getachew k reda"
+   ]
+  },
+  {
+   "id": "debretsion",
+   "name": "Debretsion Gebremichael",
+   "initials": "DG",
+   "role": "Chairman of the TPLF",
+   "side": "tigray",
+   "country": "Ethiopia (Tigray)",
+   "x": null,
+   "advocates": "He says Tigrayan forces will keep fighting federal troops despite losing the region's main towns.",
+   "detail": "He leads the TPLF, which governed Tigray until federal forces took Mekelle in October. He rejects the interim administration set up by Abiy. His battlefield claims have not been independently verified.",
+   "wants": [
+    "TPLF rule restored in Tigray",
+    "Wider alliance against the federal government"
+   ],
+   "lean": null,
+   "leanLabel": "Regional party leader",
+   "leanWhy": "His party is now an armed movement, and the war rather than left or right policy defines it.",
+   "quotes": [
+    {
+     "text": "Tigray will remain a graveyard for its enemies.",
+     "where": "Remarks on Tigrayan television (translated, reported October 23)",
+     "via": "interview",
+     "date": "2026-10-23",
+     "post": null,
+     "source": "stdeb"
+    },
+    {
+     "text": "There are other alliance forces that should join.",
+     "where": "Interview with Weyin Media (translated, reported September 12)",
+     "via": "interview",
+     "date": "2026-09-12",
+     "post": null,
+     "source": "eadaily"
+    }
+   ],
+   "sources": [
+    "stdeb",
+    "eadaily"
+   ],
+   "match": [
+    "debretsion"
+   ]
+  },
+  {
+   "id": "amanuel",
+   "name": "Amanuel Assefa",
+   "initials": "AA",
+   "role": "Deputy chairman of the TPLF",
+   "side": "tigray",
+   "country": "Ethiopia (Tigray)",
+   "x": null,
+   "advocates": "He argues that armed struggle became necessary because no peaceful political route was left.",
+   "detail": "He speaks for the TPLF in the Alliance for Survival, which groups it with Amhara, Oromo and other armed movements. The alliance held its first press conference in late September.",
+   "wants": [
+    "Abiy's government replaced",
+    "A transitional government"
+   ],
+   "lean": null,
+   "leanLabel": "Regional party leader",
+   "leanWhy": "His party is now an armed movement, and the war rather than left or right policy defines it.",
+   "quotes": [
+    {
+     "text": "Armed struggle is a political instrument.",
+     "where": "Alliance press conference (translated)",
+     "via": "statement",
+     "date": "2026-09-27",
+     "post": null,
+     "source": "umdally"
+    }
+   ],
+   "sources": [
+    "umdally",
+    "umdreda"
+   ],
+   "match": [
+    "amanuel assefa"
+   ]
+  },
+  {
+   "id": "yemane",
+   "name": "Yemane Gebremeskel",
+   "initials": "YG",
+   "role": "Information minister of Eritrea",
+   "side": "eritrea",
+   "country": "Eritrea",
+   "x": "hawelti",
+   "advocates": "He argues that Ethiopia is waging a war of aggression to take Eritrean territory on the Red Sea.",
+   "detail": "He is Eritrea's main public voice, mostly on X. Asked about reports of Eritrean troops in Tigray, he did not deny a crossing but accused Ethiopia of inventing a self-defence story.",
+   "wants": [
+    "Ethiopia to drop claims on Eritrean ports",
+    "Outside pressure on Ethiopia"
+   ],
+   "lean": null,
+   "leanLabel": "Government minister",
+   "leanWhy": "Eritrea has one legal party and no national elections.",
+   "quotes": [
+    {
+     "text": "The Potemkin Party regime has been incessantly beating the drums of war",
+     "where": "(excerpt), using his nickname for Ethiopia's ruling Prosperity Party",
+     "via": "x",
+     "date": "2026-10-07",
+     "post": "https://x.com/hawelti/status/2107859550359674907",
+     "source": "xyem1007"
+    },
+    {
+     "text": "a fallacious narrative of 'self-defense' to rationalise and camouflage its war of aggression.",
+     "where": "Quoted by Al Jazeera",
+     "via": "x",
+     "date": "2026-10-07",
+     "post": null,
+     "source": "aj107"
+    }
+   ],
+   "sources": [
+    "aj107",
+    "aj109",
+    "xyem1007"
+   ],
+   "match": [
+    "yemane"
+   ]
+  },
+  {
+   "id": "guterres",
+   "name": "António Guterres",
+   "initials": "AG",
+   "role": "UN Secretary-General",
+   "side": "others",
+   "country": "United Nations",
+   "x": null,
+   "advocates": "He wants all sides to stop fighting and return to the 2022 peace deal.",
+   "detail": "In October he said he was deeply worried by reports of Eritrean forces in Ethiopia. He warned that the fighting could destabilise the region and offered to mediate.",
+   "wants": [
+    "An immediate end to hostilities",
+    "Dialogue under the Pretoria deal"
+   ],
+   "lean": null,
+   "leanLabel": "UN official",
+   "leanWhy": "He holds a non-party UN post.",
+   "quotes": [],
+   "sources": [
+    "un1010"
+   ],
+   "match": [
+    "guterres"
+   ]
+  }
+ ],
+ "sources": {
+  "ajmek": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Mekelle report",
+   "url": "https://www.aljazeera.com/news/2026/10/5/ethiopias-forces-retake-mekelle-amid-renewed-tigray-fighting",
+   "kind": "news"
+  },
+  "aj102": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, diplomatic break",
+   "url": "https://www.aljazeera.com/news/2026/10/2/ethiopia-eritrea-break-ties-does-the-conflict-risk-becoming-regional-war",
+   "kind": "news"
+  },
+  "aj107": {
+   "name": "Reuters via Al Jazeera, Eritrean troops seen in Tigray",
+   "url": "https://www.aljazeera.com/news/2026/10/7/witnesses-spot-eritrean-troops-inside-northern-ethiopia-as-tensions-flare",
+   "kind": "news"
+  },
+  "aj109": {
+   "name": "AFP and Reuters via Al Jazeera, rival accusations",
+   "url": "https://www.aljazeera.com/news/2026/10/9/ethiopia-and-eritrea-accuse-one-another-of-launching-war",
+   "kind": "news"
+  },
+  "aj1227": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Sudan border",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+   "kind": "news"
+  },
+  "un1010": {
+   "name": "UN News, United Nations news service",
+   "url": "https://news.un.org/en/story/2026/10/1168570",
+   "kind": "primary"
+  },
+  "govuk": {
+   "name": "UK Home Office, country bulletin on Tigray",
+   "url": "https://www.gov.uk/government/publications/ethiopia-country-policy-and-information-notes/country-bulletin-ethiopia-humanitarian-situation-in-tigray-accessible",
+   "kind": "primary"
+  },
+  "intelli": {
+   "name": "bne IntelliNews, year-end report on Ethiopia and Eritrea",
+   "url": "https://www.intellinews.com/ethiopia-and-eritrea-head-into-2027-with-the-risk-of-war-rising/",
+   "kind": "news"
+  },
+  "hrw": {
+   "name": "The Defense Post, on the Human Rights Watch report",
+   "url": "https://thedefensepost.com/2026/12/17/apparent-ethiopian-drone-strike/",
+   "kind": "news"
+  },
+  "ctpdec22": {
+   "name": "Critical Threats Project, US research group, December 22 review",
+   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review",
+   "kind": "news"
+  },
+  "ctpdec8": {
+   "name": "Critical Threats Project, US research group, December 8 review",
+   "url": "https://www.criticalthreats.org/briefs/ethiopia-war-security-review/december-8-2026",
+   "kind": "news"
+  },
+  "umdreda": {
+   "name": "UMD Media, Ethiopia-focused news site, Getachew Reda",
+   "url": "https://www.umdmedia.com/article/getachew-reda-tigray-to-remain-under-federal-command-post-for-six-months-before-elections-declares-war-over-as-tplf-vows-counteroffensive",
+   "kind": "news"
+  },
+  "umdally": {
+   "name": "UMD Media, Ethiopia-focused news site, alliance press conference",
+   "url": "https://www.umdmedia.com/article/ethiopias-alliance-for-survival-uses-first-press-conference-to-define-political-military-and-post-abiy-ahmed-transitional-agenda",
+   "kind": "news"
+  },
+  "stdeb": {
+   "name": "The Sudan Times, Debretsion's remarks",
+   "url": "https://thesudantimes.com/africa/tigray-rebels-vow-to-fight-on-despite-ethiopian-army-gains/",
+   "kind": "news"
+  },
+  "eadaily": {
+   "name": "The East African Daily, Debretsion interview report",
+   "url": "https://theeastafricandaily.com/2026/09/12/ethiopias-tigray-leader-says-alliance-with-opposition-forces-has-its-own-leadership-plan/",
+   "kind": "news"
+  },
+  "xabiy1028": {
+   "name": "X, post by Abiy Ahmed, October 28",
+   "url": "https://x.com/AbiyAhmedAli/status/2115391210256785580",
+   "kind": "primary"
+  },
+  "xreda": {
+   "name": "X, post by Getachew Reda, August 8",
+   "url": "https://x.com/reda_getachew/status/2086183182223728951",
+   "kind": "primary"
+  },
+  "xyem1007": {
+   "name": "X, post by Yemane Gebremeskel, October 7",
+   "url": "https://x.com/hawelti/status/2107859550359674907",
+   "kind": "primary"
+  },
+  "xyem0928": {
+   "name": "X, post by Yemane Gebremeskel, September 28",
+   "url": "https://x.com/hawelti/status/2104479781043531776",
+   "kind": "primary"
+  },
+  "haj": {
+   "name": "Al Jazeera, timeline of the Tigray conflict",
+   "url": "https://www.aljazeera.com/news/2022/11/10/two-years-of-ethiopias-tigray-conflict-a-timeline",
+   "kind": "news"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Ethiopia",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ethiopia",
+   "kind": "news"
+  },
+  "haj2": {
+   "name": "Al Jazeera, on fighting widening across Ethiopia",
+   "url": "https://www.aljazeera.com/news/2026/9/24/fighting-widens-across-ethiopia-as-tigray-clashes-escalate",
+   "kind": "news"
+  }
+ },
+ "map": "Ethiopia",
+ "history": [
+  {
+   "date": "2018-03-28",
+   "text": "Abiy Ahmed becomes prime minister after protests. He makes peace with Eritrea later that year.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2020-09",
+   "text": "Tigray holds regional elections in defiance of the federal government, which had postponed the national vote.",
+   "source": "haj"
+  },
+  {
+   "date": "2020-11-04",
+   "text": "Abiy sends troops into Tigray after an attack on army camps that he blames on the TPLF.",
+   "source": "haj"
+  },
+  {
+   "date": "2021-03-23",
+   "text": "Abiy admits that Eritrean troops entered Tigray, after months of denial.",
+   "source": "haj"
+  },
+  {
+   "date": "2021-06-28",
+   "text": "Tigrayan forces retake the regional capital, Mekelle, and the government declares a ceasefire.",
+   "source": "haj"
+  },
+  {
+   "date": "2021-11-02",
+   "text": "Ethiopia declares a state of emergency as Tigrayan forces threaten to march on Addis Ababa.",
+   "source": "haj"
+  },
+  {
+   "date": "2022-08-24",
+   "text": "A truce agreed in March ends as fighting breaks out around Kobo.",
+   "source": "haj"
+  },
+  {
+   "date": "2022-11-02",
+   "text": "The government and the TPLF agree in Pretoria to stop fighting for good.",
+   "source": "haj"
+  },
+  {
+   "date": "2023",
+   "text": "Open conflict begins between the government and Fano fighters in Amhara.",
+   "source": "haj2"
+  },
+  {
+   "date": "2025",
+   "text": "The federal government bars the TPLF from the 2026 elections and limits funding to Tigray.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2026-09",
+   "text": "Seven armed groups, including the TPLF, form an alliance to remove Abiy's government.",
+   "source": "haj2"
+  },
+  {
+   "date": "2026-09-24",
+   "text": "A TPLF official says an offensive has begun around southern Tigray. Fighting spreads to Afar and Amhara.",
+   "source": "haj2"
+  }
+ ]
+}
