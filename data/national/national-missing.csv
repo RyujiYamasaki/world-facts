@@ -93,6 +93,7 @@ NLD,Life expectancy: We have not found this figure in the tables we read.
 NZL,Population: We did not find a data file for this on the office's site.
 NZL,"Life expectancy: In the tables we read, the office gives this for men and women separately, not together."
 PAN,"Inflation: The files we could read cover only a few months, which is too short for a history."
+POL,"Life expectancy: The office publishes men and women apart, with no figure for both together."
 QAT,Inflation: We have not collected this figure yet.
 QAT,Unemployment: We have not collected this figure yet.
 QAT,Economic growth: We have not collected this figure yet.
@@ -217,7 +218,6 @@ PER,We looked briefly and found no terms on the office's website that allow reus
 PHL,"The office's website refuses automated requests, so we could not read its figures."
 PLW,We did not find clear permission to reuse this office's figures on the pages we read.
 PNG,"The office's site says all rights are reserved, so we do not reuse its figures."
-POL,"The office's data service limits how much we can ask for, and the limit was already used up."
 PRI,"The statistics office's website has a security certificate problem, so we could not read it safely."
 PRT,The office's website closed the connection each time we tried to read its figures.
 PRY,The statistics office's website closed the connection when we tried to read it.
