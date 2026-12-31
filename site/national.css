@@ -1,0 +1,6 @@
+/* Numbers from a country's own statistics office */
+.nat>p{max-width:66ch;margin:10px 0 20px}.natg{display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));align-items:start}
+.natg figure{margin:0;padding:20px;border-top:4px solid var(--b)}.natg h3{font-size:19px}.natg .big{display:block;font-size:clamp(24px,2.6vw,32px);line-height:1.15;letter-spacing:-.02em;font-weight:600;margin-top:6px}
+.natg .per{font-size:15px;margin:4px 0 12px}.natg .plot svg{height:190px}.natg .nt{font-size:14px;margin:12px 0 0}.natg figcaption{margin-top:12px}.natg figcaption details{margin:0}.natg figcaption details p{margin-bottom:8px;overflow-wrap:anywhere}
+.miss h3{font-size:18px;margin-bottom:8px}.miss p{max-width:72ch;margin:0 0 6px;font-size:16px}.nat .miss{margin-top:22px;background:var(--panel);border-radius:12px;padding:18px 22px}.gone p{font-size:15px;line-height:1.7}.natl a{display:inline-block;padding:8px 0;margin-right:20px;font-weight:600}
+.cred{margin-top:22px;font-size:14px;color:var(--soft)}.cred h3{font-size:15px;color:var(--ink);margin-bottom:6px}.cred p{max-width:90ch;margin-bottom:4px;overflow-wrap:anywhere}
