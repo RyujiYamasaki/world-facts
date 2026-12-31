@@ -15,9 +15,17 @@ BEL,Pay: This figure is not in the office's open data files that we read.
 BEL,Births: This figure is not in the office's open data files that we read.
 BEL,Deaths: This figure is not in the office's open data files that we read.
 BEL,Life expectancy: This figure is not in the office's open data files that we read.
+BFA,Unemployment: We have not collected this figure yet.
+BFA,Pay: We have not collected this figure yet.
+BFA,Births: We have not collected this figure yet.
+BFA,Deaths: We have not collected this figure yet.
+BFA,Life expectancy: We have not collected this figure yet.
 BHR,"Unemployment: The open data we found covers Bahraini citizens only, not everyone in the country."
 BHR,Pay: We have not collected this figure yet.
 BHR,Life expectancy: We have not collected this figure yet.
+BIH,Economic growth: The office's GDP file does not carry the open licence that its other files have.
+BIH,Population: We have not collected this figure yet.
+BIH,Life expectancy: We have not collected this figure yet.
 BRA,"Economic growth: The figure we have compares the last four quarters with the four before, which is a different measure from the one shown here."
 BRA,Births: We have not collected this figure yet.
 BRA,Deaths: We have not collected this figure yet.
@@ -27,6 +35,12 @@ BRB,Pay: We have not collected this figure yet.
 BRB,"Births: The office's web tables give birth rates, not the number of births."
 BRB,"Deaths: The office's web tables give death rates, not the number of deaths."
 BRB,Life expectancy: We have not collected this figure yet.
+CAF,"Unemployment: The table we found repeats international figures, not the office's own."
+CAF,"Economic growth: The office's spreadsheets we found show the economy in current prices, not real growth."
+CAF,Pay: We have not collected this figure yet.
+CAF,Births: We have not collected this figure yet.
+CAF,Deaths: We have not collected this figure yet.
+CAF,Life expectancy: We have not collected this figure yet.
 CAN,"Births: The office counts births from July to June, which does not fit calendar years."
 CHE,Inflation: This figure is not in the part of the office's data service that we read.
 CHE,Unemployment: This figure is not in the part of the office's data service that we read.
@@ -44,6 +58,8 @@ DMA,Unemployment: We have not collected this figure yet.
 DMA,Pay: We have not collected this figure yet.
 DMA,Population: We have not collected this figure yet.
 DMA,Life expectancy: We have not collected this figure yet.
+ECU,"Economic growth: The central bank publishes this, and its website closed the connection when we tried to read it."
+ECU,Pay: We have not collected this figure yet.
 FRA,Pay: We have not found a matching average pay figure in the data service.
 FRA,"Life expectancy: The office publishes men and women apart, with no figure for both together."
 GBR,Life expectancy: We have not read a UK figure for men and women together yet.
@@ -55,6 +71,10 @@ GHA,Life expectancy: We have not collected this figure yet.
 HKG,"Pay: The office publishes an index of pay in the tables we read, not an amount in dollars."
 HKG,Life expectancy: We have not found this figure in the data service.
 HRV,"Pay: The data service limits how much we can ask for, so we have not read the pay tables yet."
+IND,Population: We have not collected this figure yet.
+IND,Births: We have not collected this figure yet.
+IND,Deaths: We have not collected this figure yet.
+IND,Life expectancy: We have not collected this figure yet.
 IRL,"Life expectancy: The current figure for men and women together appears only in a comparison of European Union countries, which we have not used."
 ISL,"Life expectancy: The office publishes men and women apart, with no figure for both together."
 ISR,Unemployment: The part of the office's data service that lists this figure answered with errors.
@@ -75,6 +95,10 @@ JPN,Life expectancy: The data service we read has no figure for the whole countr
 KAZ,Economic growth: We have not collected this figure yet.
 KAZ,Pay: We have not collected this figure yet.
 KAZ,Life expectancy: We have not collected this figure yet.
+LBR,"Unemployment: We found only a single survey from 2017, not a regular series."
+LBR,Pay: We have not collected this figure yet.
+LBR,Births: We have not collected this figure yet.
+LBR,"Deaths: We found only one count, from the census, not a yearly series."
 LIE,Inflation: We found no inflation table in the data service.
 LIE,Economic growth: We have not collected this figure yet.
 LUX,"Life expectancy: In the tables we read, the office gives this for men and women separately, not together."
@@ -86,6 +110,12 @@ MDA,"Unemployment: The data service limits how much we can ask for, so we have n
 MDA,"Economic growth: The data service limits how much we can ask for, so we have not read this table yet."
 MDA,"Pay: The data service limits how much we can ask for, so we have not read this table yet."
 MDA,"Population: The data service limits how much we can ask for, so we have not read this table yet."
+MEX,"Unemployment: The open files we found hold survey answers from single households, not a finished rate."
+MEX,Pay: We have not collected this figure yet.
+MEX,Population: We have not collected this figure yet.
+MEX,"Births: The open files we found hold individual records, not yearly totals."
+MEX,"Deaths: The open files we found hold individual records, not yearly totals."
+MEX,Life expectancy: We have not collected this figure yet.
 MYS,Life expectancy: We have not found this figure in the open data service.
 NAM,Unemployment: We found no spreadsheet for this figure on the office's labour page.
 NAM,Pay: We have not collected this figure yet.
@@ -100,38 +130,55 @@ QAT,Economic growth: We have not collected this figure yet.
 QAT,Pay: We have not collected this figure yet.
 QAT,Life expectancy: We have not collected this figure yet.
 SRB,Life expectancy: The table we found covers only 2011 and 2022.
+SUR,"Unemployment: The office's survey series covers only Paramaribo and Wanica, not the whole country."
+SUR,Pay: We have not collected this figure yet.
+SUR,Life expectancy: We have not collected this figure yet.
 SVN,"Life expectancy: The office publishes men and women apart, with no figure for both together."
 SWE,"Life expectancy: The table we read gives men and women apart, with no figure for both together."
 TUN,Pay: We have not collected this figure yet.
 TUN,Life expectancy: We have not collected this figure yet.
+TUR,"Inflation: The office's data service needs a key, which we do not have."
+TUR,"Unemployment: The office's data service needs a key, which we do not have."
+TUR,"Economic growth: The office's data service needs a key, which we do not have."
+TUR,"Pay: The office's data service needs a key, which we do not have."
+TUR,"Births: The office's data service needs a key, which we do not have."
+TUR,"Deaths: The office's data service needs a key, which we do not have."
+TUR,"Life expectancy: The office's data service needs a key, which we do not have."
+UGA,"Unemployment: We found only single surveys years apart, not a regular series."
+UGA,"Pay: We found only single surveys years apart, not a regular series."
+UGA,Births: We have not collected this figure yet.
+UGA,Deaths: We have not collected this figure yet.
+UGA,Life expectancy: We have not collected this figure yet.
 UKR,Pay: The office's data service refused our request before we could read this figure.
 UKR,Births: The office's data service refused our request before we could read this figure.
 UKR,Deaths: The office's data service refused our request before we could read this figure.
 UKR,Life expectancy: The office's data service refused our request before we could read this figure.
+WSM,Unemployment: We have not collected this figure yet.
+WSM,Births: We have not collected this figure yet.
+WSM,Deaths: We have not collected this figure yet.
+WSM,Life expectancy: We have not collected this figure yet.
 ABW,"The statistics office's website shows a bot check to automated readers, and we did not try to get around it."
 AFG,The office's website closed the connection each time we tried to read its figures.
-AGO,We found no terms on the office's website that allow reuse of its figures.
-ALB,We did not find clear permission to reuse this office's figures on the pages we read.
-AND,We have not checked this office's figures yet.
+AGO,The office's website keeps all rights and gives no permission to reuse its figures.
+ALB,The office does not allow its publications to be copied for commercial gain.
+AND,"We could not read the office's site, because its pages need a full web browser."
 ARE,"The office's website refuses automated requests, so we could not read its figures."
 ARM,"The office's website says all rights are reserved, so we have not used its figures."
 ASM,We did not find clear permission to reuse this office's figures on the pages we read.
 AUS,"The office's website refuses automated requests, so we could not read its figures."
-AZE,We did not find clear permission to reuse this office's figures on the pages we read.
-BDI,We have not checked this office's figures yet.
+AZE,"The office's site asks users to name the source, but its policy document says the material cannot be copied."
+BDI,"The office's licence is on a data portal that shows a bot check to automated readers, so we could not read it."
 BEN,The statistics office's website returned an error when we tried to read it.
-BFA,We found no terms on the office's website that allow reuse of its figures.
 BGD,The office's site had a security certificate error when we tried it.
-BGR,"Reuse is allowed, but the data downloads we tried did not open."
-BHS,We have not checked this office's figures yet.
-BIH,We did not find clear permission to reuse this office's figures on the pages we read.
+BGR,The office's licence does not allow derived or collective works.
+BHS,We found no terms on the office's website that allow reuse of its figures.
 BLR,The office's website did not answer when we tried to read it.
 BLZ,The statistics office's website returned an error when we tried to read it.
-BMU,We found no terms on the office's website that allow reuse of its figures.
-BOL,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+BMU,The office's website keeps all rights and gives no permission to reuse its figures.
+BOL,The office's terms do not allow commercial use of its figures without its permission.
 BTN,"The office's site says all rights are reserved, so we do not reuse its figures."
-BWA,"The office allows reuse, but the only open spreadsheet we found stops in 2018 and newer figures are in PDF reports."
-CAF,We have not checked this office's figures yet.
+BWA,"The office allows reuse, but we found its recent figures only in PDF reports."
+CHI,"Jersey and Guernsey publish their figures separately, so there is no single figure to read. Guernsey also allows only private study and research."
 CHL,"The office allows reuse, but we could not get to its files with a plain automated request."
 CHN,The office's terms limit passing its figures on to others.
 CIV,The statistics office's website or its data pages refuse automated requests.
@@ -142,36 +189,34 @@ COM,"The statistics office's website has a security certificate problem, so we c
 CPV,The statistics office's website closed the connection when we tried to read it.
 CRI,The statistics office's website or its data pages refuse automated requests.
 CUB,The statistics office's website closed the connection when we tried to read it.
-CYM,We found no terms on the office's website that allow reuse of its figures.
+CYM,The office's website keeps all rights and gives no permission to reuse its figures.
 CYP,"We could not find the office's rules on reusing its figures, so we have not used them."
-DJI,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+DJI,We found no terms on the office's website that allow reuse of its figures.
 DNK,The office's website closed the connection each time we tried to read its figures.
 DOM,The statistics office's website or its data pages refuse automated requests.
 DZA,"The statistics office's website has a security certificate problem, so we could not read it safely."
-ECU,We looked briefly and found no terms on the office's website that allow reuse of its figures.
 EGY,The statistics office's website could not be read by a plain automated request.
-ERI,We have not checked this office's figures yet.
-ETH,We found no terms on the office's website that allow reuse of its figures.
-FJI,We did not find clear permission to reuse this office's figures on the pages we read.
+ERI,We found no website of a national statistics office.
+ETH,The office's website keeps all rights and gives no permission to reuse its figures.
+FJI,The office's terms do not allow its content to be reproduced.
 FRO,"The office's website refuses automated requests, so we could not read its figures."
 FSM,"The office's site says all rights are reserved, so we do not reuse its figures."
 GAB,The statistics office's website closed the connection when we tried to read it.
 GIB,The terms do not allow the figures to be sold on for profit.
 GIN,"The office's licence is on a data portal that shows a bot check to automated readers, so we could not read it."
-GMB,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-GNB,We have not checked this office's figures yet.
+GMB,We found no terms on the office's website that allow reuse of its figures.
+GNB,The office's website keeps all rights and gives no permission to reuse its figures.
 GNQ,The statistics office's website or its data pages refuse automated requests.
 GRC,"The office's open data service has a security certificate problem, so we could not read it safely."
 GRD,The statistics office's website or its data pages refuse automated requests.
 GRL,"We could not find the office's rules on reusing its figures, so we have not used them."
-GTM,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+GTM,We found no terms on the office's website that allow reuse of its figures.
 GUM,We did not find clear permission to reuse this office's figures on the pages we read.
 GUY,The statistics office's website or its data pages refuse automated requests.
-HND,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-HTI,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+HND,We found no terms on the office's website that allow reuse of its figures.
+HTI,The office's website keeps all rights and gives no permission to reuse its figures.
 IDN,"The office's website refuses automated requests, so we could not read its figures."
 IMN,"The office's website refuses automated requests, so we could not read its figures."
-IND,"The office allows reuse of some datasets only, and we could not confirm that these figures are among them."
 IRN,The office's website closed the connection each time we tried to read its figures.
 IRQ,We did not find clear permission to reuse this office's figures on the pages we read.
 JOR,"The office's data service refuses automated requests, so we could not read its figures."
@@ -181,91 +226,85 @@ KHM,We did not find clear permission to reuse this office's figures on the pages
 KIR,We did not find clear permission to reuse this office's figures on the pages we read.
 KNA,The statistics office's website stopped answering before we could read enough figures.
 KOR,The office's website closed the connection each time we tried to read its figures.
-KWT,"The office's site says all rights are reserved, so we do not reuse its figures."
-LAO,We could not find the figures on the office's website.
+KWT,"The office lets people download and copy its data, but does not say that the figures may be republished."
+LAO,We did not find clear permission to reuse this office's figures on the pages we read.
 LBN,We did not find clear permission to reuse this office's figures on the pages we read.
-LBR,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-LBY,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+LBY,The office's website keeps all rights and gives no permission to reuse its figures.
 LCA,The statistics office's website closed the connection when we tried to read it.
 LKA,"The office's site says all rights are reserved, so we do not reuse its figures."
-LSO,We found no terms on the office's website that allow reuse of its figures.
+LSO,The office's data policy does not allow commercial use of its reports.
 LTU,"The office's website refuses automated requests, so we could not read its figures."
-MAC,We did not find clear permission to reuse this office's figures on the pages we read.
-MAF,We have not checked this office's figures yet.
-MCO,"The office's site says all rights are reserved, so we do not reuse its figures."
-MDG,We found no terms on the office's website that allow reuse of its figures.
-MDV,We did not find clear permission to reuse this office's figures on the pages we read.
-MEX,"The office's data service needs a registered key, and we found no open file we could read."
+MAC,The terms of the government's website allow only non-commercial reuse.
+MAF,"France's statistics office allows reuse, but we found no figures for Saint Martin in a form we could read."
+MCO,The office's terms allow only personal use of its content.
+MDG,The office's website keeps all rights and gives no permission to reuse its figures.
+MDV,"The office's site says all rights are reserved, so we do not reuse its figures."
 MHL,"The office's site says all rights are reserved, so we do not reuse its figures."
 MKD,"We could not find the office's rules on reusing its figures, so we have not used them."
 MLI,The statistics office's website closed the connection when we tried to read it.
 MLT,"The office's website refuses automated requests, so we could not read its figures."
 MMR,The office's website returned an error when we tried to read it.
-MNE,"Reuse is allowed, but we found no data file that we could read simply."
 MNP,"The office's site says all rights are reserved, so we do not reuse its figures."
 MOZ,"The statistics office's website has a security certificate problem, so we could not read it safely."
-MRT,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-MWI,We found no terms on the office's website that allow reuse of its figures.
+MRT,The office's website keeps all rights and gives no permission to reuse its figures.
+MWI,The office's website keeps all rights and gives no permission to reuse its figures.
 NCL,The office does not allow electronic copying without its permission.
-NER,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+NER,"The office allows reuse, but we found its figures only in PDF reports."
 NGA,The statistics office's website closed the connection when we tried to read it.
 NIC,"The central bank's terms do not allow use for profit, and we found no other terms that allow reuse."
 NPL,We did not find clear permission to reuse this office's figures on the pages we read.
 NRU,We did not find clear permission to reuse this office's figures on the pages we read.
 OMN,"Reuse is allowed, but the data service refused our request."
-PAK,"The office's site says all rights are reserved, so we do not reuse its figures."
-PER,We looked briefly and found no terms on the office's website that allow reuse of its figures.
+PAK,The office's data policy does not let users pass its data on to others.
+PER,We found no terms on the office's website that allow reuse of its figures.
 PHL,"The office's website refuses automated requests, so we could not read its figures."
 PLW,We did not find clear permission to reuse this office's figures on the pages we read.
 PNG,"The office's site says all rights are reserved, so we do not reuse its figures."
 PRI,"The statistics office's website has a security certificate problem, so we could not read it safely."
+PRK,We found no website of a national statistics office.
 PRT,The office's website closed the connection each time we tried to read its figures.
 PRY,The statistics office's website closed the connection when we tried to read it.
 PSE,"The office's website has a security certificate problem, so we could not read it safely."
-PYF,"The office's site says all rights are reserved, so we do not reuse its figures."
+PYF,We did not find clear permission to reuse this office's figures on the pages we read.
 ROU,The office's website closed the connection each time we tried to read its figures.
 RUS,The office's website closed the connection each time we tried to read its figures.
 RWA,"The statistics office's website has a security certificate problem, so we could not read it safely."
-SAU,"Reuse is allowed, but we found no simple way to read the figures directly."
+SAU,"Reuse is allowed, but the office's site turned down our request."
 SDN,The statistics office's website returned an error when we tried to read it.
 SEN,"The statistics office's website has a security certificate problem, so we could not read it safely."
 SLB,We did not find clear permission to reuse this office's figures on the pages we read.
-SLE,"The office allows reuse, but we found its recent figures only in PDF reports, which we have not read."
-SLV,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-SMR,We did not find clear permission to reuse this office's figures on the pages we read.
+SLE,"The office allows reuse, but we found its recent figures only in PDF reports."
+SLV,We found no terms on the office's website that allow reuse of its figures.
+SMR,The office's site closed the connection when we tried it.
 SOM,"The office's data portal shows a bot check to automated readers, and we did not try to get around it."
-SSD,We have not checked this office's figures yet.
-STP,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-SUR,"The office allows reuse, but we found its recent figures only in PDF reports, which we have not read."
+SSD,The office's website keeps all rights and gives no permission to reuse its figures.
+STP,We found no terms on the office's website that allow reuse of its figures.
 SVK,"The office's website refuses automated requests, so we could not read its figures."
 SWZ,The statistics office's website closed the connection when we tried to read it.
-SXM,We have not checked this office's figures yet.
+SXM,We found no terms on the office's website that allow reuse of its figures.
 SYC,The office's terms require written consent to reuse its figures.
 SYR,"The office's site says all rights are reserved, so we do not reuse its figures."
-TCA,We found no terms on the office's website that allow reuse of its figures.
-TCD,We looked briefly and found no terms on the office's website that allow reuse of its figures.
-TGO,We found no terms on the office's website that allow reuse of its figures.
+TCA,The office's website keeps all rights and gives no permission to reuse its figures.
+TCD,The office's website keeps all rights and gives no permission to reuse its figures.
+TGO,The office's website keeps all rights and gives no permission to reuse its figures.
 THA,"The office's website refuses automated requests, so we could not read its figures."
-TJK,"Reuse is allowed, but the data service was not working when we tried it."
+TJK,"Reuse is allowed, but we found no data file with a series of figures."
 TKM,"The office's site says all rights are reserved, so we do not reuse its figures."
 TLS,"The office's site says all rights are reserved, so we do not reuse its figures."
 TON,We did not find clear permission to reuse this office's figures on the pages we read.
 TTO,The office's terms do not allow commercial use of its figures.
-TUR,"The office's site says all rights are reserved, so we do not reuse its figures."
 TUV,"The office's site says all rights are reserved, so we do not reuse its figures."
 TZA,The office's website keeps all rights and gives no permission to reuse its figures.
-UGA,"The office allows reuse, but we found its recent figures only in PDF reports, which we have not read."
-URY,We found no terms on the office's website that allow reuse of its figures.
+URY,The site's terms call its contents public but do not say that the figures may be reused.
 USA,"The labour statistics office refuses automated requests from us, and the data service of the Census Bureau needs a registered key."
 VCT,"The statistics office's website has a security certificate problem, so we could not read it safely."
 VEN,The statistics office's website closed the connection when we tried to read it.
-VGB,We found no terms on the office's website that allow reuse of its figures.
-VIR,We have not checked this office's figures yet.
-VNM,"The office's site says all rights are reserved, so we do not reuse its figures."
+VGB,The office's website keeps all rights and gives no permission to reuse its figures.
+VIR,We found no terms on the office's website that allow reuse of its figures.
+VNM,"The office's Vietnamese page asks users to name the source, but its English page says all rights are reserved."
 VUT,"The office's site says all rights are reserved, so we do not reuse its figures."
-WSM,"The office's site says all rights are reserved, so we do not reuse its figures."
 XKX,The office's website closed the connection each time we tried to read its figures.
-YEM,We have not checked this office's figures yet.
+YEM,We found no working website of the official statistics office.
 ZAF,"The statistics office's website shows a bot check to automated readers, and we did not try to get around it."
 ZMB,"The statistics office's website has a security certificate problem, so we could not read it safely."
 ZWE,The office's website keeps all rights and gives no permission to reuse its figures.
