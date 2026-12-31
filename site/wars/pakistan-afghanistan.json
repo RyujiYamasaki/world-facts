@@ -1,0 +1,646 @@
+{
+ "slug": "pakistan-afghanistan",
+ "title": "Pakistan and Afghanistan",
+ "place": "South Asia",
+ "lat": 33.3,
+ "lon": 69.9,
+ "began": "February 2026",
+ "status": "Escalating",
+ "updated": "2026-12-30",
+ "line": "Pakistan's military chiefs again demanded action against militants on December 30, a week after its air strikes killed civilians in eastern Afghanistan.",
+ "summary": "Pakistan says militants who attack its people are sheltered by the Taliban government in Kabul, and has bombed targets in Afghanistan since February 2026. The Taliban deny hosting them, say the strikes kill civilians, and have hit back across the border. Fighting eased in mid-November but flared again in December, and there is no agreed truce.",
+ "toll": "The UN mission counted more than 1,100 civilian deaths and injuries in Afghanistan from cross-border violence in 2026 by late September, and a Pakistani think tank counted 1,565 people killed in Pakistan in 2026 in militant attacks and security responses, not including militants.",
+ "tollSource": "ap-oct",
+ "sides": [
+  {
+   "id": "pakistan",
+   "name": "Pakistan",
+   "short": "Pakistan",
+   "with": "",
+   "case": "Islamabad says it is acting in self-defense against groups that plan attacks from Afghan soil, above all the Pakistani Taliban (TTP). It says its strikes are precise and hit militant sites. It also accuses India of backing some of the groups, which India denies.",
+   "wants": [
+    "Verifiable action against the TTP",
+    "No attacks launched from Afghan soil",
+    "The right to strike across the border"
+   ],
+   "sources": [
+    "nation",
+    "ap-dec",
+    "khaama",
+    "aj-1223"
+   ]
+  },
+  {
+   "id": "taliban",
+   "name": "Afghanistan's Taliban government",
+   "short": "Taliban",
+   "with": "",
+   "case": "Kabul says Pakistan is violating its sovereignty and killing civilians, many of them women and children. It denies harboring the TTP and says Pakistan's security problems are its own. It says it wants talks and good relations but will answer attacks.",
+   "wants": [
+    "An end to Pakistani strikes",
+    "Respect for Afghan sovereignty",
+    "Talks through mediators"
+   ],
+   "sources": [
+    "arab-mut",
+    "rferl",
+    "ap-dec",
+    "khaama"
+   ]
+  },
+  {
+   "id": "militants",
+   "name": "Pakistani Taliban (TTP) and allied militants",
+   "short": "TTP militants",
+   "with": "Allied armed groups in Pakistan",
+   "case": "The TTP seeks to overthrow Pakistan's government and impose its own form of Islamic rule. It says it targets security forces rather than civilians, a claim at odds with civilian deaths in militant attacks. Baloch separatist groups fight Pakistan separately and for different aims.",
+   "wants": [
+    "The end of Pakistan's current state",
+    "Control of the former tribal areas",
+    "Its own form of Islamic rule"
+   ],
+   "sources": [
+    "wiki-ttp",
+    "aj-bara",
+    "picss-ap",
+    "wiki-noor"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "UN, Qatar, Turkey, Saudi Arabia, China, Russia",
+   "case": "The UN mission records civilian harm and calls for restraint. Several states have hosted or offered talks, but none has produced a lasting truce.",
+   "wants": [
+    "De-escalation",
+    "Protection of civilians",
+    "A return to talks"
+   ],
+   "sources": [
+    "lwj-dec24",
+    "nation",
+    "lwj-oct12"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Who was killed in the December 23 strikes in Paktika?",
+   "a": [
+    "Pakistan says militants",
+    "It said the strikes hit a training center and killed at least 19 fighters, with precautions against civilian harm."
+   ],
+   "b": [
+    "The Taliban say civilians",
+    "They said 12 people were killed and about 20 wounded, mostly women and children."
+   ],
+   "known": "The UN mission confirmed at least eight civilians killed and 19 injured, including children. The militant toll has not been independently verified.",
+   "sources": [
+    "ap-dec",
+    "lwj-dec24",
+    "aj-1223"
+   ]
+  },
+  {
+   "q": "Does the Taliban government shelter the TTP?",
+   "a": [
+    "Pakistan says yes",
+    "It says the group's leaders and fighters live and plan attacks in Afghanistan."
+   ],
+   "b": [
+    "The Taliban say no",
+    "They say no such groups operate from Afghan soil and called a UN report on this baseless."
+   ],
+   "known": "UN sanctions monitors reported in December that 6,000 to 7,000 TTP fighters were in Afghanistan and that the Taliban continued to support them. The Taliban declined to meet the monitors.",
+   "sources": [
+    "thursday",
+    "arab-un",
+    "rferl"
+   ]
+  },
+  {
+   "q": "Was the Reko Diq mine attack planned in Afghanistan?",
+   "a": [
+    "Pakistan says yes",
+    "It says the December attack was run from Afghanistan with Indian backing, and cites intercepts."
+   ],
+   "b": [
+    "The Taliban deny it",
+    "Kabul denies any link, and India also denies involvement."
+   ],
+   "known": "The Baloch Liberation Front claimed the attack, which killed eight workers. The evidence Pakistan presented has not been independently verified.",
+   "sources": [
+    "lwj-dec10",
+    "lwj-dec24",
+    "aj-1223"
+   ]
+  },
+  {
+   "q": "Who bombed the funeral in Bara on December 24?",
+   "a": [
+    "Pakistan blames the TTP",
+    "Police said the attack had the group's hallmarks, and a minister linked it to Afghan soil."
+   ],
+   "b": [
+    "The TTP denies it",
+    "The group condemned the bombing and said it opposes attacks on funerals."
+   ],
+   "known": "At least 27 people were killed. No group had claimed the attack in the reports reviewed, and no proof has been published.",
+   "sources": [
+    "aj-bara",
+    "thursday-bara"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-09-30",
+   "text": "Pakistan struck Kunar and Helmand overnight, and the UN confirmed at least 10 civilians killed while Pakistan said it hit militants.",
+   "source": "ap-oct"
+  },
+  {
+   "date": "2026-10-05",
+   "text": "Regional talks in Moscow ended without a joint statement because Pakistan and the Taliban disagreed.",
+   "source": "lwj-oct12"
+  },
+  {
+   "date": "2026-10-19",
+   "text": "The two sides exchanged heavy fire for several hours along the Paktika border, and residents fled.",
+   "source": "lwj-oct29"
+  },
+  {
+   "date": "2026-10-27",
+   "text": "New border clashes in Paktika and South Waziristan killed at least one civilian, with each side saying the other fired first.",
+   "source": "lwj-oct29"
+  },
+  {
+   "date": "2026-12-03",
+   "text": "UN monitors reported 6,000 to 7,000 TTP fighters in Afghanistan and continued Taliban support for the group.",
+   "source": "thursday"
+  },
+  {
+   "date": "2026-12-08",
+   "text": "Pakistan said it struck Nimroz province over a deadly mine attack, and the Taliban said they hit back at a site in Balochistan.",
+   "source": "lwj-dec10"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "Pakistani strikes in Paktika killed at least eight civilians, according to the UN, and the Taliban said they struck North Waziristan in reply.",
+   "source": "lwj-dec24"
+  },
+  {
+   "date": "2026-12-24",
+   "text": "A suicide bomber killed at least 27 people at a funeral in Bara, northwest Pakistan, and the TTP denied involvement.",
+   "source": "aj-bara"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Pakistan's Foreign Ministry said talks depend on verifiable action, after the Taliban foreign minister called its demands unacceptable.",
+   "source": "khaama"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Pakistan's service chiefs urged the Taliban to take sustained action against militant sanctuaries.",
+   "source": "geo"
+  }
+ ],
+ "people": [
+  {
+   "id": "asif",
+   "name": "Khawaja Muhammad Asif",
+   "initials": "KA",
+   "role": "Defence Minister of Pakistan",
+   "side": "pakistan",
+   "country": "Pakistan",
+   "x": null,
+   "advocates": "Striking militants wherever they are, including inside Afghanistan, rather than relying on talks.",
+   "detail": "Asif declared an open war with the Taliban government in February 2026. On December 27 he said talks were not workable at present and that the Taliban only understand force. He also warned of a possible clash with India, while saying Pakistan does not want war.",
+   "wants": [
+    "Cross-border strikes on militants",
+    "An end to Taliban support for the TTP"
+   ],
+   "lean": 1,
+   "leanLabel": "Center-right",
+   "leanWhy": "He is a senior figure in the ruling PML-N, a center-right party.",
+   "quotes": [
+    {
+     "text": "Wherever terrorists are found, even across the border, we will eliminate them",
+     "where": "Remarks to reporters outside Parliament House, Islamabad",
+     "via": "statement",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "tribune-asif"
+    }
+   ],
+   "sources": [
+    "tribune-asif",
+    "khaama",
+    "rferl"
+   ],
+   "match": [
+    "khawaja asif",
+    "khawaja muhammad asif"
+   ]
+  },
+  {
+   "id": "munir",
+   "name": "Asim Munir",
+   "initials": "AM",
+   "role": "Chief of Defence Forces and Army Chief of Pakistan",
+   "side": "pakistan",
+   "country": "Pakistan",
+   "x": null,
+   "advocates": "Concrete and lasting Taliban action against militant bases, backed by the threat of force.",
+   "detail": "Field Marshal Munir leads all of Pakistan's armed forces. A meeting of service chiefs on December 30 said Afghan territory must not serve as a base for attacks. His public remarks are mostly released through military statements.",
+   "wants": [
+    "Action against TTP sanctuaries",
+    "Punishment for the Reko Diq attack"
+   ],
+   "lean": null,
+   "leanLabel": "Military commander",
+   "leanWhy": "He is a serving officer, not a party politician.",
+   "quotes": [
+    {
+     "text": "Pakistan's defence remains invincible and shall continue to remain so, Insha'Allah.",
+     "where": "Corps Commanders' Conference, Rawalpindi",
+     "via": "speech",
+     "date": "2026-12-22",
+     "post": null,
+     "source": "tribune-munir"
+    }
+   ],
+   "sources": [
+    "geo",
+    "tribune-munir"
+   ],
+   "match": [
+    "asim munir",
+    "munir"
+   ]
+  },
+  {
+   "id": "muttaqi",
+   "name": "Amir Khan Muttaqi",
+   "initials": "AK",
+   "role": "Foreign Minister of the Taliban government",
+   "side": "taliban",
+   "country": "Afghanistan",
+   "x": null,
+   "advocates": "A negotiated end to the fighting, but not on Pakistan's current terms.",
+   "detail": "Muttaqi says Kabul never left the talks and welcomes mediation by Qatar, Turkey and Saudi Arabia. He called Islamabad's demands impossible to carry out and accused a small circle in Pakistan of creating crises. In October he said the dispute could be solved through diplomacy.",
+   "wants": [
+    "Talks through mediators",
+    "Good relations with neighbors",
+    "An end to Pakistani strikes"
+   ],
+   "lean": null,
+   "leanLabel": "Taliban official",
+   "leanWhy": "The Taliban govern without parties or elections, so left and right do not apply.",
+   "quotes": [
+    {
+     "text": "Regarding the negotiations, we've never withdrawn from the dialogue process at any stage",
+     "where": "Al Jazeera interview (translated)",
+     "via": "interview",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "arab-mut"
+    },
+    {
+     "text": "Unfortunately, however, the demands put forward by the other side are unacceptable and impossible to implement",
+     "where": "Al Jazeera interview (translated)",
+     "via": "interview",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "arab-mut"
+    }
+   ],
+   "sources": [
+    "arab-mut",
+    "asean",
+    "lwj-oct12"
+   ],
+   "match": [
+    "muttaqi"
+   ]
+  },
+  {
+   "id": "haqqani",
+   "name": "Sirajuddin Haqqani",
+   "initials": "SH",
+   "role": "Interior Minister of the Taliban government",
+   "side": "taliban",
+   "country": "Afghanistan",
+   "x": null,
+   "advocates": "Dialogue with Pakistan, while keeping the right to defend Afghanistan if attacked.",
+   "detail": "Haqqani spoke at a Kabul seminary the day after Pakistan confirmed strikes on Nimroz. His tone was softer than that of the Taliban defense ministry, which warned of a stronger response. He leads the Haqqani network, long known for its attacks during the war against US-backed forces.",
+   "wants": [
+    "No wider war",
+    "Respect for Afghan territory"
+   ],
+   "lean": null,
+   "leanLabel": "Taliban official",
+   "leanWhy": "The Taliban govern without parties or elections, so left and right do not apply.",
+   "quotes": [
+    {
+     "text": "War is not a solution to the problems",
+     "where": "Speech at a religious seminary in Kabul (translated)",
+     "via": "speech",
+     "date": "2026-12-09",
+     "post": null,
+     "source": "rferl"
+    },
+    {
+     "text": "Our territory is not a threat for anyone",
+     "where": "Speech at a religious seminary in Kabul (translated)",
+     "via": "speech",
+     "date": "2026-12-09",
+     "post": null,
+     "source": "rferl"
+    }
+   ],
+   "sources": [
+    "rferl",
+    "lwj-dec10"
+   ],
+   "match": [
+    "haqqani"
+   ]
+  },
+  {
+   "id": "mehsud",
+   "name": "Noor Wali Mehsud",
+   "initials": "NM",
+   "role": "Leader of the Pakistani Taliban (TTP)",
+   "side": "militants",
+   "country": "Pakistan",
+   "x": null,
+   "advocates": "Armed struggle against the Pakistani state to replace it with his group's form of Islamic rule.",
+   "detail": "Mehsud has led the TTP since 2018. Reports that he was killed in a strike on Kabul in October 2025 were followed by a video in which he said he was in Pakistan. A second video in August 2026 showed him moving through northwest Pakistan, though independent analysts had not confirmed where it was filmed. No direct quote from him in the past three months was found for this page.",
+   "wants": [
+    "Overthrow of Pakistan's government",
+    "Control of the former tribal areas"
+   ],
+   "lean": null,
+   "leanLabel": "Militant leader",
+   "leanWhy": "He leads an armed group banned in Pakistan, not a political party.",
+   "quotes": [],
+   "sources": [
+    "wiki-noor",
+    "wiki-ttp",
+    "geo-noor",
+    "picss"
+   ],
+   "match": [
+    "noor wali",
+    "mehsud"
+   ]
+  },
+  {
+   "id": "fatima",
+   "name": "Rabab Fatima",
+   "initials": "RF",
+   "role": "UN Special Representative and head of the UN mission in Afghanistan",
+   "side": "others",
+   "country": "Bangladesh",
+   "x": null,
+   "advocates": "Lower tensions and protection for civilians along the border.",
+   "detail": "Fatima briefed the UN Security Council on December 10 and named border tension as one of the pressures on Afghanistan. Her mission, UNAMA, checks reports of civilian deaths and has confirmed civilian victims in several Pakistani strikes this year.",
+   "wants": [
+    "Protection of civilians",
+    "Dialogue between the two governments"
+   ],
+   "lean": null,
+   "leanLabel": "UN official",
+   "leanWhy": "She is an international civil servant, not a party politician.",
+   "quotes": [
+    {
+     "text": "recurring tensions along the Afghanistan-Pakistan border",
+     "where": "Briefing to the UN Security Council (automatic transcript)",
+     "via": "speech",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "un-tr"
+    }
+   ],
+   "sources": [
+    "un-tr",
+    "unama-x",
+    "lwj-dec24"
+   ],
+   "match": [
+    "rabab fatima"
+   ]
+  }
+ ],
+ "sources": {
+  "ap-oct": {
+   "name": "AP via CP24, report on the September 30 to October 1 strikes",
+   "url": "https://www.cp24.com/news/world/2026/10/01/pakistani-airstrikes-in-afghanistan-kill-10-civilians-kabul-and-un-say/",
+   "kind": "news"
+  },
+  "ap-dec": {
+   "name": "AP via Spectrum Bay News 9, report on the Paktika strikes",
+   "url": "https://baynews9.com/fl/tampa/ap-top-news/2026/12/23/afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children",
+   "kind": "news"
+  },
+  "aj-1223": {
+   "name": "Al Jazeera, report on the Paktika strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/23/afghan-taliban-says-12-killed-in-pakistani-air-strike",
+   "kind": "news"
+  },
+  "aj-bara": {
+   "name": "Al Jazeera, report on the Bara funeral bombing",
+   "url": "https://www.aljazeera.com/news/2026/12/24/bomb-kills-at-least-10-people-at-funeral-ceremony-in-northwestern-pakistan",
+   "kind": "news"
+  },
+  "thursday-bara": {
+   "name": "The Thursday Times, Pakistani outlet, on the Bara bombing",
+   "url": "https://thursdaytimes.com/2026/12/25/news/political/tarar-initial-findings-link-bara-funeral-attack-afghan-soil",
+   "kind": "news"
+  },
+  "thursday": {
+   "name": "The Thursday Times, Pakistani outlet, on the UN monitors' report",
+   "url": "https://thursdaytimes.com/2026/12/05/news/international/un-panel-ttp-fighters-afghanistan-command-centre-logar-s-2026-928/",
+   "kind": "news"
+  },
+  "arab-un": {
+   "name": "Arab News Pakistan, on the UN monitors' report",
+   "url": "https://www.arabnews.pk/pakistan/afghan-taliban-continue-to-arm-ttp-militants-as-attacks-in-pakistan-surge-un-monitors-3009233",
+   "kind": "news"
+  },
+  "arab-mut": {
+   "name": "Arab News Pakistan, quoting Muttaqi's interview",
+   "url": "https://www.arabnews.pk/pakistan/kabul-seeks-good-ties-with-pakistan-welcomes-mediation-efforts-afghan-fm-3011273",
+   "kind": "news"
+  },
+  "picss-ap": {
+   "name": "AP via Arab News Pakistan, yearly militant attack count",
+   "url": "https://www.arabnews.pk/pakistan/militant-attacks-surged-in-pakistan-in-2026-as-drone-use-rose-sharply-report-says-3011385",
+   "kind": "news"
+  },
+  "asean": {
+   "name": "ASEAN Now, summary of Muttaqi's Al Jazeera interview",
+   "url": "https://aseannow.com/worldnews/afghanistan-rejects-pakistans-terms-to-end-border-fighting-r3212",
+   "kind": "news"
+  },
+  "khaama": {
+   "name": "Khaama Press, Afghan news agency",
+   "url": "https://www.khaama.com/pakistan-demands-taliban-action-rules-out-talks/",
+   "kind": "news"
+  },
+  "nation": {
+   "name": "The Nation, Pakistani daily, on the Foreign Office position",
+   "url": "https://www.nation.com.pk/29-Dec-2026/pakistan-links-action-terrorists-talks-taliban-regime",
+   "kind": "news"
+  },
+  "tribune-asif": {
+   "name": "The Express Tribune, Pakistani daily, quoting Asif",
+   "url": "https://tribune.com.pk/story/2647065/pakistan-will-hunt-down-terrorists-wherever-they-are-even-across-borders-khawaja-asif",
+   "kind": "news"
+  },
+  "tribune-munir": {
+   "name": "The Express Tribune, Pakistani daily, quoting Munir",
+   "url": "https://tribune.com.pk/story/2646861/military-leadership-vows-accountability-for-perpetrators-of-reko-diq-attack",
+   "kind": "news"
+  },
+  "geo": {
+   "name": "Geo News, Pakistani broadcaster, on the service chiefs' meeting",
+   "url": "https://geo.tv/latest/697077-military-top-brass-presses-taliban-regime-to-take-concrete-verifiable-action-against-terror-safe-havens",
+   "kind": "news"
+  },
+  "geo-noor": {
+   "name": "Geo News, Pakistani broadcaster, on Mehsud's 2025 video",
+   "url": "https://www.geo.tv/latest/629052-ttp-chief-noor-wali-mehsud-refutes-reports-of-death-during-afghanistan-pakistan-conflict",
+   "kind": "news"
+  },
+  "rferl": {
+   "name": "Radio Free Europe/Radio Liberty, US-funded outlet",
+   "url": "https://www.rferl.org/a/afghanistan-taliban-pakistan-haqqani-violence/33917699.html",
+   "kind": "news"
+  },
+  "lwj-oct12": {
+   "name": "Long War Journal, published by US think tank FDD, October",
+   "url": "https://www.longwarjournal.org/archives/2026/10/taliban-pakistan-border-clashes-continue-after-moscow-talks-end-without-agreement.php",
+   "kind": "news"
+  },
+  "lwj-oct29": {
+   "name": "Long War Journal, published by US think tank FDD, late October",
+   "url": "https://www.longwarjournal.org/archives/2026/10/afghanistan-pakistan-border-clashes-continue-amid-reported-pakistani-outreach-to-anti-taliban-groups.php",
+   "kind": "news"
+  },
+  "lwj-dec10": {
+   "name": "Long War Journal, published by US think tank FDD, December 10",
+   "url": "https://www.longwarjournal.org/archives/2026/12/taliban-and-pakistan-exchange-airstrikes-following-militant-attack-in-southwest-pakistan.php",
+   "kind": "news"
+  },
+  "lwj-dec24": {
+   "name": "Long War Journal, published by US think tank FDD, December 24",
+   "url": "https://www.longwarjournal.org/archives/2026/12/pakistan-and-the-taliban-exchange-airstrikes-for-second-time-this-month.php",
+   "kind": "news"
+  },
+  "wiki-ttp": {
+   "name": "Wikipedia, background on the Pakistani Taliban",
+   "url": "https://en.wikipedia.org/wiki/Pakistani_Taliban",
+   "kind": "news"
+  },
+  "wiki-noor": {
+   "name": "Wikipedia, background on Noor Wali Mehsud",
+   "url": "https://en.wikipedia.org/wiki/Noor_Wali_Mehsud",
+   "kind": "news"
+  },
+  "picss": {
+   "name": "PICSS, Pakistani security think tank, on Mehsud's August 2026 video",
+   "url": "https://picss.net/from-khyber-to-kurram-decoding-ttps-latest-noor-wali-mehsud-video-and-its-strategic-messaging/",
+   "kind": "news"
+  },
+  "un-tr": {
+   "name": "UN Transcripts, Security Council meeting of December 10",
+   "url": "https://transcripts.un.org/en/sc/10291",
+   "kind": "transcript"
+  },
+  "unama-x": {
+   "name": "UNAMA, listing of its head's Security Council briefing",
+   "url": "https://unama.unmissions.org/en/speeches-and-statements/transcript-of-the-briefing-by-srsg-rabab-fatima-to-the-security-council",
+   "kind": "primary"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, why Pakistan and the Taliban are at war",
+   "url": "https://www.cfr.org/articles/why-are-the-afghan-taliban-and-pakistan-in-an-open-war",
+   "kind": "news"
+  },
+  "hre": {
+   "name": "Al-Monitor, timeline of the recent fighting",
+   "url": "https://www.al-monitor.com/originals/2026/03/timeline-recent-fighting-between-pakistan-and-afghanistan",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, on the truce under strain",
+   "url": "https://www.aljazeera.com/news/2026/4/28/war-crime-afghan-pakistan-truce-under-strain-after-university-strike",
+   "kind": "news"
+  }
+ },
+ "map": "Pakistan and Afghanistan",
+ "history": [
+  {
+   "date": "2007",
+   "text": "The Pakistani Taliban, known as the TTP, is formed.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2021",
+   "text": "US troops leave Afghanistan and the Taliban take power. Pakistan at first welcomes the new government.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2022",
+   "text": "The TTP ends its ceasefire with Pakistan late in the year and steps up attacks near the border.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2023",
+   "text": "Pakistan begins expelling large numbers of Afghan refugees.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-10-12",
+   "text": "Border clashes kill dozens of fighters in the worst fighting since the Taliban took power.",
+   "source": "hre"
+  },
+  {
+   "date": "2025-10-19",
+   "text": "The two sides agree a ceasefire in talks led by Qatar and Turkey.",
+   "source": "hre"
+  },
+  {
+   "date": "2025-12-03",
+   "text": "Peace talks in Saudi Arabia end without a breakthrough.",
+   "source": "hre"
+  },
+  {
+   "date": "2026-02-27",
+   "text": "Pakistan strikes 22 military targets in Afghanistan. It reports 12 of its soldiers and 274 Taliban officials and militants killed.",
+   "source": "hre"
+  },
+  {
+   "date": "2026-03-16",
+   "text": "A Pakistani strike destroys a hospital in Kabul. Afghan officials say more than 400 died, the UN records 143, and Pakistan says it hit a militant camp.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-03-18",
+   "text": "Pakistan declares a pause in fighting for the Eid holiday.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2026-04-07",
+   "text": "A week of talks hosted by China in Urumqi ends without a formal agreement.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-04-27",
+   "text": "Afghans say Pakistani fire hit a university and homes in Kunar and killed at least seven people. Pakistan denies it.",
+   "source": "haj"
+  }
+ ]
+}

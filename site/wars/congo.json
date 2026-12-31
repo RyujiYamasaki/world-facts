@@ -1,0 +1,664 @@
+{
+ "slug": "congo",
+ "title": "DR Congo and the M23-led rebels",
+ "place": "Eastern DR Congo, Central Africa",
+ "lat": -2.5,
+ "lon": 28.8,
+ "began": "2022 (M23's current campaign)",
+ "status": "Escalating",
+ "updated": "2026-12-30",
+ "line": "Rebels led by former president Joseph Kabila and including M23 are closing in on Uvira, while a proposed humanitarian pause has not taken hold.",
+ "summary": "Congo's army is fighting a rebel coalition in the east that is built around M23, which has held the city of Goma since January 2025. In October 2026 former president Joseph Kabila took charge of the coalition, now called the Front for the Refoundation of the Nation (FRN). Congo, the United States and the UN say Rwanda backs the rebels, which Rwanda denies, and peace talks through Qatar and Washington have not stopped the fighting.",
+ "toll": "The UN said on December 8, 2026 that about 860,000 civilians had been affected by displacement in eastern Congo since the previous month; there is no agreed count of deaths in this war.",
+ "tollSource": "xinhua",
+ "sides": [
+  {
+   "id": "kinshasa",
+   "name": "Congolese government",
+   "short": "DR Congo",
+   "with": "With allied Wazalendo militias",
+   "case": "The government says it is defending its territory from an invasion run by Rwanda through the rebels. It says the new FRN name does not change who the rebels are. It says power can only be won at the ballot box.",
+   "wants": [
+    "Rwandan troops out",
+    "Rebels to lay down arms",
+    "A public Rwandan promise to respect any pause"
+   ],
+   "sources": [
+    "actualite",
+    "ajsange",
+    "rioton"
+   ]
+  },
+  {
+   "id": "frn",
+   "name": "FRN rebel coalition, including M23",
+   "short": "FRN / M23",
+   "with": "The UN, United States and Congo say Rwanda backs it; Rwanda denies this",
+   "case": "The FRN says it wants to end what it calls tyranny under President Felix Tshisekedi and bring back the rule of law. It says it protects people in the east from attacks by the army and its allied militias. It says it will let aid into areas it holds.",
+   "wants": [
+    "An end to Tshisekedi's rule",
+    "Foreign troops out",
+    "Other armed groups neutralised"
+   ],
+   "sources": [
+    "frnsite",
+    "aj1013",
+    "ajsange"
+   ]
+  },
+  {
+   "id": "rwanda",
+   "name": "Rwanda",
+   "short": "Rwanda",
+   "with": "",
+   "case": "Rwanda denies backing the rebels. It says its concern is the FDLR, a Congo-based armed group that it sees as a threat to its security. It says Congo arms the group instead of dismantling it and that sanctions punish only one side.",
+   "wants": [
+    "The FDLR dismantled",
+    "A border it can defend",
+    "Sanctions lifted"
+   ],
+   "sources": [
+    "nduh",
+    "ktpress",
+    "ajsange"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Others",
+   "with": "Qatar, United States, African Union, France and other European states",
+   "case": "Qatar and the United States lead separate peace efforts. A group of Western states chaired by France has told the rebels to stop advancing on Uvira and Rwanda to withdraw. The African Union chair says the rebels are ready to talk.",
+   "wants": [
+    "A humanitarian pause",
+    "No military solution",
+    "Rwandan withdrawal"
+   ],
+   "sources": [
+    "contact",
+    "burundi",
+    "ctp"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Does Rwanda back the rebels with troops?",
+   "a": [
+    "Congo says yes",
+    "It says Rwandan troops, tanks and drones are fighting on its soil."
+   ],
+   "b": [
+    "Rwanda says no",
+    "It denies supporting armed groups and says it should not be dragged into the matter."
+   ],
+   "known": "The UN says Rwanda backs M23. In October the US Treasury sanctioned Rwanda's defence ministry and said it had sent thousands of troops who fought alongside M23.",
+   "sources": [
+    "ussanctions",
+    "ajsange"
+   ]
+  },
+  {
+   "q": "Who controls Sange?",
+   "a": [
+    "Provincial authorities deny losing it",
+    "They called reports of rebel control rumours."
+   ],
+   "b": [
+    "Local sources say rebels took it",
+    "They said FRN fighters entered and army troops withdrew."
+   ],
+   "known": "Al Jazeera could not independently verify either account. The town is about 35 km north of Uvira.",
+   "sources": [
+    "ajsange"
+   ]
+  },
+  {
+   "q": "Who killed at least 12 civilians in Abala?",
+   "a": [
+    "The army blames the FRN",
+    "It says the rebels carried out a drone attack, with Rwanda's help."
+   ],
+   "b": [
+    "The FRN denies it",
+    "It accuses government-aligned forces of deliberately targeting civilians."
+   ],
+   "known": "The death toll comes from the army. No independent finding on who was responsible was found.",
+   "sources": [
+    "aj1206",
+    "ctp"
+   ]
+  },
+  {
+   "q": "Who is blocking the FDLR's removal?",
+   "a": [
+    "Congo says it cannot act there",
+    "Tshisekedi says it cannot disarm fighters in areas its opponents hold."
+   ],
+   "b": [
+    "Rwanda blames Congo",
+    "It says Kinshasa has stepped up weapons supplies to the group."
+   ],
+   "known": "UN peacekeepers helped send home 25 FDLR fighters on December 11. Critical Threats reports that more transfers are planned before the end of January 2027.",
+   "sources": [
+    "actualite",
+    "nduh",
+    "ctp"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-12",
+   "text": "Former president Joseph Kabila launched the FRN in Goma, a coalition that includes M23.",
+   "source": "aj1013"
+  },
+  {
+   "date": "2026-10-29",
+   "text": "US sanctions on Rwanda's defence ministry over its alleged support for M23 were reported.",
+   "source": "ussanctions"
+  },
+  {
+   "date": "2026-11-07",
+   "text": "Rebels began a three-day push that took Bitale, Bulambika and other places in the east, the International Crisis Group said.",
+   "source": "icg"
+  },
+  {
+   "date": "2026-11-24",
+   "text": "The FRN accepted a proposed one-month humanitarian pause.",
+   "source": "ctp"
+  },
+  {
+   "date": "2026-11-30",
+   "text": "Rebels took Lubarika and Luvungi in Uvira territory over two days, the International Crisis Group said.",
+   "source": "icg"
+  },
+  {
+   "date": "2026-12-05",
+   "text": "A group of Western states told the FRN to stop its advance on Uvira and Rwanda to withdraw its forces.",
+   "source": "contact"
+  },
+  {
+   "date": "2026-12-12",
+   "text": "Congo agreed in principle to the pause but asked Rwanda to commit to it in public, which Rwanda refused two days later.",
+   "source": "ctp"
+  },
+  {
+   "date": "2026-12-14",
+   "text": "President Felix Tshisekedi told parliament that Rwanda had still not withdrawn its troops.",
+   "source": "actualite"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Rebels reportedly took the town of Sange, about 35 km from Uvira, which provincial authorities disputed.",
+   "source": "ajsange"
+  },
+  {
+   "date": "2026-12-28",
+   "text": "Burundi's president, who chairs the African Union, said the FRN was ready to negotiate with the Congolese government.",
+   "source": "burundi"
+  }
+ ],
+ "people": [
+  {
+   "id": "tshisekedi",
+   "name": "Félix Tshisekedi",
+   "initials": "FT",
+   "role": "President of DR Congo",
+   "side": "kinshasa",
+   "country": "DR Congo",
+   "x": null,
+   "advocates": "He wants Rwandan troops out of Congo and says rebel leaders must face the courts.",
+   "detail": "In his December address to parliament he said Rwanda had broken its promise to withdraw. He warned Kabila and ruled out sharing power with the rebels. He said the state stays open to anyone who gives up arms.",
+   "wants": [
+    "Rwandan withdrawal",
+    "Trials for rebel leaders",
+    "Larger army and police"
+   ],
+   "lean": -1,
+   "leanLabel": "Center-left",
+   "leanWhy": "He comes from the UDPS, a party that describes itself as social democratic.",
+   "quotes": [
+    {
+     "text": "No one, whatever rank they have held, can claim to refound the Nation alongside a foreign army",
+     "where": "State of the nation speech to parliament (translated)",
+     "via": "speech",
+     "date": "2026-12-14",
+     "post": null,
+     "source": "mbote"
+    },
+    {
+     "text": "has still not withdrawn its troops from our territory",
+     "where": "State of the nation speech to parliament, on Rwanda (translated)",
+     "via": "speech",
+     "date": "2026-12-14",
+     "post": null,
+     "source": "rioton"
+    }
+   ],
+   "sources": [
+    "actualite",
+    "mbote",
+    "rioton"
+   ],
+   "match": [
+    "tshisekedi"
+   ]
+  },
+  {
+   "id": "muyaya",
+   "name": "Patrick Muyaya",
+   "initials": "PM",
+   "role": "Government spokesperson",
+   "side": "kinshasa",
+   "country": "DR Congo",
+   "x": "PatrickMuyaya",
+   "advocates": "He argues that the FRN is M23 under a new name and that Rwanda controls it.",
+   "detail": "He speaks for the government and posts often on X. In December he said Rwanda should commit in public to a humanitarian pause for it to be credible.",
+   "wants": [
+    "Public Rwandan commitment to a pause",
+    "Rwandan withdrawal"
+   ],
+   "lean": null,
+   "leanLabel": "Government spokesperson",
+   "leanWhy": "His public role is about the war rather than left or right policy.",
+   "quotes": [
+    {
+     "text": "The father, Rwanda, thought it could fool the world by renaming its son.",
+     "where": "(translated)",
+     "via": "x",
+     "date": "2026-11-12",
+     "post": "https://x.com/PatrickMuyaya/status/2120851481699946968",
+     "source": "xmuyaya"
+    },
+    {
+     "text": "For the sake of the proposed humanitarian pause and to ensure its credibility, Rwanda should publicly commit",
+     "where": "Statement quoted by Al Jazeera (reported December 22)",
+     "via": "statement",
+     "date": "2026-12-22",
+     "post": null,
+     "source": "ajsange"
+    }
+   ],
+   "sources": [
+    "xmuyaya",
+    "ajsange"
+   ],
+   "match": [
+    "muyaya"
+   ]
+  },
+  {
+   "id": "kabila",
+   "name": "Joseph Kabila",
+   "initials": "JK",
+   "role": "President of the FRN; former president of DR Congo",
+   "side": "frn",
+   "country": "DR Congo",
+   "x": null,
+   "advocates": "He says the country is in danger and that President Tshisekedi's rule must end.",
+   "detail": "He launched the FRN in rebel-held Goma in October with M23 leaders as his deputies. A military court sentenced him to death in his absence in 2025 for treason and war crimes. He denies the charges and calls the case political.",
+   "wants": [
+    "Tshisekedi out of power",
+    "A new political order"
+   ],
+   "lean": null,
+   "leanLabel": "Rebel coalition leader",
+   "leanWhy": "He now leads an armed movement, so a left or right label does not fit.",
+   "quotes": [
+    {
+     "text": "The country is in peril: to do nothing is to be complicit.",
+     "where": "Address to the nation, on the FRN website (translated)",
+     "via": "speech",
+     "date": "2026-10-09",
+     "post": null,
+     "source": "frnsite"
+    },
+    {
+     "text": "The order has already been given to our revolutionary forces",
+     "where": "News conference in Goma, quoted by Al Jazeera (reported December 6)",
+     "via": "statement",
+     "date": "2026-12-06",
+     "post": null,
+     "source": "aj1206"
+    }
+   ],
+   "sources": [
+    "frnsite",
+    "aj1013",
+    "aj1206"
+   ],
+   "match": [
+    "kabila"
+   ]
+  },
+  {
+   "id": "bisimwa",
+   "name": "Bertrand Bisimwa",
+   "initials": "BB",
+   "role": "M23 leader and vice-president of the FRN",
+   "side": "frn",
+   "country": "DR Congo",
+   "x": "bbisimwa",
+   "advocates": "He says the rebels are answering attacks by the government and will open their areas to aid.",
+   "detail": "He led M23's political wing before the FRN was formed. He accuses the government of ignoring the promises it made in talks in Doha, Qatar.",
+   "wants": [
+    "Government to keep its Doha promises",
+    "Aid access to rebel-held areas"
+   ],
+   "lean": null,
+   "leanLabel": "Rebel leader",
+   "leanWhy": "He leads an armed movement, not a party that contests elections.",
+   "quotes": [
+    {
+     "text": "we will ensure that this area is accessible to humanitarian aid in order to save lives",
+     "where": "Quoted by Al Jazeera (reported December 22)",
+     "via": "x",
+     "date": "2026-12-22",
+     "post": null,
+     "source": "ajsange"
+    },
+    {
+     "text": "The Kinshasa regime has chosen war, considering that its commitments in Doha do not bind it in any way.",
+     "where": "(translated)",
+     "via": "x",
+     "date": "2026-03-17",
+     "post": "https://x.com/bbisimwa/status/2033856348794802320?lang=en",
+     "source": "xbisimwa"
+    }
+   ],
+   "sources": [
+    "ajsange",
+    "frnsite",
+    "xbisimwa"
+   ],
+   "match": [
+    "bisimwa"
+   ]
+  },
+  {
+   "id": "kagame",
+   "name": "Paul Kagame",
+   "initials": "PK",
+   "role": "President of Rwanda",
+   "side": "rwanda",
+   "country": "Rwanda",
+   "x": null,
+   "advocates": "He says Rwanda needs a border it can defend and that sanctions on one side harm the peace process.",
+   "detail": "Congo, the UN and the United States say his army supports the rebels. Rwanda denies it and points to the FDLR as a threat. The US sanctioned his defence ministry in October.",
+   "wants": [
+    "A secure border",
+    "Congo to govern its east effectively",
+    "An end to one-sided sanctions"
+   ],
+   "lean": null,
+   "leanLabel": "Long-serving president",
+   "leanWhy": "His party dominates politics and does not fit a clear left or right label.",
+   "quotes": [
+    {
+     "text": "What we really want is a secure defensive border, defensible border that we can protect",
+     "where": "Interview with H.R. McMaster (published December 15)",
+     "via": "interview",
+     "date": "2026-12-15",
+     "post": null,
+     "source": "ktpress"
+    },
+    {
+     "text": "Sanctions targeting only one party shield the other from its own obligations and undermine the entire peace process",
+     "where": "Quoted by KT Press (reported December 18)",
+     "via": "interview",
+     "date": "2026-12-18",
+     "post": null,
+     "source": "ktpress"
+    }
+   ],
+   "sources": [
+    "ktpress",
+    "ussanctions"
+   ],
+   "match": [
+    "kagame"
+   ]
+  },
+  {
+   "id": "nduhungirehe",
+   "name": "Olivier Nduhungirehe",
+   "initials": "ON",
+   "role": "Foreign minister of Rwanda",
+   "side": "rwanda",
+   "country": "Rwanda",
+   "x": "onduhungirehe",
+   "advocates": "He wants Congo to dismantle the FDLR and rejects any Rwandan role in the proposed pause.",
+   "detail": "He says Congo missed the 120-day plan to deal with the FDLR under the Washington deal. He turned down Congo's request that Rwanda publicly back the humanitarian pause.",
+   "wants": [
+    "The FDLR dismantled",
+    "Rwanda kept out of Congo's talks with rebels"
+   ],
+   "lean": null,
+   "leanLabel": "Government minister",
+   "leanWhy": "His public role is diplomacy, not left or right policy.",
+   "quotes": [
+    {
+     "text": "What is more concerning is that the government of Congo doubled down in supplying weapons to the FDLR",
+     "where": "Press conference",
+     "via": "statement",
+     "date": "2026-12-17",
+     "post": null,
+     "source": "nduh"
+    }
+   ],
+   "sources": [
+    "nduh",
+    "ajsange",
+    "xnduh"
+   ],
+   "match": [
+    "nduhungirehe"
+   ]
+  },
+  {
+   "id": "ndayishimiye",
+   "name": "Évariste Ndayishimiye",
+   "initials": "EN",
+   "role": "President of Burundi and African Union chairperson",
+   "side": "others",
+   "country": "Burundi",
+   "x": null,
+   "advocates": "He is urging Congo's government to send a delegation to talk with the FRN.",
+   "detail": "He met FRN representatives and passed on their offer to talk to Tshisekedi. The rebels have accused Burundi of helping Congo's army, which he denies. Burundi borders the area where the fighting is heaviest.",
+   "wants": [
+    "Direct talks between Congo and the FRN"
+   ],
+   "lean": null,
+   "leanLabel": "Head of state",
+   "leanWhy": "His role here is as a neighbour and mediator.",
+   "quotes": [
+    {
+     "text": "The claim that Burundi is among the countries fighting the FRN is completely false.",
+     "where": "Remarks reported by The Defense Post (translated)",
+     "via": "statement",
+     "date": "2026-12-28",
+     "post": null,
+     "source": "burundi"
+    }
+   ],
+   "sources": [
+    "burundi",
+    "ctp"
+   ],
+   "match": [
+    "ndayishimiye"
+   ]
+  }
+ ],
+ "sources": {
+  "xinhua": {
+   "name": "Xinhua, Chinese state news agency, on UN displacement figures",
+   "url": "https://english.news.cn/20261209/f5e3017b98f24b8094bb077aa1b7c16d/c.html",
+   "kind": "state"
+  },
+  "actualite": {
+   "name": "Actualite.cd, Congolese news site, state of the nation speech",
+   "url": "https://actualite.cd/2026/12/14/rdc-tshisekedi-accuse-le-rwanda-de-ne-pas-respecter-ses-engagements-met-en-garde-kabila",
+   "kind": "news"
+  },
+  "mbote": {
+   "name": "Mbote, Congolese news site, Tshisekedi on Kabila",
+   "url": "https://mbote.cd/actualites/rdc-au-palais-du-peuple-felix-tshisekedi-cible-joseph-kabila-nul-quel-que-soit-le-rang-quil-a-occupe-ne-peut-pretendre-refonder-la-nation-aux-cotes-dune-armee-etrangere/210439/",
+   "kind": "news"
+  },
+  "rioton": {
+   "name": "The Rio Times, on the state of the nation speech",
+   "url": "https://www.riotimesonline.com/congo-president-says-rwanda-keeps-troops-state-of-nation/",
+   "kind": "news"
+  },
+  "ajsange": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Sange report",
+   "url": "https://www.aljazeera.com/news/2026/12/22/kabila-led-rebels-reportedly-seize-key-dr-congo-town-near-uvira",
+   "kind": "news"
+  },
+  "aj1013": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, FRN launch",
+   "url": "https://www.aljazeera.com/news/2026/10/13/former-dr-congo-president-kabila-joins-m23-rebels-in-a-new-coalition",
+   "kind": "news"
+  },
+  "aj1206": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Uvira report",
+   "url": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira",
+   "kind": "news"
+  },
+  "frnsite": {
+   "name": "FRN, the rebel coalition's own website",
+   "url": "https://www.frn-rdcongo.com/en/",
+   "kind": "primary"
+  },
+  "ussanctions": {
+   "name": "Africanews, on US sanctions",
+   "url": "https://www.africanews.com/2026/10/29/us-imposes-sanctions-on-rwandan-defence-ministry-over-links-to-congo-rebels/",
+   "kind": "news"
+  },
+  "icg": {
+   "name": "International Crisis Group, conflict tracker",
+   "url": "https://www.crisisgroup.org/africa/great-lakes/democratic-republic-congo",
+   "kind": "news"
+  },
+  "ctp": {
+   "name": "Critical Threats Project, US research group, December 18 review",
+   "url": "https://www.criticalthreats.org/briefs/congo-war-security-review",
+   "kind": "news"
+  },
+  "contact": {
+   "name": "The Defense Post, on the Contact Group statement",
+   "url": "https://thedefensepost.com/2026/12/06/western-contact-group-tells-congo-rebels-to-halt-advance-on-uvira/",
+   "kind": "news"
+  },
+  "burundi": {
+   "name": "The Defense Post, on Burundi and the FRN",
+   "url": "https://thedefensepost.com/2026/12/30/burundi-kabila-rebels-talks/",
+   "kind": "news"
+  },
+  "ktpress": {
+   "name": "KT Press, pro-government Rwandan news site",
+   "url": "https://www.ktpress.rw/2026/12/kagame-questions-uns-40-billion-peacekeeping-record-in-dr-congo/",
+   "kind": "news"
+  },
+  "nduh": {
+   "name": "The New Times via allAfrica, Rwandan pro-government newspaper",
+   "url": "https://allafrica.com/stories/202612170533.html",
+   "kind": "news"
+  },
+  "xmuyaya": {
+   "name": "X, post by Patrick Muyaya, November 12",
+   "url": "https://x.com/PatrickMuyaya/status/2120851481699946968",
+   "kind": "primary"
+  },
+  "xbisimwa": {
+   "name": "X, post by Bertrand Bisimwa, March 17",
+   "url": "https://x.com/bbisimwa/status/2033856348794802320?lang=en",
+   "kind": "primary"
+  },
+  "xnduh": {
+   "name": "X, account of Olivier Nduhungirehe",
+   "url": "https://x.com/onduhungirehe?lang=en",
+   "kind": "primary"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Congo",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/violence-democratic-republic-congo",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, on fighting in Congo despite a peace deal",
+   "url": "https://www.aljazeera.com/news/2025/12/23/peace-prospects-dire-more-tensions-as-m23-fights-on-in-drc-despite-deal",
+   "kind": "news"
+  },
+  "haj2": {
+   "name": "Al Jazeera, on Congo's rival peace efforts",
+   "url": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east",
+   "kind": "news"
+  }
+ },
+ "map": "DR Congo",
+ "history": [
+  {
+   "date": "1994",
+   "text": "Extremists kill an estimated 1 million Tutsis and moderate Hutus in Rwanda. Nearly 2 million Hutu refugees later cross into Congo.",
+   "source": "hcfr"
+  },
+  {
+   "date": "1996",
+   "text": "The First Congo War begins. Laurent Kabila takes power the next year.",
+   "source": "hcfr"
+  },
+  {
+   "date": "1998",
+   "text": "The Second Congo War breaks out. It formally ends in 2002.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2012",
+   "text": "M23 forms after a mutiny and takes Goma for a time. It is pushed back within a year.",
+   "source": "haj"
+  },
+  {
+   "date": "2021",
+   "text": "M23 starts fighting the Congolese army again late in the year.",
+   "source": "haj"
+  },
+  {
+   "date": "2023-07",
+   "text": "M23 gains control of large parts of North Kivu.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-01",
+   "text": "M23 captures Goma, the largest city in the east.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-02",
+   "text": "M23 captures Bukavu.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-11-15",
+   "text": "Congo and M23 agree a framework for peace in Doha, Qatar.",
+   "source": "haj"
+  },
+  {
+   "date": "2025-12-04",
+   "text": "The presidents of Congo and Rwanda sign a US-brokered deal in Washington.",
+   "source": "haj"
+  },
+  {
+   "date": "2025-12",
+   "text": "M23 seizes Uvira early in the month, then begins to pull out.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-08",
+   "text": "The parties to the Doha talks agree a road map and a way to review progress.",
+   "source": "haj2"
+  }
+ ]
+}

@@ -92,3 +92,7 @@ footer{background:light-dark(#0b2f38,#071216);color:#fff;margin-top:30px;padding
 #jump a{display:inline-block;padding:8px 0;margin-right:18px;font-weight:600}
 @media(max-width:760px){#jump a{display:block}.stack [data-l^=Countries],.stack [data-l^=Latest]{display:inline}.stack [data-l^=Latest]::before{content:', latest year: '}}h3[id]:focus{outline:0;box-shadow:none}
 @media(max-height:480px) and (min-width:600px){header{position:static}html{scroll-padding-top:0}}
+
+/* Wars */
+.warhead{padding-block:clamp(28px,4.5vw,52px) 24px}.warhead h1{font-size:clamp(42px,7vw,76px);margin-bottom:12px}.warhead p{font-size:19px;color:var(--soft);max-width:48ch}
+wars-map{--wars-label:17px;--wars-head:"Schibsted Grotesk",system-ui,sans-serif;--wars-said:"Schibsted Grotesk",system-ui,sans-serif;--wars-edge:max(20px,4vw,calc(50vw - 590px + 4vw))}
