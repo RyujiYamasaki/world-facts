@@ -1,0 +1,925 @@
+{
+ "slug": "ukraine",
+ "title": "Russia and Ukraine",
+ "place": "Eastern Europe",
+ "lat": 48.5,
+ "lon": 36.5,
+ "began": "February 2022",
+ "status": "Active",
+ "updated": "2026-12-30",
+ "line": "Russia and Ukraine swapped 700 prisoners and traded deadly strikes on December 30, hours before a 48-hour New Year truce was due to begin.",
+ "summary": "Russia launched a full-scale invasion of Ukraine in February 2022 and claims four Ukrainian regions as its own. Ukraine is fighting to keep its land and wants binding security guarantees. US-led talks have produced prisoner swaps and short holiday truces, but no deal on territory, and a new round is planned in Abu Dhabi in January.",
+ "toll": "The UN had verified almost 18,000 civilians killed and almost 58,000 injured in Ukraine from February 2022 to its November 2026 update, and says the real number is higher; military losses are disputed.",
+ "tollSource": "un-news",
+ "sides": [
+  {
+   "id": "russia",
+   "name": "Russia",
+   "short": "Russia",
+   "with": "Backed by North Korea and Belarus",
+   "case": "Moscow says it is acting to secure its own borders against NATO expansion and to \"liberate\" the Donbas, which it claims to have annexed. It says it wants a lasting settlement rather than a short pause, and that fighting will go on until its terms are agreed. It says its strikes hit military and energy targets.",
+   "wants": [
+    "All of the Donbas",
+    "No NATO membership for Ukraine",
+    "NATO pulled back to its 1997 lines",
+    "A final settlement, not a front-line freeze"
+   ],
+   "sources": [
+    "tass-putin",
+    "tass-lavrov",
+    "isw",
+    "abc-putin",
+    "hngn"
+   ]
+  },
+  {
+   "id": "ukraine",
+   "name": "Ukraine",
+   "short": "Ukraine",
+   "with": "Backed by the EU, the UK and NATO members",
+   "case": "Kyiv says it is defending itself against an invasion and that land cannot be handed over as a price for peace. It says Russia uses short truces to prepare new attacks, so any deal needs firm security guarantees. It says strikes on Russian refineries and supply lines reduce Moscow's ability to wage war.",
+   "wants": [
+    "A full ceasefire",
+    "Security guarantees like NATO's Article 5",
+    "No withdrawal from the Donbas",
+    "More air defense"
+   ],
+   "sources": [
+    "pres-28",
+    "pres-29",
+    "hngn",
+    "ki-drap"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "United States, UAE, European Union, UN",
+   "case": "Washington presents itself as the broker and says a deal is within reach. The EU backs Ukraine and says a full ceasefire must come before a wider settlement. The UN monitors civilian harm.",
+   "wants": [
+    "More prisoner exchanges",
+    "Holiday truces that hold",
+    "A new round of talks in January"
+   ],
+   "sources": [
+    "abc-swap",
+    "euco",
+    "tass-ushakov"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "How much land did Russia take in 2026?",
+   "a": [
+    "Russia says over 8,100 sq km",
+    "Putin cited a figure from General Gerasimov and said Russia holds the initiative along the whole front."
+   ],
+   "b": [
+    "Ukraine says far less",
+    "General Drapatyi said Russia seized about 1,700 sq km this year and Ukraine retook about 1,200."
+   ],
+   "known": "Independent counts are far below Moscow's. The Institute for the Study of War put the net gain at 83 sq km by early December, and DeepState data showed about 1,463 sq km taken from January to October.",
+   "sources": [
+    "aj-claims",
+    "jamestown",
+    "meduza-drap",
+    "mt-putin"
+   ]
+  },
+  {
+   "q": "Who broke the Christmas truce?",
+   "a": [
+    "Russia blames Ukraine",
+    "Its Defense Ministry counted 3,210 Ukrainian violations in one 24-hour period, mostly drone attacks."
+   ],
+   "b": [
+    "Ukraine blames Russia",
+    "Its General Staff counted 7,383 Russian violations over 48 hours, with at least one civilian killed."
+   ],
+   "known": "Neither count has been independently verified. Fighting continued along the front during the truce, and strikes on cities resumed after it ended.",
+   "sources": [
+    "aj-truce",
+    "kp-truce",
+    "cbs-truce"
+   ]
+  },
+  {
+   "q": "Was there ever an energy truce in October?",
+   "a": [
+    "Russia says it was never defined",
+    "The Kremlin asked whether the scope had been specified, and made no commitment."
+   ],
+   "b": [
+    "Ukraine says Russia ignored it",
+    "Zelensky said Ukraine paused its strikes while Russia kept hitting energy sites."
+   ],
+   "known": "President Trump announced the truce, but its terms were never published. Russian strikes on energy sites were reported within hours, and Ukrainian refinery strikes resumed within days.",
+   "sources": [
+    "ki-energy",
+    "kuow",
+    "aj-energy",
+    "kp-energy"
+   ]
+  },
+  {
+   "q": "What was hit in Lgov on December 30?",
+   "a": [
+    "Russia says civilians were targeted",
+    "The Kursk governor said a grocery store and a police station were hit and 10 people died, two of them police officers."
+   ],
+   "b": [
+    "Ukraine had not commented",
+    "Reports reviewed on December 30 carried no Ukrainian statement on the strike."
+   ],
+   "known": "The toll comes from Russian officials. Independent Russian outlets also reported damage to a disused school and a power substation, but the intended target is not established.",
+   "sources": [
+    "mt-lgov",
+    "meduza-lgov"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-11",
+   "text": "President Trump announced an energy ceasefire, and Ukraine reported new Russian strikes on energy sites within hours.",
+   "source": "kuow"
+  },
+  {
+   "date": "2026-11-02",
+   "text": "Russian glide bombs hit an aid distribution point in Komyshuvakha, and UN monitors later verified at least 67 civilians killed.",
+   "source": "ohchr"
+  },
+  {
+   "date": "2026-11-10",
+   "text": "Ukraine, Russia and the US held their first three-way talks in about nine months in Abu Dhabi, leading to a prisoner deal but none on territory.",
+   "source": "ki-talks"
+  },
+  {
+   "date": "2026-11-17",
+   "text": "Ukrainian drones and missiles brought down part of the Crimean bridge, closing it to road traffic.",
+   "source": "aj-bridge"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "President Putin said taking all of the Donbas was inevitable and gave no date for ending the war.",
+   "source": "mt-putin"
+  },
+  {
+   "date": "2026-12-11",
+   "text": "President Trump said a swap of 1,702 prisoners from each side was final.",
+   "source": "kp-swap"
+  },
+  {
+   "date": "2026-12-23",
+   "text": "A Russian missile and drone barrage killed 17 people across Ukraine hours before a Christmas truce.",
+   "source": "cbs-truce"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Strikes resumed after the 48-hour Christmas truce ended, with each side accusing the other of thousands of violations.",
+   "source": "kp-truce"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Each side returned 350 prisoners as Russian strikes cut power to more than 420,000 homes and a Ukrainian strike killed 10 in Lgov, Russia.",
+   "source": "pbs-swap"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "The Kremlin said Putin and Trump agreed by phone to a new round of talks in Abu Dhabi in January.",
+   "source": "tass-ushakov"
+  }
+ ],
+ "people": [
+  {
+   "id": "putin",
+   "name": "Vladimir Putin",
+   "initials": "VP",
+   "role": "President of Russia",
+   "side": "russia",
+   "country": "Russia",
+   "x": null,
+   "advocates": "Taking the whole of the Donbas before any settlement, and a final deal rather than a temporary pause.",
+   "detail": "Putin ordered the full-scale invasion in 2022. At his year-end event on December 10 he said full control of Donetsk was inevitable and claimed 8,100 sq km of gains in 2026, a figure independent analysts dispute. He agreed to three short holiday truces and spoke with Trump by phone on December 30.",
+   "wants": [
+    "Full control of the Donbas",
+    "An end to Western aid to Ukraine",
+    "A lasting settlement on Russian terms"
+   ],
+   "lean": null,
+   "leanLabel": "Nationalist president",
+   "leanWhy": "He governs without real party competition, so a left or right label says little.",
+   "quotes": [
+    {
+     "text": "The main objective remains the complete liberation of the Donetsk People's Republic",
+     "where": "Year-end phone-in and press conference (translated)",
+     "via": "speech",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "tass-putin"
+    },
+    {
+     "text": "Once we finish this and liberate it, we will see what to do next and what arrangements might emerge in this regard.",
+     "where": "Year-end phone-in and press conference (translated)",
+     "via": "speech",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "mt-putin"
+    }
+   ],
+   "sources": [
+    "mt-putin",
+    "tass-putin",
+    "aj-claims",
+    "lapresse"
+   ],
+   "match": [
+    "putin"
+   ]
+  },
+  {
+   "id": "lavrov",
+   "name": "Sergey Lavrov",
+   "initials": "SL",
+   "role": "Foreign Minister of Russia",
+   "side": "russia",
+   "country": "Russia",
+   "x": null,
+   "advocates": "A settlement built on Russia's 2021 security demands to the US and NATO, with fighting continuing until terms are agreed.",
+   "detail": "Lavrov gave a round of year-end interviews in late December. He said military work would go on until agreements are reached and that Moscow's demand that NATO return to its 1997 lines still stands. He also said Western backing for Ukraine could become grounds for a wider war.",
+   "wants": [
+    "NATO rolled back to 1997 lines",
+    "A new European security order",
+    "No ceasefire without agreement"
+   ],
+   "lean": null,
+   "leanLabel": "Career diplomat",
+   "leanWhy": "He is a long-serving state official who speaks for government policy, not a party platform.",
+   "quotes": [
+    {
+     "text": "With no agreements reached, the military's work on the ground will continue, regardless of the talks.",
+     "where": "Year-end interview with TASS (translated)",
+     "via": "interview",
+     "date": "2026-12-28",
+     "post": null,
+     "source": "tass-lavrov"
+    },
+    {
+     "text": "No country can strengthen its own security at the expense of restricting the security of others",
+     "where": "Year-end interview with TASS (translated)",
+     "via": "interview",
+     "date": "2026-12-28",
+     "post": null,
+     "source": "armen"
+    }
+   ],
+   "sources": [
+    "tass-lavrov",
+    "armen",
+    "isw"
+   ],
+   "match": [
+    "lavrov"
+   ]
+  },
+  {
+   "id": "gerasimov",
+   "name": "Valery Gerasimov",
+   "initials": "VG",
+   "role": "Chief of the General Staff of Russia",
+   "side": "russia",
+   "country": "Russia",
+   "x": null,
+   "advocates": "Pressing the offensive on the argument that Russia holds the initiative despite Western aid to Ukraine.",
+   "detail": "Gerasimov told Putin in December that Russia had taken more than 8,100 sq km this year and captured Orikhiv. Independent trackers did not support either claim. He also briefed foreign military attaches on December 18.",
+   "wants": [
+    "Continued offensive in the Donbas",
+    "Advance on Zaporizhzhia"
+   ],
+   "lean": null,
+   "leanLabel": "Military commander",
+   "leanWhy": "He is a serving officer, not a party politician.",
+   "quotes": [
+    {
+     "text": "despite large-scale military, technical and financial assistance provided to Ukraine",
+     "where": "Briefing for foreign military attaches, on Russia holding the initiative (translated)",
+     "via": "speech",
+     "date": "2026-12-18",
+     "post": null,
+     "source": "tass-ger"
+    }
+   ],
+   "sources": [
+    "tass-ger",
+    "jamestown",
+    "aj-claims"
+   ],
+   "match": [
+    "gerasimov"
+   ]
+  },
+  {
+   "id": "medvedev",
+   "name": "Dmitry Medvedev",
+   "initials": "DM",
+   "role": "Former President of Russia",
+   "side": "russia",
+   "country": "Russia",
+   "x": null,
+   "advocates": "Removing Zelensky from power, which he presents as a condition for the war to end.",
+   "detail": "Medvedev posts his views on the Russian platform Max. On December 30 he said Zelensky keeps fighting to stay in power, and the post spoke of a trial or killing as the alternative. The Kremlin's official line that day was that new talks would be held in January.",
+   "wants": [
+    "Zelensky out of power",
+    "No concessions to Kyiv"
+   ],
+   "lean": null,
+   "leanLabel": "Nationalist hardliner",
+   "leanWhy": "His recent posts focus on war and confrontation with the West, not party policy.",
+   "quotes": [
+    {
+     "text": "He understands this and will fight to the bitter end.",
+     "where": "About Zelensky (translated)",
+     "via": "max",
+     "date": "2026-12-30",
+     "post": null,
+     "source": "tass-med"
+    }
+   ],
+   "sources": [
+    "tass-med",
+    "tass-ushakov"
+   ],
+   "match": [
+    "medvedev"
+   ]
+  },
+  {
+   "id": "ushakov",
+   "name": "Yuri Ushakov",
+   "initials": "YU",
+   "role": "Foreign policy aide to the President of Russia",
+   "side": "russia",
+   "country": "Russia",
+   "x": null,
+   "advocates": "A US-mediated settlement on Moscow's terms instead of a temporary halt to fighting.",
+   "detail": "Ushakov briefs the press on Putin's contacts with Washington. After the December 30 call he said US envoys would work toward a new round in Abu Dhabi as early as January. He has called Europe's position a recipe for endless war.",
+   "wants": [
+    "Another round of three-way talks",
+    "No short-term fix"
+   ],
+   "lean": null,
+   "leanLabel": "Kremlin aide",
+   "leanWhy": "He is an appointed adviser, not a party politician.",
+   "quotes": [
+    {
+     "text": "Our president stressed that Russia's goal is not a temporary resolution of the problem",
+     "where": "Remarks to the press after the Putin-Trump call (translated)",
+     "via": "statement",
+     "date": "2026-12-30",
+     "post": null,
+     "source": "lapresse"
+    }
+   ],
+   "sources": [
+    "tass-ushakov",
+    "lapresse",
+    "hngn"
+   ],
+   "match": [
+    "ushakov"
+   ]
+  },
+  {
+   "id": "zelensky",
+   "name": "Volodymyr Zelensky",
+   "initials": "VZ",
+   "role": "President of Ukraine",
+   "side": "ukraine",
+   "country": "Ukraine",
+   "x": "ZelenskyyUa",
+   "advocates": "More pressure on Russia and firm security guarantees, without giving up the Donbas.",
+   "detail": "Zelensky says Russia uses short truces to prepare new attacks and has rebuffed Trump's view that Putin wants peace. He said in November that US negotiators asked whether Ukraine would leave the Donbas in return for NATO membership, and he ruled out withdrawing troops. He says new talks are being prepared for January.",
+   "wants": [
+    "Air defense",
+    "Article 5-style guarantees",
+    "No withdrawal from the Donbas",
+    "Release of all prisoners"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "He leads a broad centrist party and now governs mainly as a wartime president.",
+   "quotes": [
+    {
+     "text": "The longer Putin's cynicism goes uncondemned, including by the United States, the longer the war will last",
+     "where": "(translated)",
+     "via": "telegram",
+     "date": "2026-12-30",
+     "post": "https://t.me/V_Zelenskiy_official/22449",
+     "source": "ki-pain"
+    },
+    {
+     "text": "The second phase of the ceasefire must take place, and ahead of it, Russia wants to carry out another massive attack.",
+     "where": "Evening address",
+     "via": "speech",
+     "date": "2026-12-28",
+     "post": null,
+     "source": "pres-28"
+    },
+    {
+     "text": "Putin cannot celebrate Christmas without destruction and deaths",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "euronews-23"
+    }
+   ],
+   "sources": [
+    "ki-pain",
+    "aj-dec30",
+    "pres-28",
+    "pres-29",
+    "hngn"
+   ],
+   "match": [
+    "zelenskiy",
+    "zelensky",
+    "zelenskyy"
+   ]
+  },
+  {
+   "id": "sybiha",
+   "name": "Andrii Sybiha",
+   "initials": "AS",
+   "role": "Foreign Minister of Ukraine",
+   "side": "ukraine",
+   "country": "Ukraine",
+   "x": "andrii_sybiha",
+   "advocates": "Keeping up sanctions, arms and diplomatic pressure on Moscow even while short truces are in force.",
+   "detail": "Sybiha argues that Russia agrees to brief truces and then uses the gaps to strike. After the December 30 attack he again called on partners to raise the cost for Moscow. He has pressed allies for more air defense.",
+   "wants": [
+    "More pressure on Russia",
+    "No let-up in aid during truces",
+    "Air defense"
+   ],
+   "lean": null,
+   "leanLabel": "Career diplomat",
+   "leanWhy": "He is a diplomat who speaks for the government, not a party platform.",
+   "quotes": [
+    {
+     "text": "Putin is mocking peace efforts.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-30",
+     "post": "https://x.com/andrii_sybiha/status/2138214699351072992",
+     "source": "nv-sybiha"
+    },
+    {
+     "text": "A temporary ceasefire must not mean an end to support, solidarity or pressure.",
+     "where": "Statement after the Christmas truce",
+     "via": "statement",
+     "date": "2026-12-26",
+     "post": null,
+     "source": "lb-sybiha"
+    }
+   ],
+   "sources": [
+    "nv-sybiha",
+    "lb-sybiha"
+   ],
+   "match": [
+    "sybiha"
+   ]
+  },
+  {
+   "id": "drapatyi",
+   "name": "Mykhailo Drapatyi",
+   "initials": "MD",
+   "role": "Commander-in-Chief of the Armed Forces of Ukraine",
+   "side": "ukraine",
+   "country": "Ukraine",
+   "x": null,
+   "advocates": "Fighting on rather than freezing the current front line, which he says would leave Ukraine weak.",
+   "detail": "Drapatyi replaced Oleksandr Syrskyi in July 2026. At a press conference on December 6 he set out priorities of holding the line, air defense and long-range strikes. He said attacks had taken 57% of Russian oil refining offline, a Ukrainian figure.",
+   "wants": [
+    "No freeze on current lines",
+    "Long-range strikes",
+    "Air defense"
+   ],
+   "lean": null,
+   "leanLabel": "Military commander",
+   "leanWhy": "He is a serving officer, not a party politician.",
+   "quotes": [
+    {
+     "text": "Ending the war, restoring our territory and preventing another war. That's all. And that will be victory.",
+     "where": "Press conference on Armed Forces Day (translated)",
+     "via": "speech",
+     "date": "2026-12-06",
+     "post": null,
+     "source": "ki-drap"
+    }
+   ],
+   "sources": [
+    "ki-drap",
+    "meduza-drap"
+   ],
+   "match": [
+    "drapatyi",
+    "drapaty"
+   ]
+  },
+  {
+   "id": "trump",
+   "name": "Donald Trump",
+   "initials": "DT",
+   "role": "President of the United States",
+   "side": "others",
+   "country": "United States",
+   "x": null,
+   "advocates": "A quick US-brokered end to the war, built up through prisoner swaps and short truces.",
+   "detail": "Trump's envoys Steve Witkoff and Jared Kushner run the talks with both sides. He has announced a prisoner deal, holiday truces and an October energy truce whose terms were never defined. After a call with Putin on December 30 he said he believed Putin wanted peace, which Zelensky rejected.",
+   "wants": [
+    "An early peace deal",
+    "Completion of the prisoner swaps",
+    "Truces that hold"
+   ],
+   "lean": 2,
+   "leanLabel": "Right",
+   "leanWhy": "He leads the Republican Party's populist right.",
+   "quotes": [
+    {
+     "text": "I get the strong feeling that President Putin would like to end the War, and see PEACE!",
+     "where": "",
+     "via": "truth",
+     "date": "2026-12-30",
+     "post": "https://truthsocial.com/@realDonaldTrump/117875578860643972",
+     "source": "ki-pain"
+    },
+    {
+     "text": "Now, let's END THE WAR!",
+     "where": "",
+     "via": "truth",
+     "date": "2026-12-29",
+     "post": null,
+     "source": "abc-swap"
+    }
+   ],
+   "sources": [
+    "ki-pain",
+    "abc-swap",
+    "kp-swap"
+   ],
+   "match": [
+    "trump"
+   ]
+  },
+  {
+   "id": "kallas",
+   "name": "Kaja Kallas",
+   "initials": "KK",
+   "role": "EU High Representative for Foreign Affairs",
+   "side": "others",
+   "country": "Estonia",
+   "x": "kajakallas",
+   "advocates": "A ceasefire first, then a peace deal, and only then talks on Europe's wider security.",
+   "detail": "Kallas speaks for EU foreign policy, which openly backs Ukraine. She says Moscow stalls every push to end the war and called its demands absurd in November. EU leaders on December 16 called a full ceasefire essential before a real peace process.",
+   "wants": [
+    "Ceasefire before other talks",
+    "Tighter sanctions",
+    "Security guarantees for Ukraine"
+   ],
+   "lean": 1,
+   "leanLabel": "Center-right",
+   "leanWhy": "She comes from Estonia's Reform Party, a pro-market liberal party.",
+   "quotes": [
+    {
+     "text": "The world will be watching how Russia respects the Christmas truce it has agreed to.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-23",
+     "post": null,
+     "source": "euronews-23"
+    },
+    {
+     "text": "The priority should be securing a ceasefire, followed by a peace agreement, and only then can there be discussions on Europe's wider security architecture.",
+     "where": "",
+     "via": "x",
+     "date": "2026-11-12",
+     "post": "https://x.com/kajakallas/status/2120871809247568162",
+     "source": "x-kallas"
+    }
+   ],
+   "sources": [
+    "ep-kallas",
+    "euco",
+    "x-kallas",
+    "hngn"
+   ],
+   "match": [
+    "kallas"
+   ]
+  }
+ ],
+ "sources": {
+  "ki-pain": {
+   "name": "Kyiv Independent, report on Zelensky's reply to Trump",
+   "url": "https://kyivindependent.com/all-he-really-wants-is-to-inflict-pain-zelensky-rebuffs-trumps-claim-putin-wants-peace/",
+   "kind": "news"
+  },
+  "aj-dec30": {
+   "name": "Al Jazeera, report on the December 30 strikes",
+   "url": "https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground",
+   "kind": "news"
+  },
+  "pbs-swap": {
+   "name": "PBS NewsHour, report on the prisoner swap and truce",
+   "url": "https://www.pbs.org/newshour/world/russia-and-ukraine-begin-prisoner-swap-before-brief-holiday-ceasefire-begins",
+   "kind": "news"
+  },
+  "abc-swap": {
+   "name": "ABC News, report on the US-brokered swap",
+   "url": "https://abcnews.com/Politics/trump-touts-us-brokered-russia-ukraine-prisoner-swap/story?id=139236391",
+   "kind": "news"
+  },
+  "abc-putin": {
+   "name": "ABC News, report on Putin's year-end event",
+   "url": "https://abcnews.com/International/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+   "kind": "news"
+  },
+  "mt-putin": {
+   "name": "The Moscow Times, report on Putin's year-end event",
+   "url": "https://www.themoscowtimes.com/2026/12/10/putin-doubles-down-on-ukraine-war-demands-in-annual-press-conference-a812500",
+   "kind": "news"
+  },
+  "tass-putin": {
+   "name": "TASS, Russian state agency, on Putin's stated objectives",
+   "url": "https://tass.com/politics/2232811",
+   "kind": "state"
+  },
+  "aj-claims": {
+   "name": "Al Jazeera, comparison of Russian and independent land figures",
+   "url": "https://www.aljazeera.com/news/2026/12/11/putin-claims-ukraine-conquests-as-cia-chief-says-russias-not-doing-well",
+   "kind": "news"
+  },
+  "jamestown": {
+   "name": "Jamestown Foundation, US think tank, on Russian claims",
+   "url": "https://jamestown.org/winning-on-paper-russian-ministry-of-defenses-reports-increasingly-diverge-from-battlefield-reality/",
+   "kind": "news"
+  },
+  "isw": {
+   "name": "Institute for the Study of War via Critical Threats, US think tanks",
+   "url": "https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-december-29-2026",
+   "kind": "news"
+  },
+  "meduza-drap": {
+   "name": "Meduza, independent Russian outlet, on Drapatyi's press conference",
+   "url": "https://meduza.io/en/feature/2026/12/07/ukraine-s-top-commander-says-now-is-the-wrong-time-to-freeze-the-war",
+   "kind": "news"
+  },
+  "ki-drap": {
+   "name": "Kyiv Independent, report on Drapatyi's press conference",
+   "url": "https://kyivindependent.com/destroying-russian-ballistic-missile-launchers-disabling-oil-refineries-ukraines-top-commander-details-wins-on-armed-forces-day/",
+   "kind": "news"
+  },
+  "ohchr": {
+   "name": "UN Human Rights Monitoring Mission in Ukraine, November findings",
+   "url": "https://ukraine.ohchr.org/en/November-Saw-One-of-the-Deadliest-Single-Attacks-in-Years-Amid-Mounting-Civilian-Casualties-UN-Human-Rights-Monitors-Say",
+   "kind": "primary"
+  },
+  "un-news": {
+   "name": "UN News, civilian casualty totals",
+   "url": "https://news.un.org/en/story/2026/11/1168828",
+   "kind": "primary"
+  },
+  "aj-truce": {
+   "name": "Al Jazeera, report on the Christmas truce",
+   "url": "https://www.aljazeera.com/news/2026/12/25/russia-says-ceasefire-holding-as-both-sides-report-thousands-of-violations",
+   "kind": "news"
+  },
+  "kp-truce": {
+   "name": "Kyiv Post, Ukrainian count of truce violations",
+   "url": "https://www.kyivpost.com/post/94001",
+   "kind": "news"
+  },
+  "cbs-truce": {
+   "name": "CBS News, report on the truce terms",
+   "url": "https://www.cbsnews.com/news/us-brokered-holiday-truce-begins-ukraine-and-russia/",
+   "kind": "news"
+  },
+  "euronews-23": {
+   "name": "Euronews, report on the December 23 strikes",
+   "url": "https://www.euronews.com/2026/12/23/russian-attacks-on-ukraine-kill-at-least-seven-ahead-of-christmas-truce-officials-say",
+   "kind": "news"
+  },
+  "ki-talks": {
+   "name": "Kyiv Independent, report on the November talks",
+   "url": "https://kyivindependent.com/ukraine-russia-us-resume-trilateral-peace-talks-in-abu-dhabi-after-9-month-pause/",
+   "kind": "news"
+  },
+  "hngn": {
+   "name": "HNGN, US news site, on outcomes of the November talks",
+   "url": "https://www.hngn.com/articles/273776/20261114/abu-dhabi-talks-yield-prisoner-swap-no-breakthrough.htm",
+   "kind": "news"
+  },
+  "pres-29": {
+   "name": "President of Ukraine, address of December 29",
+   "url": "https://www.president.gov.ua/en/news/nastupni-nich-i-den-do-chasu-pripinennya-vognyu-na-novij-rik-108021",
+   "kind": "primary"
+  },
+  "pres-28": {
+   "name": "President of Ukraine, address of December 28",
+   "url": "https://www.president.gov.ua/en/news/drugij-etap-pripinennya-vognyu-maye-buti-i-naperedodni-rosiy-107993",
+   "kind": "primary"
+  },
+  "tass-ushakov": {
+   "name": "TASS, Russian state agency, on the Putin-Trump call",
+   "url": "https://tass.com/politics/2243659",
+   "kind": "state"
+  },
+  "lapresse": {
+   "name": "LaPresse, Italian news agency, quoting Ushakov",
+   "url": "https://uk.lapresse.it/world-en/2026/12/30/ukraine-putin-to-trump-russias-goal-is-lasting-peace-not-a-short-lived-truce/",
+   "kind": "news"
+  },
+  "mt-lgov": {
+   "name": "The Moscow Times, report on the Lgov strike",
+   "url": "https://www.themoscowtimes.com/2026/12/30/at-least-10-killed-in-ukrainian-strike-on-kursk-region-a812641",
+   "kind": "news"
+  },
+  "meduza-lgov": {
+   "name": "Meduza, independent Russian outlet, on the Lgov strike",
+   "url": "https://meduza.io/en/news/2026/12/30/ukrainian-strike-on-russia-s-kursk-region-kills-at-least-10-people",
+   "kind": "news"
+  },
+  "nv-sybiha": {
+   "name": "NV, Ukrainian outlet, quoting Sybiha's X post",
+   "url": "https://english.nv.ua/nation/sybiha-accuses-putin-of-mocking-peace-efforts-after-attack-50672170.html",
+   "kind": "news"
+  },
+  "lb-sybiha": {
+   "name": "LB.ua, Ukrainian outlet, quoting Sybiha",
+   "url": "https://en.lb.ua/news/2026/12/26/56332_sybiha_russia_used_christmas.html",
+   "kind": "news"
+  },
+  "ep-kallas": {
+   "name": "European Pravda, Ukrainian outlet, quoting Kallas",
+   "url": "https://www.eurointegration.com.ua/eng/news/2026/12/10/7251859",
+   "kind": "news"
+  },
+  "x-kallas": {
+   "name": "Kaja Kallas, own post on X",
+   "url": "https://x.com/kajakallas/status/2120871809247568162",
+   "kind": "primary"
+  },
+  "euco": {
+   "name": "European Council, conclusions of December 16",
+   "url": "https://www.consilium.europa.eu/media/pfmelf4j/european-council-2026-12-16-en.pdf",
+   "kind": "primary"
+  },
+  "kp-swap": {
+   "name": "Kyiv Post, report on the finalized prisoner deal",
+   "url": "https://www.kyivpost.com/post/92757",
+   "kind": "news"
+  },
+  "kp-energy": {
+   "name": "Kyiv Post, report quoting Trump's energy truce post",
+   "url": "https://www.kyivpost.com/post/86743",
+   "kind": "news"
+  },
+  "kuow": {
+   "name": "NPR via KUOW, report on strikes after the energy truce",
+   "url": "https://www.kuow.org/npr-news/2026-10-11/russia-hits-ukraine-gas-facilities-after-trump-claims-energy-ceasefire",
+   "kind": "news"
+  },
+  "ki-energy": {
+   "name": "Kyiv Independent, report on the Kremlin's energy truce reply",
+   "url": "https://kyivindependent.com/moscow-says-scope-of-trumps-energy-truce-unclear-after-launching-new-attack-on-ukraine-2/",
+   "kind": "news"
+  },
+  "aj-energy": {
+   "name": "Al Jazeera, report on renewed refinery strikes",
+   "url": "https://aljazeera.com/news/2026/10/15/russia-says-ukraine-resumes-attacks-on-oil-refineries",
+   "kind": "news"
+  },
+  "aj-bridge": {
+   "name": "Al Jazeera, report on the Crimean bridge strike",
+   "url": "https://www.aljazeera.com/news/2026/11/18/crimea-is-turning-into-an-island-how-ukraine-hit-putins-prized-bridge",
+   "kind": "news"
+  },
+  "tass-lavrov": {
+   "name": "TASS, Russian state agency, year-end interview with Lavrov",
+   "url": "https://tass.com/politics/2241843",
+   "kind": "state"
+  },
+  "armen": {
+   "name": "Armenpress, Armenian state agency, quoting Lavrov's TASS interview",
+   "url": "https://armenpress.am/en/article/1269390",
+   "kind": "state"
+  },
+  "tass-ger": {
+   "name": "TASS, Russian state agency, Gerasimov's December 18 briefing",
+   "url": "https://tass.com/politics/2238141",
+   "kind": "state"
+  },
+  "tass-med": {
+   "name": "TASS, Russian state agency, quoting Medvedev's Max channel",
+   "url": "https://tass.com/politics/2243345",
+   "kind": "state"
+  },
+  "hpbs": {
+   "name": "PBS NewsHour, timeline of Ukraine since independence",
+   "url": "https://www.pbs.org/newshour/world/a-historical-timeline-of-post-independence-ukraine",
+   "kind": "news"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Ukraine",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+   "kind": "news"
+  }
+ },
+ "map": "Ukraine",
+ "history": [
+  {
+   "date": "2013-11-21",
+   "text": "Ukraine says it will not sign a planned agreement with the European Union, and protests start in Kyiv.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2014-02",
+   "text": "President Viktor Yanukovych's government falls after a crackdown on protesters kills more than 100 people.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2014-03",
+   "text": "Russia takes control of Crimea, holds a disputed referendum there and annexes it.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2014-04",
+   "text": "Separatists backed by Russia seize government buildings across the Donbas region in the east.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2014-07-17",
+   "text": "Malaysia Airlines flight MH17 is shot down over eastern Ukraine. All 298 people on board are killed.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2015-02-12",
+   "text": "The second Minsk agreement sets out 13 steps to end the war in the east.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2019-04-21",
+   "text": "Volodymyr Zelensky wins the presidency with more than 70 percent of the vote.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2021-12",
+   "text": "Russia demands security guarantees from the US and NATO, including a ban on NATO expansion.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2022-02",
+   "text": "Russia launches a full-scale invasion from several directions.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2022-09-30",
+   "text": "President Vladimir Putin announces the annexation of four Ukrainian regions, during a Ukrainian counteroffensive that later retakes the city of Kherson.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2023-05",
+   "text": "Russia claims control of Bakhmut after the bloodiest battle of the war.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2024-08",
+   "text": "Ukraine sends troops into Russia's Kursk region.",
+   "source": "hpbs"
+  },
+  {
+   "date": "2025-05",
+   "text": "Ukrainian and Russian negotiators hold their first direct talks since early 2022 and agree the war's largest prisoner swap.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-08",
+   "text": "President Trump and Putin meet in Alaska. No agreement is announced.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-11",
+   "text": "Trump presents a 28-point draft peace plan that has Ukraine giving up land and staying out of NATO. A revised 20-point plan follows.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2026-05",
+   "text": "Both sides accept a three-day ceasefire and a prisoner exchange that Trump asked for. The ceasefire soon breaks down.",
+   "source": "hcfr"
+  }
+ ]
+}

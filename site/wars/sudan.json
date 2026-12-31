@@ -1,0 +1,756 @@
+{
+ "slug": "sudan",
+ "title": "Sudan's army and the Rapid Support Forces",
+ "place": "Sudan, Northeast Africa",
+ "lat": 14.5,
+ "lon": 30.0,
+ "began": "April 2023",
+ "status": "Escalating",
+ "updated": "2026-12-30",
+ "line": "Fighting between Sudan's army and the Rapid Support Forces has reached the Ethiopian border, and Sudan has declared Ethiopia an aggressor state, which Ethiopia rejects.",
+ "summary": "Sudan's army and the paramilitary Rapid Support Forces (RSF) went to war in April 2023 after falling out over merging the RSF into the army. The army holds Khartoum, the north and the east, while the RSF holds almost all of Darfur and runs a rival government from Nyala. No truce is in place, and since December 25 fighting around the border town of Gallabat has drawn in a dispute with Ethiopia.",
+ "toll": "UN News says the war is believed to have killed tens of thousands and displaced about 13 million people, as of December 27, 2026; some aid workers put deaths above 200,000, and no full count exists.",
+ "tollSource": "un1227",
+ "sides": [
+  {
+   "id": "army",
+   "name": "Sudan's army and government",
+   "short": "Sudan's army",
+   "with": "Allied Darfur former rebel groups and local forces; political backing from Egypt, Saudi Arabia and the Arab League over the Ethiopian border dispute",
+   "case": "The army says it is the national force of a recognised state putting down a rebellion. It says the RSF used earlier ceasefires to regroup, so it must gather in set areas and hand over its weapons first. It accuses the United Arab Emirates and Ethiopia of keeping the RSF supplied, which both deny.",
+   "wants": [
+    "RSF disarmed before any truce",
+    "State control of Darfur and Kordofan",
+    "Ethiopia and the UAE held to account"
+   ],
+   "sources": [
+    "burhantruce",
+    "aj1229why",
+    "st322797"
+   ]
+  },
+  {
+   "id": "rsf",
+   "name": "Rapid Support Forces and allies",
+   "short": "RSF",
+   "with": "The Tasis alliance, including the SPLM-N led by Abdelaziz al-Hilu; the UAE and Ethiopia are accused of backing it and deny it",
+   "case": "The RSF says the war was forced on it and that the army is run by Islamists who refuse peace. Its alliance, Tasis, says it wants a settlement that ends decades of neglect of Sudan's outer regions. It denies having foreign backers.",
+   "wants": [
+    "Talks between equals",
+    "A new political order without Islamist control of the army",
+    "Recognition of its Nyala government"
+   ],
+   "sources": [
+    "aphemedti",
+    "taishi",
+    "embargo",
+    "tasisq"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Others",
+   "with": "United States, Saudi Arabia, Egypt, UN, African Union, and Ethiopia",
+   "case": "The United States and its partners are pressing for a 90-day humanitarian truce, followed by talks on civilian rule. The UN is asking outside powers to stop military and financial support to both sides. Ethiopia says it is neutral and rejects being blamed for RSF actions.",
+   "wants": [
+    "A humanitarian truce",
+    "An end to outside arms supplies",
+    "Direct talks between Sudan and Ethiopia"
+   ],
+   "sources": [
+    "burhantruce",
+    "guterres",
+    "garowe"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Did the RSF attack Gallabat from Ethiopia?",
+   "a": [
+    "Sudan says yes",
+    "It says the December 25 attack was launched from Ethiopian soil with state support."
+   ],
+   "b": [
+    "Ethiopia says no",
+    "It rejects responsibility for the RSF and accuses Sudan's army of backing armed groups against it."
+   ],
+   "known": "Yale's Humanitarian Research Lab published satellite images it said support claims of RSF incursions from Ethiopia. A US statement said the RSF attacked from across international borders without naming the country. Al Jazeera could not verify the reports, and the role of the Ethiopian state is not proven.",
+   "sources": [
+    "aj1229why",
+    "usborder",
+    "st322797"
+   ]
+  },
+  {
+   "q": "Who controls Gallabat?",
+   "a": [
+    "The army says it does",
+    "It says it repelled the attack and drove fighters back into Ethiopia."
+   ],
+   "b": [
+    "The RSF alliance says it took it",
+    "Tasis said its forces captured the town and nearby areas."
+   ],
+   "known": "Al Jazeera's reporter in Khartoum said the RSF briefly held the crossing before the army took it back. AFP could not verify either claim.",
+   "sources": [
+    "aj1226",
+    "kuwait"
+   ]
+  },
+  {
+   "q": "Do foreign states arm the RSF?",
+   "a": [
+    "The army says yes",
+    "It says the UAE and Ethiopia supply weapons, money and bases."
+   ],
+   "b": [
+    "The RSF says no",
+    "Its leader says its arms were captured from army stores. The UAE and Ethiopia also deny it."
+   ],
+   "known": "A 2024 UN report said the UAE had sent the RSF arms. Reuters reported in February 2026 that Ethiopia hosted a secret training camp for RSF fighters, citing an unnamed Ethiopian official.",
+   "sources": [
+    "uaequad",
+    "aphemedti",
+    "aj1229why"
+   ]
+  },
+  {
+   "q": "Who is responsible for the killings in El Fasher?",
+   "a": [
+    "The army blames the RSF",
+    "It calls the RSF a terrorist militia."
+   ],
+   "b": [
+    "The RSF leader denies personal blame",
+    "He says offenders were arrested and accuses the army of using civilians as shields."
+   ],
+   "known": "The UN says more than 6,000 people were killed when the RSF took the city in October 2025, including at least 460 at one hospital.",
+   "sources": [
+    "aphemedti",
+    "burhantruce"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-02",
+   "text": "The army said it had taken al-Mazroub, a key RSF position in North Kordofan.",
+   "source": "aj1004"
+  },
+  {
+   "date": "2026-10-06",
+   "text": "Army chief Abdel Fattah al-Burhan rejected talks and vowed to retake all land held by the RSF.",
+   "source": "aj1007"
+  },
+  {
+   "date": "2026-10-18",
+   "text": "Repeat drone strikes on a transport truck in Dibab, West Kordofan, killed at least 139 people, the UN said.",
+   "source": "un1023"
+  },
+  {
+   "date": "2026-10-23",
+   "text": "The UN said drone strikes blamed on both sides had killed at least 306 people in the first three weeks of October.",
+   "source": "un1023"
+  },
+  {
+   "date": "2026-11-22",
+   "text": "Drones hit Khartoum and damaged a UN building; the United States said they were reportedly launched by the RSF.",
+   "source": "aaboulos"
+  },
+  {
+   "date": "2026-12-02",
+   "text": "The United Arab Emirates left the four-country group trying to broker peace in Sudan.",
+   "source": "uaequad"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Burhan rejected any truce imposed from outside and said the RSF must first hand over its weapons.",
+   "source": "burhantruce"
+  },
+  {
+   "date": "2026-12-19",
+   "text": "A drone attack on a market and football field in RSF-held Nyala killed at least 43 people, including 10 children, Doctors Without Borders said.",
+   "source": "msf"
+  },
+  {
+   "date": "2026-12-25",
+   "text": "Fighting broke out at the border town of Gallabat; the army said the RSF attacked from Ethiopia.",
+   "source": "aj1227"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Sudan's Security and Defence Council declared Ethiopia an aggressor state, a charge Ethiopia rejects.",
+   "source": "st322797"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "RSF drones hit military and civilian sites in Gedaref state at dawn, local sources said, as Ethiopia rejected an Arab League resolution condemning it.",
+   "source": "st322921"
+  }
+ ],
+ "people": [
+  {
+   "id": "burhan",
+   "name": "Abdel Fattah al-Burhan",
+   "initials": "AB",
+   "role": "Army chief and head of the Sovereignty Council",
+   "side": "army",
+   "country": "Sudan",
+   "x": "aftaburhan",
+   "advocates": "He wants the RSF to gather in set areas and give up its weapons before any truce or talks.",
+   "detail": "He leads the army and the military-led government in Khartoum. He says he is not against peace but will fight on to retake Darfur and Kordofan if the RSF refuses to disarm. On December 27 he chaired the meeting that declared Ethiopia an aggressor state.",
+   "wants": [
+    "RSF disarmament first",
+    "No truce imposed from outside",
+    "Full state control of Sudan"
+   ],
+   "lean": null,
+   "leanLabel": "Military ruler",
+   "leanWhy": "He heads a military-led government and does not run in party politics.",
+   "quotes": [
+    {
+     "text": "If the militia refuses to hand over its weapons, we will continue fighting it until the end",
+     "where": "Speech at a military graduation in Khartoum (translated)",
+     "via": "speech",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "burhantruce"
+    },
+    {
+     "text": "We have been bitten by the same snake before, and we will not be bitten again",
+     "where": "Speech at a military graduation in Khartoum (translated)",
+     "via": "speech",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "burhantruce"
+    },
+    {
+     "text": "most neighboring countries have been turned against us through financial inducements",
+     "where": "Speech in Omdurman (translated)",
+     "via": "speech",
+     "date": "2026-11-28",
+     "post": null,
+     "source": "aawsat"
+    }
+   ],
+   "sources": [
+    "burhantruce",
+    "aawsat",
+    "st322797",
+    "xburhan"
+   ],
+   "match": [
+    "burhan"
+   ]
+  },
+  {
+   "id": "salem",
+   "name": "Mohieldin Salem",
+   "initials": "MS",
+   "role": "Foreign minister",
+   "side": "army",
+   "country": "Sudan",
+   "x": null,
+   "advocates": "He wants the world to treat RSF attacks near the border as Ethiopian aggression against Sudan.",
+   "detail": "He speaks for the army-led government abroad. After the December 25 attack he told Al Jazeera that Ethiopia was using the RSF to attack Sudan. Ethiopia rejects this.",
+   "wants": [
+    "International action on Ethiopia",
+    "RSF fighters expelled from Ethiopia"
+   ],
+   "lean": null,
+   "leanLabel": "Government minister",
+   "leanWhy": "He serves in a military-led government without elected parties.",
+   "quotes": [
+    {
+     "text": "the Ethiopian aggression against our territory using terrorist militias is a declaration of war on Sudan.",
+     "where": "Interview with Al Jazeera",
+     "via": "interview",
+     "date": "2026-12-26",
+     "post": null,
+     "source": "aj1226"
+    }
+   ],
+   "sources": [
+    "aj1226",
+    "aj1227"
+   ],
+   "match": [
+    "mohieldin salem",
+    "mohieddin salem",
+    "mohi el din salem"
+   ]
+  },
+  {
+   "id": "kamil-idris",
+   "name": "Kamil Idris",
+   "initials": "KI",
+   "role": "Prime minister in the army-led government",
+   "side": "army",
+   "country": "Sudan",
+   "x": null,
+   "advocates": "He wants the UN Security Council to hold an open session on the attacks he blames on Ethiopia.",
+   "detail": "He leads the civilian cabinet under the army-led Sovereignty Council. On December 29 he said Sudan had evidence of Ethiopian involvement and objected to the Council's closed-door meeting.",
+   "wants": [
+    "An open Security Council session",
+    "Support from African and Arab states"
+   ],
+   "lean": null,
+   "leanLabel": "Appointed prime minister",
+   "leanWhy": "He was not elected and does not lead a party in government.",
+   "quotes": [
+    {
+     "text": "This is a direct attack on a member state of the United Nations, the African Union, the Arab League and IGAD.",
+     "where": "Remarks to reporters in Khartoum (translated)",
+     "via": "statement",
+     "date": "2026-12-29",
+     "post": null,
+     "source": "st322908"
+    }
+   ],
+   "sources": [
+    "st322908"
+   ],
+   "match": [
+    "kamil idris"
+   ]
+  },
+  {
+   "id": "hemedti",
+   "name": "Mohamed Hamdan Dagalo (Hemedti)",
+   "initials": "MD",
+   "role": "Leader of the Rapid Support Forces",
+   "side": "rsf",
+   "country": "Sudan",
+   "x": null,
+   "advocates": "He says the war was forced on the RSF and that it must fight until the army accepts peace.",
+   "detail": "He leads the RSF and chairs the council of the rival government in Nyala. In a December interview with the Associated Press he denied foreign backing and personal blame for the El Fasher killings. The UN says more than 6,000 people were killed there.",
+   "wants": [
+    "Peace on terms the RSF accepts",
+    "The army's leadership gone"
+   ],
+   "lean": null,
+   "leanLabel": "Paramilitary leader",
+   "leanWhy": "He leads an armed force, not a party that contests elections.",
+   "quotes": [
+    {
+     "text": "The war was imposed on us; we have to fight.",
+     "where": "Interview with the Associated Press in Nyala (translated, published December 10)",
+     "via": "interview",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "aphemedti"
+    },
+    {
+     "text": "I did my duty. I did not fall short. I tried to prevent the war",
+     "where": "Interview with the Associated Press in Nyala (translated, published December 10)",
+     "via": "interview",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "aphemedti"
+    },
+    {
+     "text": "Knowing these people, they won't accept peace. So certainly, the alternative to peace is war.",
+     "where": "Interview with the Associated Press in Nyala (translated, published December 10)",
+     "via": "interview",
+     "date": "2026-12-10",
+     "post": null,
+     "source": "aphemedti"
+    }
+   ],
+   "sources": [
+    "aphemedti",
+    "tasisq"
+   ],
+   "match": [
+    "hemedti",
+    "hemetti",
+    "hamdan dagalo",
+    "mohamed hamdan daglo"
+   ]
+  },
+  {
+   "id": "al-taishi",
+   "name": "Mohamed Hassan al-Taishi",
+   "initials": "MT",
+   "role": "Prime minister of the RSF-backed government in Nyala",
+   "side": "rsf",
+   "country": "Sudan",
+   "x": null,
+   "advocates": "He says his administration will join any peace process that leads to what it sees as a just settlement.",
+   "detail": "He heads the cabinet of the Tasis alliance, which includes the RSF and the SPLM-N. No UN body recognises it as Sudan's government. He was a civilian member of the Sovereignty Council until the 2021 coup.",
+   "wants": [
+    "A settlement that ends regional neglect",
+    "A role for Tasis in talks"
+   ],
+   "lean": null,
+   "leanLabel": "Rival government head",
+   "leanWhy": "He leads an unelected parallel administration.",
+   "quotes": [
+    {
+     "text": "We are ready for any peace process that stops the war in Sudan, provided that it is a just peace",
+     "where": "Speech at a rally in Nyala (translated)",
+     "via": "speech",
+     "date": "2026-10-01",
+     "post": null,
+     "source": "taishi"
+    }
+   ],
+   "sources": [
+    "taishi",
+    "tasisq"
+   ],
+   "match": [
+    "al-taishi",
+    "taishi",
+    "ta'ishi"
+   ]
+  },
+  {
+   "id": "abiy-sudan",
+   "name": "Abiy Ahmed",
+   "initials": "AA",
+   "role": "Prime minister of Ethiopia",
+   "side": "others",
+   "country": "Ethiopia",
+   "x": "AbiyAhmedAli",
+   "advocates": "He says Ethiopia is neutral in Sudan's war and will not let its land be used for attacks.",
+   "detail": "Sudan accuses his government of hosting and helping the RSF, which it denies. On December 24 he said RSF elements had been told to stay clear of Ethiopian territory. Fighting broke out at the border the next day.",
+   "wants": [
+    "An inclusive Sudanese dialogue hosted by Ethiopia",
+    "No blame on Ethiopia for RSF actions"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "He leads the Prosperity Party, a broad governing party that does not campaign on a clear left or right platform.",
+   "quotes": [
+    {
+     "text": "Ethiopia reaffirms its commitment to neutrality in the conflict",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-24",
+     "post": null,
+     "source": "garowe"
+    },
+    {
+     "text": "Ethiopia renews its readiness to host an inclusive Sudanese dialogue",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-24",
+     "post": null,
+     "source": "garowe"
+    }
+   ],
+   "sources": [
+    "garowe",
+    "aj1224",
+    "xabiy"
+   ],
+   "match": [
+    "abiy"
+   ]
+  },
+  {
+   "id": "boulos",
+   "name": "Massad Boulos",
+   "initials": "MB",
+   "role": "US senior adviser for Arab and African affairs",
+   "side": "others",
+   "country": "United States",
+   "x": "US_SrAdvisorAF",
+   "advocates": "He is pressing both sides to accept a 90-day humanitarian truce and an end to weapons deliveries.",
+   "detail": "He leads US mediation on Sudan. He met Burhan in Egypt in October and says a truce must come before political talks. In November he criticised drone attacks on Khartoum that he said were reportedly launched by the RSF.",
+   "wants": [
+    "A 90-day truce",
+    "An end to arms flows",
+    "Civilian-led government"
+   ],
+   "lean": 1,
+   "leanLabel": "Center-right",
+   "leanWhy": "He is an appointee of Republican President Donald Trump.",
+   "quotes": [
+    {
+     "text": "civilians and humanitarians are still facing the brunt of the violence",
+     "where": "",
+     "via": "x",
+     "date": "2026-11-23",
+     "post": null,
+     "source": "aaboulos"
+    },
+    {
+     "text": "through an inclusive Sudanese-owned and Sudanese-led national dialogue, transition toward a civilian-led government",
+     "where": "",
+     "via": "x",
+     "date": "2026-10-05",
+     "post": null,
+     "source": "aj1007"
+    }
+   ],
+   "sources": [
+    "aaboulos",
+    "aj1007",
+    "cp24",
+    "xboulos"
+   ],
+   "match": [
+    "boulos"
+   ]
+  },
+  {
+   "id": "turk",
+   "name": "Volker Türk",
+   "initials": "VT",
+   "role": "UN High Commissioner for Human Rights",
+   "side": "others",
+   "country": "United Nations",
+   "x": null,
+   "advocates": "He wants both sides to agree to a ceasefire and stop drone strikes on civilians.",
+   "detail": "His office counts civilian deaths in the war. In October it said strikes blamed on both the army and the RSF had killed at least 306 people in three weeks.",
+   "wants": [
+    "A ceasefire",
+    "Protection of civilians"
+   ],
+   "lean": null,
+   "leanLabel": "UN official",
+   "leanWhy": "He holds a non-party UN post.",
+   "quotes": [
+    {
+     "text": "I urge both parties to the conflict, and their affiliates, to commit to a ceasefire",
+     "where": "Statement",
+     "via": "statement",
+     "date": "2026-10-23",
+     "post": null,
+     "source": "un1023"
+    }
+   ],
+   "sources": [
+    "un1023"
+   ],
+   "match": [
+    "volker turk",
+    "volker türk"
+   ]
+  }
+ ],
+ "sources": {
+  "un1227": {
+   "name": "UN News, United Nations news service, December 27",
+   "url": "https://news.un.org/en/story/2026/12/1169076",
+   "kind": "primary"
+  },
+  "un1023": {
+   "name": "UN News, October drone strike count",
+   "url": "https://news.un.org/en/story/2026/10/1168661",
+   "kind": "primary"
+  },
+  "guterres": {
+   "name": "UN Secretary-General, statement of December 28",
+   "url": "https://press.un.org/en/2026/sgsm23423.doc.htm",
+   "kind": "primary"
+  },
+  "msf": {
+   "name": "Doctors Without Borders, statement on Nyala",
+   "url": "https://msf.org/sudan-msf-condemns-drone-attack-nyala-killed-least-43-people",
+   "kind": "primary"
+  },
+  "burhantruce": {
+   "name": "Radio Tamazuj, independent Sudan and South Sudan news site",
+   "url": "https://www.radiotamazuj.org/en/news/article/sudans-burhan-rejects-truce-he-says-rsf-could-exploit",
+   "kind": "news"
+  },
+  "aphemedti": {
+   "name": "Associated Press via La Nacion, interview with the RSF leader",
+   "url": "https://www.lanacion.com.ar/usa/ap-exclusive-sudan-paramilitary-chief-denies-personal-responsibility-for-atrocities-in-interview-nid10122026/",
+   "kind": "news"
+  },
+  "aj1229why": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, explainer",
+   "url": "https://www.aljazeera.com/news/2026/12/29/why-has-sudans-army-accused-ethiopia-of-supporting-rebel-rsf",
+   "kind": "news"
+  },
+  "aj1226": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, border report",
+   "url": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border",
+   "kind": "news"
+  },
+  "aj1227": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Gallabat report",
+   "url": "https://www.aljazeera.com/news/2026/12/27/thousands-flee-sudans-gallabat-as-army-rsf-battle-near-ethiopia-border",
+   "kind": "news"
+  },
+  "aj1224": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Abiy statement",
+   "url": "https://www.aljazeera.com/news/2026/12/24/ethiopias-abiy-warns-sudans-paramilitary-rsf-to-stay-away-from-border",
+   "kind": "news"
+  },
+  "aj1004": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Kordofan report",
+   "url": "https://www.aljazeera.com/news/2026/10/4/is-the-sudanese-army-gaining-momentum-against-the-rsf",
+   "kind": "news"
+  },
+  "aj1007": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, Burhan rejects talks",
+   "url": "https://www.aljazeera.com/news/2026/10/7/sudans-al-burhan-rejects-talks-vows-to-retake-all-territory-from-rsf",
+   "kind": "news"
+  },
+  "uaequad": {
+   "name": "Al Jazeera, Qatari state-funded broadcaster, UAE withdrawal",
+   "url": "https://aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan",
+   "kind": "news"
+  },
+  "st322797": {
+   "name": "Sudan Tribune, independent Sudanese news site based abroad",
+   "url": "https://sudantribune.com/article/322797",
+   "kind": "news"
+  },
+  "st322908": {
+   "name": "Sudan Tribune, prime minister's remarks",
+   "url": "https://sudantribune.com/article/322908",
+   "kind": "news"
+  },
+  "st322921": {
+   "name": "Sudan Tribune, Gedaref drone attacks",
+   "url": "https://sudantribune.com/article/322921",
+   "kind": "news"
+  },
+  "tasisq": {
+   "name": "Sudan Tribune, Tasis talks with mediators",
+   "url": "https://sudantribune.com/article/321699",
+   "kind": "news"
+  },
+  "embargo": {
+   "name": "The Sudan Times, Tasis on the arms embargo",
+   "url": "https://thesudantimes.com/sudan/tasis-backs-nationwide-sudan-arms-embargo-after-us-push/",
+   "kind": "news"
+  },
+  "taishi": {
+   "name": "The Sudan Times, al-Taishi on talks",
+   "url": "https://thesudantimes.com/sudan/al-taishi-says-tasis-ready-for-talks-to-end-sudan-war/",
+   "kind": "news"
+  },
+  "kuwait": {
+   "name": "AFP via Kuwait Times, Gallabat claims",
+   "url": "https://kuwaittimes.com/article/56180/world/three-killed-as-sudan-army-says-rsf-attacked-from-ethiopia/",
+   "kind": "news"
+  },
+  "usborder": {
+   "name": "The Defense Post, US statement on border attacks",
+   "url": "https://thedefensepost.com/2026/12/27/us-says-rsf-attacked-sudans-army-from-across-international-borders/",
+   "kind": "news"
+  },
+  "aawsat": {
+   "name": "Asharq Al-Awsat, Saudi-owned newspaper",
+   "url": "https://english.aawsat.com/arab-world/5346869-sudan%E2%80%99s-burhan-warns-neighboring-countries-will-%E2%80%98pay-price%E2%80%99-hostility-toward",
+   "kind": "news"
+  },
+  "garowe": {
+   "name": "Garowe Online, Somali news site, Abiy statement",
+   "url": "https://www.garoweonline.com/en/world/africa/ethiopias-abiy-warns-sudans-rsf-to-stay-clear-of-border",
+   "kind": "news"
+  },
+  "aaboulos": {
+   "name": "Anadolu Agency, Turkish state-run news agency",
+   "url": "https://www.aa.com.tr/en/americas/us-urges-end-to-weapons-flow-humanitarian-truce-in-sudan-after-reported-rsf-drone-attacks-in-khartoum/4133996",
+   "kind": "state"
+  },
+  "cp24": {
+   "name": "Associated Press via CP24, US envoy meets Burhan",
+   "url": "https://www.cp24.com/news/world/2026/10/05/us-envoy-holds-rare-meeting-with-sudans-top-general-in-push-to-seek-end-to-fighting/",
+   "kind": "news"
+  },
+  "xburhan": {
+   "name": "X, account of Abdel Fattah al-Burhan",
+   "url": "https://x.com/aftaburhan?lang=en",
+   "kind": "primary"
+  },
+  "xabiy": {
+   "name": "X, account of Abiy Ahmed",
+   "url": "https://x.com/AbiyAhmedAli/status/2131040878097510751",
+   "kind": "primary"
+  },
+  "xboulos": {
+   "name": "X, account of the US senior adviser",
+   "url": "https://x.com/us_sradvisoraf",
+   "kind": "primary"
+  },
+  "hcfr": {
+   "name": "Council on Foreign Relations, conflict tracker on Sudan",
+   "url": "https://www.cfr.org/global-conflict-tracker/conflict/power-struggle-sudan",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, Sudan after three years of war",
+   "url": "https://www.aljazeera.com/news/2026/4/16/after-three-years-of-war-sudan-army-and-rsf-locked-in-military-impasse",
+   "kind": "news"
+  },
+  "haa": {
+   "name": "allAfrica, Sudan timeline for April to June 2026",
+   "url": "https://allafrica.com/stories/202607060007.html",
+   "kind": "news"
+  }
+ },
+ "map": "Sudan",
+ "history": [
+  {
+   "date": "2019-04",
+   "text": "The army and the RSF together remove President Omar al-Bashir after mass protests.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2021-10",
+   "text": "The army and the RSF overthrow the civilian prime minister, Abdalla Hamdok.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2022-12",
+   "text": "A deal sets out a two-year move to civilian rule. Many people reject it.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2023-04-15",
+   "text": "The power struggle between the army and the RSF becomes open war in Khartoum.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2023-08",
+   "text": "The government moves to Port Sudan as a temporary capital.",
+   "source": "haj"
+  },
+  {
+   "date": "2023-11",
+   "text": "The RSF and allied militias kill more than 800 people in Ardamata, West Darfur.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-02",
+   "text": "The army ends the RSF's siege of El Obeid. The RSF and its allies sign a charter for a rival government.",
+   "source": "hcfr"
+  },
+  {
+   "date": "2025-05-20",
+   "text": "The army retakes Khartoum State.",
+   "source": "haj"
+  },
+  {
+   "date": "2025-10-26",
+   "text": "The RSF captures El Fasher, the army's last major city in Darfur, after a long siege. Reports of mass killings follow.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-04-08",
+   "text": "An army drone strike on a wedding procession in Kutum, North Darfur, kills 58 civilians.",
+   "source": "haa"
+  },
+  {
+   "date": "2026-04-15",
+   "text": "Donors pledge 1.5 billion euros in aid at a conference in Berlin. There is no ceasefire deal.",
+   "source": "haa"
+  },
+  {
+   "date": "2026-05-27",
+   "text": "An RSF attack on villages west of Bara in North Kordofan kills at least 58 people.",
+   "source": "haa"
+  }
+ ]
+}

@@ -1,0 +1,845 @@
+{
+ "slug": "gaza-lebanon",
+ "title": "Israel, the Palestinians and Hezbollah",
+ "place": "Gaza, the West Bank and Lebanon",
+ "lat": 32.2,
+ "lon": 34.9,
+ "began": "October 2023",
+ "status": "Active",
+ "updated": "2026-12-30",
+ "line": "Truces exist on paper in Gaza and Lebanon, but Israeli strikes go on in both, Hamas and Hezbollah have not disarmed, and Israel's new government says its troops will stay in Gaza.",
+ "summary": "The war began with the Hamas-led attack on Israel on October 7, 2023, which killed 1,221 people, and Israel's military campaign in Gaza that followed. A US-backed ceasefire took effect in October 2025, but its next steps are stuck over whether Hamas disarms before Israel withdraws. In Lebanon, fighting with Hezbollah resumed in March 2026, and strikes have continued despite an April truce and a June framework deal.",
+ "toll": "Gaza's health ministry counted 75,000 people killed by December 29, 2026, including 1,849 since the October 2025 ceasefire, and Lebanon's health ministry counted 4,397 killed there from March 2 to December 27.",
+ "tollSource": "toll",
+ "sides": [
+  {
+   "id": "israel",
+   "name": "Israel",
+   "short": "Israel",
+   "with": "Backed by the United States",
+   "case": "Israel says it is acting to make sure an attack like October 7 cannot happen again. It says Hamas and Hezbollah promised or were ordered to disarm and have not, so strikes on their members and weapons are justified under the truces. The new government says it backs Trump's Gaza plan but will not pull back or allow rebuilding until Hamas is disarmed.",
+   "wants": [
+    "Hamas and Hezbollah disarmed",
+    "Israeli troops in Gaza until then",
+    "Secure borders with Gaza and Lebanon"
+   ],
+   "sources": [
+    "commons",
+    "jns",
+    "toileb"
+   ]
+  },
+  {
+   "id": "palestinians",
+   "name": "Palestinians: Hamas and the Palestinian Authority",
+   "short": "Palestinians",
+   "with": "Two rival leaderships. Iran backs Hamas; Arab and many European states back the Authority",
+   "case": "Hamas says it is resisting occupation and that Israel breaks the ceasefire by killing people daily and limiting aid. It says any steps on weapons must come with an Israeli withdrawal. The Palestinian Authority, which rejects Hamas rule, wants the war and settlement building to end and a state alongside Israel.",
+   "wants": [
+    "Israeli withdrawal from Gaza",
+    "Aid and rebuilding",
+    "An end to settlements and settler attacks",
+    "A Palestinian state (the Authority's main goal)"
+   ],
+   "sources": [
+    "commons",
+    "bernama",
+    "wafa",
+    "shx"
+   ]
+  },
+  {
+   "id": "hezbollah",
+   "name": "Hezbollah",
+   "short": "Hezbollah",
+   "with": "Backed by Iran",
+   "case": "Hezbollah says it returned to fighting in March because Israel kept striking Lebanon during an earlier truce. It says it needs its weapons while Israeli troops are on Lebanese land. It accuses Lebanon's government of giving in to the US by banning its military activity.",
+   "wants": [
+    "Israeli withdrawal from Lebanon",
+    "To keep its weapons",
+    "The government to drop its ban"
+   ],
+   "sources": [
+    "lorient",
+    "ajq",
+    "amitq"
+   ]
+  },
+  {
+   "id": "others",
+   "name": "Mediators and others",
+   "short": "Mediators",
+   "with": "The US-led Board of Peace, Egypt, Qatar, Turkey, the UN and Lebanon's government",
+   "case": "The Board of Peace oversees the Gaza plan and wants Hamas disarmed, a new Palestinian administration and an outside security force. It has also told Israel that needless strikes set the process back. Lebanon's government says only the state may decide on war and peace, and it condemns both Israeli strikes and Hezbollah's challenge to its authority.",
+   "wants": [
+    "The Gaza plan put into effect",
+    "Civilians protected",
+    "One army under state control in Lebanon"
+   ],
+   "sources": [
+    "mltrib",
+    "commons",
+    "ajq"
+   ]
+  }
+ ],
+ "disputes": [
+  {
+   "q": "Who is breaking the Gaza ceasefire?",
+   "a": [
+    "Israel says Hamas",
+    "Israel's military listed 33 incidents from November 25 to December 22 involving violations by armed groups or its operations against them."
+   ],
+   "b": [
+    "Hamas says Israel",
+    "Hamas says Israel ignores the deal by killing people, holding ground and restricting aid."
+   ],
+   "known": "Gaza's health ministry counts 1,849 Palestinians killed since the ceasefire began. Israel reports seven soldiers and one contractor killed in Gaza in the same period. The UN considers the ministry's figures reliable, but they do not separate fighters from civilians in that count.",
+   "sources": [
+    "lwj",
+    "toll",
+    "ajeis"
+   ]
+  },
+  {
+   "q": "Must Hamas disarm before Israel withdraws?",
+   "a": [
+    "Israel says yes",
+    "Israel says withdrawal and rebuilding come only after Hamas gives up its weapons."
+   ],
+   "b": [
+    "Hamas says both at once",
+    "Hamas agreed to a roadmap in July that includes disarmament, but says withdrawal must happen at the same time."
+   ],
+   "known": "The sides never settled the order of steps. The Board of Peace later sided with Israel on the sequence. Hamas also told mediators that weapons should be stored and not destroyed.",
+   "sources": [
+    "commons",
+    "lwj"
+   ]
+  },
+  {
+   "q": "Do the Lebanon deals allow Israel to keep striking?",
+   "a": [
+    "Israel says yes",
+    "Israel says the framework lets it act against threats from Hezbollah."
+   ],
+   "b": [
+    "Lebanon and Hezbollah say no",
+    "Lebanon's president calls the strikes a flagrant violation of its sovereignty."
+   ],
+   "known": "The June framework ties Israeli withdrawal to Hezbollah's disarmament. The Times of Israel reports that Israel has left only one town, Hezbollah refuses to disarm and Lebanese forces have not enforced the deal.",
+   "sources": [
+    "toileb",
+    "abc",
+    "lebtoll"
+   ]
+  },
+  {
+   "q": "Is Israel stopping settler attacks in the West Bank?",
+   "a": [
+    "Israel's new government says it is acting",
+    "It brought back detention without trial for Jewish suspects and ordered some outposts cleared."
+   ],
+   "b": [
+    "Palestinians say too little is done",
+    "Palestinians report killings, arson and land seizures, and say soldiers often fail to stop attacks."
+   ],
+   "known": "The UN recorded an average of 55 settler attacks a week in 2026 that caused injuries or damage, and 15 in the first week of December. Israel's own top military lawyer called the rise in settler violence 'a grave and despicable phenomenon'.",
+   "sources": [
+    "ocha",
+    "ajweek",
+    "toi29",
+    "wiki"
+   ]
+  }
+ ],
+ "timeline": [
+  {
+   "date": "2026-10-09",
+   "text": "Palestinian President Mahmoud Abbas postponed legislative elections planned for November until September 2027.",
+   "source": "cbsab"
+  },
+  {
+   "date": "2026-10-23",
+   "text": "Two Israeli soldiers were killed in an attack in the West Bank that also left two gunmen dead.",
+   "source": "pbs"
+  },
+  {
+   "date": "2026-11-29",
+   "text": "Israel's cabinet approved a first pilot deployment of an international force in Gaza.",
+   "source": "commons"
+  },
+  {
+   "date": "2026-12-10",
+   "text": "Gadi Eisenkot was sworn in as Israel's prime minister after a 58 to 50 vote, replacing Benjamin Netanyahu.",
+   "source": "ajweek"
+  },
+  {
+   "date": "2026-12-18",
+   "text": "Eisenkot said Israeli troops would stay in Gaza for 'a very long time' because Hamas had not been dismantled.",
+   "source": "ajeis"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Israel's defense minister said Israel would act against Hamas by all means if disarmament efforts fail within 90 days.",
+   "source": "lwj"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "Hezbollah held a mass rally in Beirut against Lebanon's government, and one person was shot dead as crowds left.",
+   "source": "ajq"
+  },
+  {
+   "date": "2026-12-26",
+   "text": "Israel killed Hezbollah's military chief, known as Abu Issa, in its first strike in the Beirut area since June.",
+   "source": "toileb"
+  },
+  {
+   "date": "2026-12-27",
+   "text": "Israel struck sites in eastern Lebanon, and Hezbollah warned that the killing of its commander would have 'dangerous consequences'.",
+   "source": "scmp"
+  },
+  {
+   "date": "2026-12-29",
+   "text": "Gaza's health ministry said the number of people killed since October 2023 had reached 75,000.",
+   "source": "toll"
+  }
+ ],
+ "people": [
+  {
+   "id": "eisenkot",
+   "name": "Gadi Eisenkot",
+   "initials": "GE",
+   "role": "Prime Minister of Israel since December 10, 2026",
+   "side": "israel",
+   "country": "Israel",
+   "x": "gadi_eisenkot",
+   "advocates": "Eisenkot wants Hamas removed from power and disarmed, with Israeli troops staying in Gaza until that happens.",
+   "detail": "He is a former military chief whose son was killed fighting in Gaza. He backs Trump's Gaza plan and has let foreign forces and police training go ahead, but says he trusts only Israel's army. He opposes a Palestinian state.",
+   "wants": [
+    "Hamas dismantled within 18 months",
+    "Troops kept in Gaza",
+    "Close work with the US"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "His Yashar party is described as center to center-right, and his coalition spans left and right.",
+   "quotes": [
+    {
+     "text": "This is a deployment that will last a very long time",
+     "where": "Remarks near the Gaza border (translated)",
+     "via": "statement",
+     "date": "2026-12-18",
+     "post": null,
+     "source": "ajeis"
+    },
+    {
+     "text": "Our true test is not one of rhetoric, but of action.",
+     "where": "Cabinet meeting, after strikes in Lebanon",
+     "via": "statement",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "abc"
+    }
+   ],
+   "sources": [
+    "ajeis",
+    "jns",
+    "ajc",
+    "abc",
+    "eisx"
+   ],
+   "match": [
+    "eisenkot",
+    "gadi eisenkot"
+   ]
+  },
+  {
+   "id": "liberman",
+   "name": "Avigdor Liberman",
+   "initials": "AL",
+   "role": "Defense Minister of Israel since December 2026",
+   "side": "israel",
+   "country": "Israel",
+   "x": "AvigdorLiberman",
+   "advocates": "Liberman wants to give disarmament talks a short deadline and then use full force against Hamas, while striking Hezbollah's leaders and weapons.",
+   "detail": "He set a 90-day limit for efforts to disarm Hamas. He also brought back detention without trial for Jewish suspects in attacks on Palestinians and ordered some outposts removed. He held the same job from 2016 to 2018 and quit over policy toward Hamas.",
+   "wants": [
+    "Hamas disarmed within 90 days",
+    "Continued strikes on Hezbollah"
+   ],
+   "lean": 1,
+   "leanLabel": "Center-right",
+   "leanWhy": "He leads the secular nationalist party Yisrael Beiteinu and sits in a mixed coalition.",
+   "quotes": [
+    {
+     "text": "eliminated some 30 terrorists in the Gaza Strip",
+     "where": "On what he said the military had done (translated)",
+     "via": "x",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "abc"
+    }
+   ],
+   "sources": [
+    "abc",
+    "lwj",
+    "ajweek",
+    "libx",
+    "wiki"
+   ],
+   "match": [
+    "liberman",
+    "lieberman",
+    "avigdor liberman"
+   ]
+  },
+  {
+   "id": "lapid",
+   "name": "Yair Lapid",
+   "initials": "YL",
+   "role": "Foreign Minister of Israel since December 2026",
+   "side": "israel",
+   "country": "Israel",
+   "x": "yairlapid",
+   "advocates": "Lapid wants to repair Israel's foreign ties and ease suffering in Gaza, while ruling out a Palestinian state for now.",
+   "detail": "He called the condition of 1.4 million people living in tents in Gaza a human tragedy. He has said people who attack Palestinians are criminals and terrorists. He also rejects the charge that Israel committed genocide.",
+   "wants": [
+    "Progress on Trump's Gaza plan",
+    "Better ties with Arab and Western states"
+   ],
+   "lean": 0,
+   "leanLabel": "Center",
+   "leanWhy": "He leads Yesh Atid, a secular centrist party.",
+   "quotes": [
+    {
+     "text": "There will be no Palestinian state in the coming years.",
+     "where": "Speech on taking office (translated)",
+     "via": "speech",
+     "date": "2026-12-13",
+     "post": null,
+     "source": "ajweek"
+    },
+    {
+     "text": "I expressed my sorrow over the deaths of seven WCK workers in Gaza in 2024, and also my appreciation for the organization’s work in Israel starting on October 8th",
+     "where": "After meeting the founder of the aid group World Central Kitchen",
+     "via": "x",
+     "date": "2026-12-18",
+     "post": "https://x.com/yairlapid/status/2133889045872656581",
+     "source": "lapx"
+    }
+   ],
+   "sources": [
+    "ajweek",
+    "lapx",
+    "mfax"
+   ],
+   "match": [
+    "lapid",
+    "yair lapid"
+   ]
+  },
+  {
+   "id": "al-hayya",
+   "name": "Khalil al-Hayya",
+   "initials": "KH",
+   "role": "Head of Hamas's political bureau since July 2026",
+   "side": "palestinians",
+   "country": "Palestinian territories",
+   "x": null,
+   "advocates": "Al-Hayya wants every phase of the ceasefire carried out, including an Israeli withdrawal, and says Hamas will keep up its struggle against Israel.",
+   "detail": "He was Hamas's chief negotiator before he became its leader. In his December anniversary speech he did not mention disarmament, according to an Israeli research institute. Several of his sons have been killed in Israeli strikes, and Turkey is reported to have placed him under protection. The US, EU and others list Hamas as a terrorist group.",
+   "wants": [
+    "Israeli withdrawal from Gaza",
+    "Aid and reconstruction",
+    "Right of return for Palestinian refugees"
+   ],
+   "lean": null,
+   "leanLabel": "Islamist movement leader",
+   "leanWhy": "Hamas is an armed Islamist movement, so a left to right party scale does not fit.",
+   "quotes": [
+    {
+     "text": "The ceasefire understandings and agreements in the Gaza Strip must be implemented in all their phases",
+     "where": "Recorded speech on Hamas's Telegram channel (translated)",
+     "via": "telegram",
+     "date": "2026-12-13",
+     "post": null,
+     "source": "bernama"
+    }
+   ],
+   "sources": [
+    "bernama",
+    "amith",
+    "commons",
+    "hayw"
+   ],
+   "match": [
+    "al-hayya",
+    "hayya",
+    "khalil al-hayya"
+   ]
+  },
+  {
+   "id": "abbas",
+   "name": "Mahmoud Abbas",
+   "initials": "MA",
+   "role": "President of the Palestinian Authority",
+   "side": "palestinians",
+   "country": "Palestinian territories",
+   "x": null,
+   "advocates": "Abbas wants the war and settlement building to end and a political process that leads to an independent Palestinian state.",
+   "detail": "In December he said he would work with any Israeli government that ends the war in Gaza, settlement activity and settler violence. He governs parts of the West Bank and is a rival of Hamas. In October he put off elections again; the last legislative vote was in 2006.",
+   "wants": [
+    "End of the war in Gaza",
+    "End of settlements",
+    "A Palestinian state"
+   ],
+   "lean": null,
+   "leanLabel": "Fatah, secular nationalist",
+   "leanWhy": "Fatah is a broad national movement that does not map well onto a left to right scale.",
+   "quotes": [],
+   "sources": [
+    "wafa",
+    "toiab",
+    "cbsab"
+   ],
+   "match": [
+    "mahmoud abbas",
+    "president abbas"
+   ]
+  },
+  {
+   "id": "al-sheikh",
+   "name": "Hussein al-Sheikh",
+   "initials": "HS",
+   "role": "Vice President of the State of Palestine",
+   "side": "palestinians",
+   "country": "Palestinian territories",
+   "x": "HusseinSheikhpl",
+   "advocates": "Al-Sheikh wants a two-state deal with Israel and outside pressure to stop settlements.",
+   "detail": "Abbas named him deputy in April 2025, and he is seen as a possible successor. He posted his hope for a peace partner on the day Israel's new government took office. He has regularly condemned settlement plans and settler attacks.",
+   "wants": [
+    "Two states",
+    "A halt to settlement building"
+   ],
+   "lean": null,
+   "leanLabel": "Fatah, secular nationalist",
+   "leanWhy": "Fatah is a broad national movement that does not map well onto a left to right scale.",
+   "quotes": [
+    {
+     "text": "We look forward to having a genuine partner in Israel with whom we can forge a \"peace of the brave,\" based on the two-state solution.",
+     "where": "",
+     "via": "x",
+     "date": "2026-12-10",
+     "post": "https://x.com/HusseinSheikhpl/status/2131127421248352377",
+     "source": "shx"
+    }
+   ],
+   "sources": [
+    "shx",
+    "shw"
+   ],
+   "match": [
+    "al-sheikh",
+    "hussein al-sheikh"
+   ]
+  },
+  {
+   "id": "qassem",
+   "name": "Naim Qassem",
+   "initials": "NQ",
+   "role": "Secretary-General of Hezbollah",
+   "side": "hezbollah",
+   "country": "Lebanon",
+   "x": null,
+   "advocates": "Qassem wants Hezbollah to keep its weapons until Israel leaves Lebanon, and wants Lebanon's government to stop trying to disarm it.",
+   "detail": "He has led street protests since December 1 against government moves on Hezbollah's arms. He says the protests will stay peaceful but has called for the US ambassador to be expelled. The US and others list Hezbollah as a terrorist group; Lebanon has banned its military activity.",
+   "wants": [
+    "Israeli withdrawal first",
+    "No disarmament under pressure"
+   ],
+   "lean": null,
+   "leanLabel": "Armed movement leader",
+   "leanWhy": "Hezbollah is a Shia Islamist party and armed group, so a left to right scale does not fit.",
+   "quotes": [
+    {
+     "text": "I advise you not to bet on America. Betting on America is a losing proposition.",
+     "where": "Televised speech to a Beirut rally (translated)",
+     "via": "speech",
+     "date": "2026-12-20",
+     "post": null,
+     "source": "ajq"
+    },
+    {
+     "text": "The resistance must stay prepared, fight whenever necessary, and defend the land.",
+     "where": "Martyrs' Day speech (translated)",
+     "via": "speech",
+     "date": "2026-11-11",
+     "post": null,
+     "source": "lorient"
+    }
+   ],
+   "sources": [
+    "ajq",
+    "lorient",
+    "amitq"
+   ],
+   "match": [
+    "qassem",
+    "naim qassem",
+    "kassem"
+   ]
+  },
+  {
+   "id": "aoun",
+   "name": "Joseph Aoun",
+   "initials": "JA",
+   "role": "President of Lebanon",
+   "side": "others",
+   "country": "Lebanon",
+   "x": "LBpresidency",
+   "advocates": "Aoun wants Israel to stop its strikes and leave, and wants the Lebanese state alone to hold weapons and decide on war.",
+   "detail": "He is a former army commander. He rejects Hezbollah's claim that he follows US or Saudi orders. His government banned Hezbollah's military activity on March 2 and is in direct talks with Israel under US mediation. The X account shown is that of the presidency.",
+   "wants": [
+    "An end to Israeli strikes",
+    "State control of all arms",
+    "Talks over war"
+   ],
+   "lean": null,
+   "leanLabel": "Independent, former general",
+   "leanWhy": "He does not lead a party, and Lebanese politics is organised mainly by religious community.",
+   "quotes": [
+    {
+     "text": "dangerous escalation and a flagrant violation of Lebanon's sovereignty and territorial integrity.",
+     "where": "On Israeli strikes (translated)",
+     "via": "x",
+     "date": "2026-12-27",
+     "post": null,
+     "source": "abc"
+    }
+   ],
+   "sources": [
+    "abc",
+    "ajq",
+    "toileb",
+    "amitq"
+   ],
+   "match": [
+    "aoun",
+    "joseph aoun"
+   ]
+  },
+  {
+   "id": "mladenov",
+   "name": "Nickolay Mladenov",
+   "initials": "NM",
+   "role": "High Representative for Gaza, Board of Peace",
+   "side": "others",
+   "country": "Bulgaria",
+   "x": "nmladenov",
+   "advocates": "Mladenov wants Hamas to disarm in a way that can be checked and Israel to stop strikes that do not answer an immediate threat.",
+   "detail": "He is a former UN Middle East envoy who now works for the US-led board that oversees the Gaza plan. He reports to the UN Security Council. A planned international force has been approved by Israel but has not yet deployed.",
+   "wants": [
+    "Verified disarmament",
+    "Fewer strikes and more aid",
+    "A new Palestinian administration in Gaza"
+   ],
+   "lean": null,
+   "leanLabel": "Diplomat",
+   "leanWhy": "He acts for an international body and not for a party.",
+   "quotes": [
+    {
+     "text": "A ceasefire under which civilians are still being killed is not one that the people of #Gaza can feel.",
+     "where": "",
+     "via": "x",
+     "date": "2026-11-30",
+     "post": "https://x.com/nmladenov/status/2127434628726177979",
+     "source": "mlx"
+    },
+    {
+     "text": "Hamas must cease all militant activity immediately.",
+     "where": "Speech at the UN Security Council",
+     "via": "speech",
+     "date": "2026-11-30",
+     "post": null,
+     "source": "mltrib"
+    }
+   ],
+   "sources": [
+    "mlx",
+    "mlx2",
+    "mltrib",
+    "commons"
+   ],
+   "match": [
+    "mladenov",
+    "nickolay mladenov"
+   ]
+  }
+ ],
+ "sources": {
+  "toll": {
+   "name": "Al Arabiya English, Saudi-owned, Gaza death toll",
+   "url": "https://english.alarabiya.net/News/middle-east/2026/12/29/gaza-war-death-toll-reaches-75000-health-ministry-says",
+   "kind": "news"
+  },
+  "lebtoll": {
+   "name": "Yeni Safak English, Turkish daily, Lebanese health ministry figures",
+   "url": "https://en.yenisafak.com/world/lebanon-death-toll-from-israeli-attacks-hits-4397-3727229",
+   "kind": "news"
+  },
+  "commons": {
+   "name": "House of Commons Library, briefing on the Gaza plan",
+   "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10492/",
+   "kind": "primary"
+  },
+  "lwj": {
+   "name": "FDD's Long War Journal, report on the Gaza truce",
+   "url": "https://www.longwarjournal.org/archives/2026/12/new-israeli-pm-moves-to-empower-gaza-board-of-peace-idf-reports-33-ceasefire-violations-nov-25-to-dec-22.php",
+   "kind": "news"
+  },
+  "ajweek": {
+   "name": "Al Jazeera, weekly report on Palestine",
+   "url": "https://www.aljazeera.com/news/2026/12/15/palestine-weekly-eisenkot-takes-office-but-few-changes-on-the-ground",
+   "kind": "news"
+  },
+  "ajeis": {
+   "name": "Al Jazeera, report on Eisenkot's Gaza border visit",
+   "url": "https://www.aljazeera.com/news/2026/12/18/israeli-military-to-remain-in-gaza-a-very-long-time-eisenkot",
+   "kind": "news"
+  },
+  "jns": {
+   "name": "JNS, Jewish news agency, report on Eisenkot's X post",
+   "url": "https://www.jns.org/news/israel-news/eisenkot-vows-to-complete-mission-of-destroying-hamas",
+   "kind": "news"
+  },
+  "ajc": {
+   "name": "American Jewish Committee, guide to Israel's new government",
+   "url": "https://www.ajc.org/news/israels-2026-election-what-to-know-about-gadi-eisenkots-new-government",
+   "kind": "news"
+  },
+  "eisx": {
+   "name": "Gadi Eisenkot, post on X about his son's death in Gaza (Hebrew)",
+   "url": "https://x.com/gadi_eisenkot/status/2123771124399927454",
+   "kind": "primary"
+  },
+  "abc": {
+   "name": "ABC News Australia, report on strikes in Lebanon and Gaza",
+   "url": "https://www.abc.net.au/news/2026-12-28/israel-launches-fresh-wave-of-strikes-on-lebanon/107539456",
+   "kind": "news"
+  },
+  "toileb": {
+   "name": "Times of Israel, report on strikes in Lebanon",
+   "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+   "kind": "news"
+  },
+  "libx": {
+   "name": "Avigdor Liberman, post on X about his 2018 resignation (Hebrew)",
+   "url": "https://x.com/AvigdorLiberman/status/2121605340810691003",
+   "kind": "primary"
+  },
+  "lapx": {
+   "name": "Yair Lapid, post on X, December 18",
+   "url": "https://x.com/yairlapid/status/2133889045872656581",
+   "kind": "primary"
+  },
+  "amitq": {
+   "name": "Amit Center, Israeli research institute, report on Qassem's speech",
+   "url": "https://www.terrorism-info.org.il/en/naim-qassems-speech-and-hezbollahs-ongoing-campaign-against-the-lebanese-government/",
+   "kind": "news"
+  },
+  "amith": {
+   "name": "Amit Center, Israeli research institute, report on Hamas anniversary messages",
+   "url": "https://www.terrorism-info.org.il/en/the-39th-anniversary-messages-for-the-founding-of-hamas-underscores-its-commitment-to-the-struggle-against-israel/",
+   "kind": "news"
+  },
+  "ajq": {
+   "name": "Al Jazeera, report on the Hezbollah rally",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+   "kind": "news"
+  },
+  "lorient": {
+   "name": "L'Orient Today, Lebanese daily, report on Qassem's speech",
+   "url": "https://today.lorientlejour.com/article/1554104/qassem-if-israel-wont-stop-attacking-until-we-disarm-let-it-continue.html",
+   "kind": "news"
+  },
+  "scmp": {
+   "name": "AFP via South China Morning Post, Hezbollah's response",
+   "url": "https://www.scmp.com/news/world/middle-east/article/3379468/hezbollah-warns-commanders-killing-will-have-dangerous-consequences",
+   "kind": "news"
+  },
+  "bernama": {
+   "name": "Anadolu via Bernama, Malaysian state agency, al-Hayya's address",
+   "url": "https://www.bernama.com/en/world/news.php?id=2647763",
+   "kind": "state"
+  },
+  "wafa": {
+   "name": "WAFA, Palestinian state news agency, Abbas's speech",
+   "url": "https://english.wafa.ps/Pages/Details/177731",
+   "kind": "state"
+  },
+  "toiab": {
+   "name": "Times of Israel, report on Abbas's speech",
+   "url": "https://www.timesofisrael.com/liveblog_entry/pa-president-we-will-work-with-any-israeli-government-that-ends-war-and-settlement-activity/",
+   "kind": "news"
+  },
+  "cbsab": {
+   "name": "AP via CBS News, report on the postponed election",
+   "url": "https://www.cbsnews.com/news/mahmoud-abbas-postpones-palestinian-legislative-elections/",
+   "kind": "news"
+  },
+  "shx": {
+   "name": "Hussein al-Sheikh, post on X, December 10",
+   "url": "https://x.com/HusseinSheikhpl/status/2131127421248352377",
+   "kind": "primary"
+  },
+  "mlx": {
+   "name": "Nickolay Mladenov, post on X, November 30",
+   "url": "https://x.com/nmladenov/status/2127434628726177979",
+   "kind": "primary"
+  },
+  "mlx2": {
+   "name": "Nickolay Mladenov, second post on X, November 30",
+   "url": "https://x.com/nmladenov/status/2127430402537107563",
+   "kind": "primary"
+  },
+  "mltrib": {
+   "name": "ANI via The Tribune, report on Mladenov's UN remarks",
+   "url": "https://www.tribuneindia.com/news/usa-news/board-of-peace-envoy-mladenov-urges-israel-to-halt-unnecessary-gaza-strikes-tells-hamas-to-disarm",
+   "kind": "news"
+  },
+  "ocha": {
+   "name": "UN humanitarian office (OCHA), situation report of December 10",
+   "url": "https://www.ochaopt.org/content/humanitarian-situation-report-10-december-2026",
+   "kind": "primary"
+  },
+  "toi29": {
+   "name": "Times of Israel, live blog of December 29",
+   "url": "https://www.timesofisrael.com/liveblog-december-29-2026/",
+   "kind": "news"
+  },
+  "hayw": {
+   "name": "Wikipedia, Khalil al-Hayya",
+   "url": "https://en.wikipedia.org/wiki/Khalil_al-Hayya",
+   "kind": "news"
+  },
+  "mfax": {
+   "name": "Israel's foreign ministry, post on X quoting Lapid",
+   "url": "https://x.com/IsraelMFA/status/2133291573274464474",
+   "kind": "primary"
+  },
+  "pbs": {
+   "name": "AP via PBS NewsHour, report on the West Bank attack",
+   "url": "https://www.pbs.org/newshour/world/israeli-military-says-2-soldiers-were-killed-in-the-west-bank-attack-that-also-left-2-gunmen-dead",
+   "kind": "news"
+  },
+  "shw": {
+   "name": "Wikipedia, Hussein al-Sheikh",
+   "url": "https://en.wikipedia.org/wiki/Hussein_al-Sheikh",
+   "kind": "news"
+  },
+  "wiki": {
+   "name": "Wikipedia, 2026 in Palestine",
+   "url": "https://en.wikipedia.org/wiki/2026_in_Palestine",
+   "kind": "news"
+  },
+  "htl": {
+   "name": "Yahoo News, timeline of two years of war in Gaza",
+   "url": "https://www.yahoo.com/news/articles/7-october-2023-7-october-041137534.html",
+   "kind": "news"
+  },
+  "hap": {
+   "name": "AP via The Washington Times, on the war between Israel and Hezbollah",
+   "url": "https://www.washingtontimes.com/news/2026/apr/9/know-ongoing-war-israel-hezbollah-lebanon/",
+   "kind": "news"
+  },
+  "haj": {
+   "name": "Al Jazeera, one year after the Gaza ceasefire",
+   "url": "https://www.aljazeera.com/amp/news/2026/10/10/what-has-trumps-board-of-peace-achieved-in-a-year-since-gaza",
+   "kind": "news"
+  },
+  "hwt": {
+   "name": "AP via WTOP, timeline of the Iran conflict and talks",
+   "url": "https://wtop.com/national/2026/07/is-an-iran-deal-over-and-war-back-on-a-timeline-of-the-conflict-and-talks/",
+   "kind": "news"
+  }
+ },
+ "map": "Gaza and Lebanon",
+ "history": [
+  {
+   "date": "1980s",
+   "text": "Hezbollah forms as a guerrilla force fighting Israel's occupation of southern Lebanon.",
+   "source": "hap"
+  },
+  {
+   "date": "2023-10-07",
+   "text": "Hamas leads a surprise attack on Israel. Almost 1,200 people are killed and 251 are taken to Gaza as hostages.",
+   "source": "htl"
+  },
+  {
+   "date": "2023-10-08",
+   "text": "Fighting between Israel and Hezbollah begins across the Lebanese border.",
+   "source": "hap"
+  },
+  {
+   "date": "2023-10-13",
+   "text": "Israel's army orders people in northern Gaza to leave within 24 hours. The UN says more than 1 million did.",
+   "source": "htl"
+  },
+  {
+   "date": "2023-11-24",
+   "text": "A seven-day truce begins. It frees 81 hostages and 240 Palestinian prisoners.",
+   "source": "htl"
+  },
+  {
+   "date": "2024-01-26",
+   "text": "The International Court of Justice orders Israel to act to prevent genocide in Gaza.",
+   "source": "htl"
+  },
+  {
+   "date": "2024-09-27",
+   "text": "Israel kills Hezbollah leader Hassan Nasrallah in Beirut, days after pagers and radios used by the group exploded.",
+   "source": "htl"
+  },
+  {
+   "date": "2024-11",
+   "text": "A US-brokered ceasefire is reached in Lebanon. Israel keeps up near-daily strikes there afterward.",
+   "source": "hap"
+  },
+  {
+   "date": "2025-01-19",
+   "text": "A ceasefire takes effect in Gaza. It frees 33 hostages and nearly 2,000 Palestinian prisoners.",
+   "source": "htl"
+  },
+  {
+   "date": "2025-03-18",
+   "text": "Israel resumes bombing Gaza, which breaks the January ceasefire.",
+   "source": "htl"
+  },
+  {
+   "date": "2025-08-22",
+   "text": "The global hunger monitor, the IPC, says there is famine in Gaza City.",
+   "source": "htl"
+  },
+  {
+   "date": "2025-10-10",
+   "text": "A ceasefire between Israel and Hamas begins, based on Trump's 20-point plan.",
+   "source": "haj"
+  },
+  {
+   "date": "2026-03-02",
+   "text": "Hezbollah fires missiles toward Israel, citing the killing of Iran's supreme leader and Israeli actions in Lebanon.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-04-09",
+   "text": "Israeli strikes in Lebanon kill more than 200 people. Israel agrees to talks with Lebanon.",
+   "source": "hap"
+  },
+  {
+   "date": "2026-06-26",
+   "text": "Israel and Lebanon announce a US-backed framework agreement as a first step toward peace.",
+   "source": "hwt"
+  }
+ ]
+}
