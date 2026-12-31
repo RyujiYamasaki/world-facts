@@ -14,6 +14,7 @@ for s in S:
     k=(s['place'],s['measure']);assert k not in seen,k;seen.add(k)
     v=sorted(V.get(k,[]));assert v,('no numbers',k);assert len({x[0] for x in v})==len(v),('repeated period',k);assert len({len(x[0]) for x in v})==1,('mixed periods',k)
     for f in('office','title','unit','definition','page','license','license_url','retrieved'): assert s.get(f),('missing '+f,k)
+    assert all(isinstance(x,str) for x in s.values()),('not text',k,[f for f in s if not isinstance(s[f],str)])
     assert s['page'].startswith('https://') and s['license_url'].startswith('https://'),k
     u=s['unit']
     if u.startswith('thousand '): u=u[9:];v=[[p,round(x*1000,6)] for p,x in v]
