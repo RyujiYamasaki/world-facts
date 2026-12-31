@@ -19,6 +19,7 @@ Then open http://localhost:8000. To host it, serve only the `site` folder.
 | `site/facts.csv` | The numbers: one row per measure and place, one column per year from 2000 to 2025. GDP is in millions of US dollars |
 | `site/facts.js` | The questions, text, sources, ratings and the list of numbers left out. Add a question to `FACTS` and its rows to `facts.csv` |
 | `site/places.js`, `site/map.js` | Country names, and the map outlines |
+| `site/offices.js`, `site/offices.css` | The national statistics office of each place, with its website, and the look of that list. A 0 after a link means it did not open when checked |
 | `site/app.js`, `site/style.css`, `site/art.js` | Layout, charts, colors and drawings |
 | `data/wdi.json` | The World Bank numbers as downloaded, already rounded for display |
 | `scripts/build_data.py` | Makes `facts.csv` and `places.js` from `data/wdi.json`, and drops the numbers that look wrong |

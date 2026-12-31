@@ -1,0 +1,9 @@
+/* The list of national statistics offices on the Sources page */
+#offices{scroll-margin-top:120px}
+#oq{width:100%;max-width:440px;font:inherit;padding:11px 18px;border-radius:99px;border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);display:block;margin:6px 0 4px}
+.offs{list-style:none;padding:0;margin:14px 0 30px}
+.offs li{display:grid;grid-template-columns:minmax(0,14em) minmax(0,1fr);gap:2px 18px;padding:9px 0;border-bottom:1px solid var(--line);line-height:1.35}
+.offs li[hidden]{display:none}
+.offs a{overflow-wrap:anywhere}.offs div>span{display:block}.offs small{display:block;color:var(--soft);font-size:14px}
+@media(max-width:560px){.offs li{grid-template-columns:minmax(0,1fr)}}
+.offn span{display:block}.offn small{color:var(--soft)}
