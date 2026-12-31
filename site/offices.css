@@ -6,4 +6,4 @@
 .offs li[hidden]{display:none}
 .offs a{overflow-wrap:anywhere}.offs div>span{display:block}.offs small{display:block;color:var(--soft);font-size:14px}
 @media(max-width:560px){.offs li{grid-template-columns:minmax(0,1fr)}}
-.offn span{display:block}.offn small{color:var(--soft)}
+.offn span{display:block}.offn small{display:block;color:var(--soft)}
