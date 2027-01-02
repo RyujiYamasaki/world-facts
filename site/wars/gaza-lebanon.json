@@ -6,8 +6,8 @@
  "lon": 34.9,
  "began": "October 2023",
  "status": "Active",
- "updated": "2026-12-30",
- "line": "Truces exist on paper in Gaza and Lebanon, but Israeli strikes go on in both, Hamas and Hezbollah have not disarmed, and Israel's new government says its troops will stay in Gaza.",
+ "updated": "2027-01-02",
+ "line": "Israeli strikes killed at least 18 people in Gaza on January 1, the most in a day since Israel's new government took office. Hezbollah has condemned the new strikes on Iran but has not said it will join that war.",
  "summary": "The war began with the Hamas-led attack on Israel on October 7, 2023, which killed 1,221 people, and Israel's military campaign in Gaza that followed. A US-backed ceasefire took effect in October 2025, but its next steps are stuck over whether Hamas disarms before Israel withdraws. In Lebanon, fighting with Hezbollah resumed in March 2026, and strikes have continued despite an April truce and a June framework deal.",
  "toll": "Gaza's health ministry counted 75,000 people killed by December 29, 2026, including 1,849 since the October 2025 ceasefire, and Lebanon's health ministry counted 4,397 killed there from March 2 to December 27.",
  "tollSource": "toll",
@@ -53,7 +53,7 @@
    "name": "Hezbollah",
    "short": "Hezbollah",
    "with": "Backed by Iran",
-   "case": "Hezbollah says it returned to fighting in March because Israel kept striking Lebanon during an earlier truce. It says it needs its weapons while Israeli troops are on Lebanese land. It accuses Lebanon's government of giving in to the US by banning its military activity.",
+   "case": "Hezbollah says it returned to fighting in March because Israel kept striking Lebanon during an earlier truce. It says it needs its weapons while Israeli troops are on Lebanese land. It accuses Lebanon's government of giving in to the US by banning its military activity. It condemned the January strikes on Iran without saying it would join in.",
    "wants": [
     "Israeli withdrawal from Lebanon",
     "To keep its weapons",
@@ -62,7 +62,8 @@
    "sources": [
     "lorient",
     "ajq",
-    "amitq"
+    "amitq",
+    "toihez"
    ]
   },
   {
@@ -203,6 +204,21 @@
    "date": "2026-12-29",
    "text": "Gaza's health ministry said the number of people killed since October 2023 had reached 75,000.",
    "source": "toll"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Israeli strikes killed at least 18 people in Gaza, Palestinian officials said, the highest daily toll since Prime Minister Gadi Eisenkot took office. Israel's military said it targeted Hamas militants.",
+   "source": "lbc"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "UN peacekeepers began a 12-month withdrawal from southern Lebanon after their mandate ended on December 31.",
+   "source": "kipr"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Hezbollah condemned the new US and Israeli strikes on Iran but did not threaten to join the fighting. Israel's military warned it would pay a heavy price if it did.",
+   "source": "toihez"
   }
  ],
  "people": [
@@ -761,6 +777,26 @@
   "hwt": {
    "name": "AP via WTOP, timeline of the Iran conflict and talks",
    "url": "https://wtop.com/national/2026/07/is-an-iran-deal-over-and-war-back-on-a-timeline-of-the-conflict-and-talks/",
+   "kind": "news"
+  },
+  "lbc": {
+   "name": "LBC, UK broadcaster, with Reuters reporting on Gaza strikes",
+   "url": "https://www.lbc.co.uk/article/israel-gaza-strikes-kill-eisenkot-5HjdqBh_2/",
+   "kind": "news"
+  },
+  "pbsgaza": {
+   "name": "AP via PBS NewsHour, report from Gaza on January 1",
+   "url": "https://www.pbs.org/newshour/world/a-stark-beginning-for-palestinians-in-gaza-as-israeli-strikes-kill-at-least-14",
+   "kind": "news"
+  },
+  "kipr": {
+   "name": "Kiprinform, Cyprus news site, on the end of the UN mission",
+   "url": "https://www.kiprinform.com/en/news/unifil-mandate-in-southern-lebanon-expires-after-48-years-as-12-month-withdrawal-begins/",
+   "kind": "news"
+  },
+  "toihez": {
+   "name": "Times of Israel, on Hezbollah's statement of January 2",
+   "url": "https://www.timesofisrael.com/liveblog_entry/hezbollah-condemns-us-israeli-strikes-on-iran-but-stops-short-of-threatening-action",
    "kind": "news"
   }
  },

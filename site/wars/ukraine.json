@@ -6,8 +6,8 @@
  "lon": 36.5,
  "began": "February 2022",
  "status": "Active",
- "updated": "2026-12-30",
- "line": "Russia and Ukraine swapped 700 prisoners and traded deadly strikes on December 30, hours before a 48-hour New Year truce was due to begin.",
+ "updated": "2027-01-02",
+ "line": "A 48-hour New Year truce ended on January 1 with each side accusing the other of thousands of violations, and Russian missile and drone strikes resumed within hours. A third short truce is planned for Orthodox Christmas.",
  "summary": "Russia launched a full-scale invasion of Ukraine in February 2022 and claims four Ukrainian regions as its own. Ukraine is fighting to keep its land and wants binding security guarantees. US-led talks have produced prisoner swaps and short holiday truces, but no deal on territory, and a new round is planned in Abu Dhabi in January.",
  "toll": "The UN had verified almost 18,000 civilians killed and almost 58,000 injured in Ukraine from February 2022 to its November 2026 update, and says the real number is higher; military losses are disputed.",
  "tollSource": "un-news",
@@ -86,6 +86,23 @@
     "jamestown",
     "meduza-drap",
     "mt-putin"
+   ]
+  },
+  {
+   "q": "Who broke the New Year truce?",
+   "a": [
+    "Russia blames Ukraine",
+    "Its Defense Ministry counted thousands of Ukrainian violations."
+   ],
+   "b": [
+    "Ukraine blames Russia",
+    "Its General Staff counted 9,775 Russian violations over 48 hours, with 16 civilians killed and 44 injured."
+   ],
+   "known": "Neither count has been independently verified. Ukraine says Russia fired no missiles and dropped no guided bombs during the truce, while drone attacks, shelling and ground assaults went on.",
+   "sources": [
+    "kp0102",
+    "rte",
+    "emp"
    ]
   },
   {
@@ -190,6 +207,16 @@
    "date": "2026-12-30",
    "text": "The Kremlin said Putin and Trump agreed by phone to a new round of talks in Abu Dhabi in January.",
    "source": "tass-ushakov"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "The 48-hour New Year truce ended. Ukraine said Russian attacks had killed 16 civilians during it, and Russia accused Ukraine of thousands of violations.",
+   "source": "kp0102"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Russia resumed missile and long-range drone attacks overnight, hitting an apartment block in Sumy and injuring 10 people, local officials said.",
+   "source": "emp"
   }
  ],
  "people": [
@@ -836,6 +863,21 @@
   "hcfr": {
    "name": "Council on Foreign Relations, conflict tracker on Ukraine",
    "url": "https://www.cfr.org/global-conflict-tracker/conflict/conflict-ukraine",
+   "kind": "news"
+  },
+  "kp0102": {
+   "name": "Kyiv Post, General Staff and Air Force figures of January 2",
+   "url": "https://www.kyivpost.com/post/94360",
+   "kind": "news"
+  },
+  "rte": {
+   "name": "RTE, Irish public broadcaster, on the end of the New Year truce",
+   "url": "https://www.rte.ie/news/world/2027/0102/1604487-ukraine-russia/",
+   "kind": "news"
+  },
+  "emp": {
+   "name": "Euromaidan Press, Ukrainian news site, on the strikes after the truce",
+   "url": "https://euromaidanpress.com/2027/01/02/russia-resumes-missile-and-long-range-drone-strikes-hitting-a-sumy-apartment-block-within-an-hour-of-the-us-hailing-new-year-truces-lull-as-a-notable-milestone/",
    "kind": "news"
   }
  },

@@ -6,8 +6,8 @@
  "lon": 69.9,
  "began": "February 2026",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "Pakistan's military chiefs again demanded action against militants on December 30, a week after its air strikes killed civilians in eastern Afghanistan.",
+ "updated": "2027-01-02",
+ "line": "Pakistan's military said it killed 30 militants near the Afghan border on January 1, a day after it reported losing 23 soldiers in clashes. It blames militants sheltered in Afghanistan, which the Taliban deny.",
  "summary": "Pakistan says militants who attack its people are sheltered by the Taliban government in Kabul, and has bombed targets in Afghanistan since February 2026. The Taliban deny hosting them, say the strikes kill civilians, and have hit back across the border. Fighting eased in mid-November but flared again in December, and there is no agreed truce.",
  "toll": "The UN mission counted more than 1,100 civilian deaths and injuries in Afghanistan from cross-border violence in 2026 by late September, and a Pakistani think tank counted 1,565 people killed in Pakistan in 2026 in militant attacks and security responses, not including militants.",
  "tollSource": "ap-oct",
@@ -203,6 +203,16 @@
    "date": "2026-12-30",
    "text": "Pakistan's service chiefs urged the Taliban to take sustained action against militant sanctuaries.",
    "source": "geo"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Pakistan's military said 23 soldiers and 45 fighters had been killed in Balochistan and Khyber Pakhtunkhwa, including 18 soldiers at a post near Noshki.",
+   "source": "ajpk"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Pakistan's military said it killed 30 Pakistani Taliban militants in raids in North Waziristan and Bannu.",
+   "source": "anpk"
   }
  ],
  "people": [
@@ -577,6 +587,16 @@
   "haj": {
    "name": "Al Jazeera, on the truce under strain",
    "url": "https://www.aljazeera.com/news/2026/4/28/war-crime-afghan-pakistan-truce-under-strain-after-university-strike",
+   "kind": "news"
+  },
+  "ajpk": {
+   "name": "Al Jazeera, on clashes in two border provinces",
+   "url": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces",
+   "kind": "news"
+  },
+  "anpk": {
+   "name": "Arab News Pakistan, on raids in the northwest",
+   "url": "https://www.arabnews.pk/pakistan/pakistan-military-says-30-militants-killed-in-counterterror-operations-in-northwest-3011723",
    "kind": "news"
   }
  },

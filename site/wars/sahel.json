@@ -6,7 +6,7 @@
  "lon": -2.5,
  "began": "2012 (new nationwide offensive since April 2026)",
  "status": "Active",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "line": "Mali's army and its Russian partners hold the northern city of Kidal again, but al-Qaeda-linked fighters are blockading towns and drone attacks are rising on all sides.",
  "summary": "Mali's military government is fighting JNIM, a group linked to al-Qaeda, and the Azawad Liberation Front (FLA), a Tuareg-led separatist movement. The two groups launched joint attacks in April 2026 that killed the defence minister and took the northern city of Kidal. The army, backed by Russia's Africa Corps, retook Kidal in October, while neighbours Burkina Faso and Niger face the same jihadist groups.",
  "toll": "The UN reports about 8,700 people killed in Burkina Faso, Mali and western Niger in the first nine months of 2026 and more than 3 million displaced, the Associated Press said on December 23.",
@@ -152,6 +152,11 @@
    "date": "2026-12-23",
    "text": "The rulers of Mali, Burkina Faso and Niger met in Burkina Faso, and Niger's leader took over the chair of their alliance.",
    "source": "apaes"
+  },
+  {
+   "date": "2026-12-30",
+   "text": "A convoy of 59 fuel trucks reached Mali's Mopti region under army escort, the trade authority said. Jihadist fighters have been attacking fuel convoys since 2025.",
+   "source": "mopti"
   }
  ],
  "people": [
@@ -500,6 +505,11 @@
   "haj": {
    "name": "Al Jazeera, Mali one week after the April attacks",
    "url": "https://www.aljazeera.com/news/2026/5/5/whats-happening-in-mali-one-week-after-attack-by-armed-groups-all-we-know",
+   "kind": "news"
+  },
+  "mopti": {
+   "name": "Bamada.net, Malian news site, on a fuel convoy (in French)",
+   "url": "https://bamada.net/mali-carburant-59-citernes-mopti",
    "kind": "news"
   }
  },
