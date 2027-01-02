@@ -6,7 +6,7 @@
  "lon": 38.8,
  "began": "September 2026 (renewed; earlier war 2020 to 2022)",
  "status": "Active",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "line": "Ethiopia's army holds Tigray's main cities, but Tigrayan fighters are carrying out ambushes near the Eritrean border and there is no ceasefire.",
  "summary": "Fighting resumed on September 23, 2026 between Ethiopia's federal government and an alliance led by the Tigray People's Liberation Front (TPLF), four years after a peace deal ended their last war. Federal forces took the regional capital, Mekelle, in early October and set up an interim administration that the TPLF rejects. Ethiopia accuses Eritrea of joining the war, Eritrea accuses Ethiopia of aggression, and the two have cut diplomatic ties.",
  "toll": "There is no verified toll for the renewed war: a doctor told the BBC that 52 civilians were killed in and around Alamata in three days in late September. UNHCR counted 761,284 displaced people in Tigray at the end of August 2026, before the fighting resumed.",
@@ -195,6 +195,11 @@
    "date": "2026-12-27",
    "text": "Sudan declared Ethiopia an aggressor state over fighting on their shared border, adding to regional tension.",
    "source": "intelli"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Ethiopia accused Eritrea of sending armed brigades into Sudan and said a Tigrayan force had moved to the Sudanese town of Doka, near the border. Sudan said there was no evidence for either claim.",
+   "source": "rmet"
   }
  ],
  "people": [
@@ -450,7 +455,7 @@
    "id": "guterres",
    "name": "António Guterres",
    "initials": "AG",
-   "role": "UN Secretary-General",
+   "role": "UN Secretary-General until December 31, 2026",
    "side": "others",
    "country": "United Nations",
    "x": null,
@@ -581,6 +586,11 @@
   "haj2": {
    "name": "Al Jazeera, on fighting widening across Ethiopia",
    "url": "https://www.aljazeera.com/news/2026/9/24/fighting-widens-across-ethiopia-as-tigray-clashes-escalate",
+   "kind": "news"
+  },
+  "rmet": {
+   "name": "Reuters via Arab News, on the Sudan border dispute",
+   "url": "https://arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393",
    "kind": "news"
   }
  },

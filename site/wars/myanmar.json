@@ -6,7 +6,7 @@
  "lon": 96.0,
  "began": "February 2021",
  "status": "Active",
- "updated": "2026-12-30",
+ "updated": "2027-01-02",
  "line": "The military-backed government ended three days of regional peace meetings on December 30 without the main armed groups, while its air strikes continued.",
  "summary": "The military seized power in February 2021 and has fought pro-democracy forces and ethnic armies since. Its former chief, Min Aung Hlaing, became president in April 2026 after an election that UN experts called a sham. The military is pressing offensives and offering talks, which the main resistance groups reject while the bombing goes on.",
  "toll": "The monitoring group ACLED had counted at least 100,114 deaths since the 2021 coup by July 2026, and UN refugee agency figures cited in December show over 4 million people displaced inside the country.",
@@ -164,6 +164,11 @@
    "date": "2026-12-28",
    "text": "The government opened three days of regional peace meetings without the main ethnic armies.",
    "source": "irr-talks"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Mizzima reported that a military air strike on Lai Tui village in Chin State had killed six civilians, three of them children.",
+   "source": "mizz"
   }
  ],
  "people": [
@@ -538,6 +543,11 @@
   "haj": {
    "name": "Al Jazeera, Myanmar's war as elections are held",
    "url": "https://www.aljazeera.com/news/2025/12/27/whats-happening-in-myanmars-civil-war-as-military-holds-elections",
+   "kind": "news"
+  },
+  "mizz": {
+   "name": "Mizzima, independent Myanmar news outlet, on a strike in Chin State",
+   "url": "https://eng.mizzima.com/2027/01/01/42538",
    "kind": "news"
   }
  },

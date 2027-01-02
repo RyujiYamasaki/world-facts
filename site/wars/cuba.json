@@ -6,8 +6,8 @@
  "lon": -82.4,
  "began": "December 28, 2026",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "US jets hit a site in the port of Havana on December 28. Cuba has cut diplomatic ties, and the two governments disagree on whether they are even talking.",
+ "updated": "2027-01-02",
+ "line": "The US is moving forces into place for a possible second strike on Cuba, the Wall Street Journal reports, but Trump has not decided. Cuba denies being a threat and has cut diplomatic ties.",
  "summary": "US jets struck a shipyard and warehouses in the port of Havana before dawn on December 28. Washington says they held attack drones and missiles. Cuba denies having offensive weapons, has cut diplomatic relations and says it will defend itself but not attack.",
  "toll": "Díaz-Canel says one person was wounded, while the US ambassador to the UN says there were no civilian or military casualties.",
  "tollSource": "cbs",
@@ -72,11 +72,13 @@
     "Havana says no",
     "Cuba says it has neither developed nor acquired offensive weapons to attack US territory."
    ],
-   "known": "Al Jazeera reports that Trump gave no evidence. Germany's government said it lacks sufficient evidence to justify the strike.",
+   "known": "Al Jazeera reports that Trump gave no evidence. Germany's government said it lacks sufficient evidence to justify the strike. US intelligence chiefs later told Congress that Cuba was a credible threat, but also that their ability to assess its drone program was limited.",
    "sources": [
     "aje",
     "npr",
-    "ap"
+    "ap",
+    "foxcuba",
+    "nmx"
    ]
   },
   {
@@ -137,6 +139,16 @@
    "date": "2026-12-30",
    "text": "Cuba's UN ambassador says there have been no talks with the US before, during or after the attack.",
    "source": "it"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Trump said he expected the Castro family to leave Cuba and that 'all options are open'. Raúl Castro, 95, said in a New Year statement that Cubans would overcome all obstacles.",
+   "source": "foxcuba"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "The Wall Street Journal reported that the US was moving equipment into place for a possible second round of strikes, and that Trump had not made a final decision.",
+   "source": "nmx"
   }
  ],
  "people": [
@@ -803,7 +815,7 @@
    "id": "guterres",
    "name": "António Guterres",
    "initials": "AG",
-   "role": "UN Secretary-General",
+   "role": "UN Secretary-General until December 31, 2026",
    "advocates": "Wants both countries to stop military action and settle their differences through talks.",
    "detail": "Guterres condemned the strike as a violation of international law. He repeated the call at an emergency Security Council meeting the next day.",
    "wants": [
@@ -1094,6 +1106,16 @@
   "huni": {
    "name": "Univision, timeline of US pressure on Cuba in 2026 (in Spanish)",
    "url": "https://www.univision.com/noticias/estados-unidos/cuba-en-2026-cronologia-de-la-presion-de-trump-las-sanciones-y-el-ataque-de-eeuu",
+   "kind": "news"
+  },
+  "nmx": {
+   "name": "Newsmax via Yahoo News, on a Wall Street Journal report",
+   "url": "https://www.yahoo.com/news/politics/articles/report-us-prepares-possible-2nd-222013211.html",
+   "kind": "news"
+  },
+  "foxcuba": {
+   "name": "Fox News, live updates January 1",
+   "url": "https://foxnews.com/live-news/trump-cuba-war-us-january-1",
    "kind": "news"
   }
  },

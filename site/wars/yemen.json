@@ -6,8 +6,8 @@
  "lon": 44.2,
  "began": "2014 (renewed July 2026)",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "The Houthis and the Saudi-led coalition are trading near-daily strikes, the Houthis are warning shippers away from Saudi Red Sea ports, and about a million people are cut off in Taiz.",
+ "updated": "2027-01-02",
+ "line": "Houthi and Saudi strikes go on almost daily. Houthi media said a Saudi strike killed 11 people north of Sanaa on January 1, and fighting is closing in on Taiz, where about a million people are cut off.",
  "summary": "The Houthis, who hold Yemen's capital Sanaa and much of the north, have fought the internationally recognised government since 2014, with Saudi Arabia leading a coalition on the government's side since 2015. A truce that had mostly held since 2022 collapsed in July 2026. Fighting now covers Yemen's west and the city of Taiz, and Houthi missiles and drones are hitting Saudi airports, ports and energy sites.",
  "toll": "No full count exists for 2026: the UN migration agency recorded 445,890 people displaced in Yemen from January 1 to December 19, and the UN human rights office counted 45 people killed in Taiz governorate alone from August to November.",
  "tollSource": "iom",
@@ -165,6 +165,21 @@
    "date": "2026-12-29",
    "text": "The Houthis claimed attacks on Saudi energy sites and an airport and called for seven Saudi Red Sea ports to be evacuated.",
    "source": "aj30"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Houthi shelling and sniper fire killed six civilians in and around Taiz, a government-linked office said, as the two sides fought over the last part of the mountain above the city.",
+   "source": "ajtaiz"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Houthi-run television said a Saudi strike on housing at a cement factory in Amran, north of Sanaa, killed 11 people. Reuters confirmed the place from video but not who carried it out.",
+   "source": "amran"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Shelling hit a mosque in Taiz at Friday prayers and wounded three people. The government blamed the Houthis, who denied it.",
+   "source": "ajtaiz"
   }
  ],
  "people": [
@@ -581,6 +596,16 @@
   "haj": {
    "name": "Al Jazeera, has Yemen returned to full-scale war",
    "url": "https://www.aljazeera.com/amp/news/2026/10/10/has-yemen-returned-to-full-scale-war",
+   "kind": "news"
+  },
+  "ajtaiz": {
+   "name": "Al Jazeera, report on fighting in Taiz",
+   "url": "https://www.aljazeera.com/news/2027/1/1/government-accuses-houthis-of-shelling-mosque-in-yemens-taiz",
+   "kind": "news"
+  },
+  "amran": {
+   "name": "Reuters via Al-Monitor, on the strike in Amran",
+   "url": "https://www.al-monitor.com/originals/2027/01/yemens-houthi-run-al-masirah-tv-says-11-killed-saudi-airstrike-north-sanaa",
    "kind": "news"
   }
  },

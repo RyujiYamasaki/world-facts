@@ -6,8 +6,8 @@
  "lon": 30.0,
  "began": "April 2023",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "Fighting between Sudan's army and the Rapid Support Forces has reached the Ethiopian border, and Sudan has declared Ethiopia an aggressor state, which Ethiopia rejects.",
+ "updated": "2027-01-02",
+ "line": "Sudan's army chief says he has evidence that attacks on border towns came from Ethiopia, and warns against a war between the two countries. Ethiopia denies backing the Rapid Support Forces and accuses Sudan of shelling its civilians.",
  "summary": "Sudan's army and the paramilitary Rapid Support Forces (RSF) went to war in April 2023 after falling out over merging the RSF into the army. The army holds Khartoum, the north and the east, while the RSF holds almost all of Darfur and runs a rival government from Nyala. No truce is in place, and since December 25 fighting around the border town of Gallabat has drawn in a dispute with Ethiopia.",
  "toll": "UN News says the war is believed to have killed tens of thousands and displaced about 13 million people, as of December 27, 2026; some aid workers put deaths above 200,000, and no full count exists.",
  "tollSource": "un1227",
@@ -81,6 +81,21 @@
     "aj1229why",
     "usborder",
     "st322797"
+   ]
+  },
+  {
+   "q": "Did Sudan's army kill civilians in the Ethiopian town of Metema?",
+   "a": [
+    "Sudan says no",
+    "An adviser to its ruling council called the claim baseless."
+   ],
+   "b": [
+    "Ethiopia says yes",
+    "Its foreign ministry says shelling and drone strikes on December 27 killed scores of civilians."
+   ],
+   "known": "Satellite images reported by Reuters showed fire damage to dozens of buildings in Gallabat, on the Sudanese side, and to some in Metema. They do not show who was responsible.",
+   "sources": [
+    "rmet"
    ]
   },
   {
@@ -188,6 +203,16 @@
    "date": "2026-12-30",
    "text": "RSF drones hit military and civilian sites in Gedaref state at dawn, local sources said, as Ethiopia rejected an Arab League resolution condemning it.",
    "source": "st322921"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Burhan said Sudan had evidence that attacks on Kurmuk, Qeissan and Gallabat were launched from Ethiopia, and warned that a war would serve neither country. He did not make the evidence public.",
+   "source": "dpost"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "Sudan rejected Ethiopia's charge that its forces had killed scores of civilians by shelling the border town of Metema.",
+   "source": "rmet"
   }
  ],
  "people": [
@@ -200,7 +225,7 @@
    "country": "Sudan",
    "x": "aftaburhan",
    "advocates": "He wants the RSF to gather in set areas and give up its weapons before any truce or talks.",
-   "detail": "He leads the army and the military-led government in Khartoum. He says he is not against peace but will fight on to retake Darfur and Kordofan if the RSF refuses to disarm. On December 27 he chaired the meeting that declared Ethiopia an aggressor state.",
+   "detail": "He leads the army and the military-led government in Khartoum. He says he is not against peace but will fight on to retake Darfur and Kordofan if the RSF refuses to disarm. On December 27 he chaired the meeting that declared Ethiopia an aggressor state, and on December 31 he urged it to stop supporting the RSF.",
    "wants": [
     "RSF disarmament first",
     "No truce imposed from outside",
@@ -239,7 +264,8 @@
     "burhantruce",
     "aawsat",
     "st322797",
-    "xburhan"
+    "xburhan",
+    "dpost"
    ],
    "match": [
     "burhan"
@@ -687,6 +713,16 @@
   "haa": {
    "name": "allAfrica, Sudan timeline for April to June 2026",
    "url": "https://allafrica.com/stories/202607060007.html",
+   "kind": "news"
+  },
+  "dpost": {
+   "name": "The Defense Post, on Burhan's speech of December 31",
+   "url": "https://thedefensepost.com/2027/01/01/sudans-army-chief-presses-ethiopia-to-drop-rsf-support-warns-against-war/",
+   "kind": "news"
+  },
+  "rmet": {
+   "name": "Reuters via Arab News, on the shelling of Metema",
+   "url": "https://arabnews.com/middle-east/sudan-denies-ethiopian-charge-of-killing-civilians-by-shelling-border-town-3018393",
    "kind": "news"
   }
  },

@@ -6,9 +6,9 @@
  "lon": 28.8,
  "began": "2022 (M23's current campaign)",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "Rebels led by former president Joseph Kabila and including M23 are closing in on Uvira, while a proposed humanitarian pause has not taken hold.",
- "summary": "Congo's army is fighting a rebel coalition in the east that is built around M23, which has held the city of Goma since January 2025. In October 2026 former president Joseph Kabila took charge of the coalition, now called the Front for the Refoundation of the Nation (FRN). Congo, the United States and the UN say Rwanda backs the rebels, which Rwanda denies, and peace talks through Qatar and Washington have not stopped the fighting.",
+ "updated": "2027-01-02",
+ "line": "Congo's government and the rebels led by former president Joseph Kabila agreed a one-month humanitarian pause from December 31, but new clashes were reported near Uvira and in North Kivu within two days.",
+ "summary": "Congo's army is fighting a rebel coalition in the east that is built around M23, which has held the city of Goma since January 2025. In October 2026 former president Joseph Kabila took charge of the coalition, now called the Front for the Refoundation of the Nation (FRN). Congo, the United States and the UN say Rwanda backs the rebels, which Rwanda denies, and a one-month pause agreed through Qatar-led talks on December 31 is already under strain.",
  "toll": "The UN said on December 8, 2026 that about 860,000 civilians had been affected by displacement in eastern Congo since the previous month; there is no agreed count of deaths in this war.",
  "tollSource": "xinhua",
  "sides": [
@@ -82,6 +82,22 @@
   }
  ],
  "disputes": [
+  {
+   "q": "Who is breaking the humanitarian pause?",
+   "a": [
+    "Local groups near Uvira blame the FRN",
+    "They say rebels attacked army and militia positions at Munanira before dawn on January 2."
+   ],
+   "b": [
+    "The FRN blames a pro-government militia",
+    "It says the Wazalendo fighters of the CMC broke the truce in North Kivu."
+   ],
+   "known": "A source close to the CMC confirmed its attacks and said the Wazalendo had not signed the deal. Radio Okapi reported at least three civilians killed in Rutshuru on January 1.",
+   "sources": [
+    "okuv",
+    "oknk"
+   ]
+  },
   {
    "q": "Does Rwanda back the rebels with troops?",
    "a": [
@@ -197,6 +213,21 @@
    "date": "2026-12-28",
    "text": "Burundi's president, who chairs the African Union, said the FRN was ready to negotiate with the Congolese government.",
    "source": "burundi"
+  },
+  {
+   "date": "2026-12-31",
+   "text": "The government and the FRN announced a one-month humanitarian pause on all active fronts, starting at 10 p.m. and renewable if both agree.",
+   "source": "okdeal"
+  },
+  {
+   "date": "2027-01-01",
+   "text": "Clashes between FRN fighters and pro-government militia in Rutshuru, North Kivu, killed at least three civilians, Radio Okapi reported.",
+   "source": "oknk"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Local groups said the FRN attacked army and militia positions in the highlands of Uvira, and other clashes were reported in Kalehe.",
+   "source": "okuv"
   }
  ],
  "people": [
@@ -595,6 +626,21 @@
   "haj2": {
    "name": "Al Jazeera, on Congo's rival peace efforts",
    "url": "https://www.aljazeera.com/news/2026/11/18/dr-congos-rival-peace-efforts-fail-to-halt-violence-in-the-east",
+   "kind": "news"
+  },
+  "okdeal": {
+   "name": "Radio Okapi, UN-backed Congolese radio, on the humanitarian pause (in French)",
+   "url": "https://www.radiookapi.net/2026/12/31/actualite/securite/guerre-dans-lest-de-la-rdc-le-gouvernement-et-le-frn-conviennent-dune",
+   "kind": "news"
+  },
+  "okuv": {
+   "name": "Radio Okapi, on new clashes in Uvira and Kalehe (in French)",
+   "url": "https://www.radiookapi.net/2027/01/02/actualite/securite/nouveaux-affrontements-signales-uvira-et-kalehe-malgre-lannonce-dune",
+   "kind": "news"
+  },
+  "oknk": {
+   "name": "Radio Okapi, on fighting in North Kivu (in French)",
+   "url": "https://www.radiookapi.net/2027/01/02/actualite/securite/nord-kivu-situation-toujours-volatile-sur-les-lignes-de-front-malgre",
    "kind": "news"
   }
  },

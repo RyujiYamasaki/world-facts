@@ -6,28 +6,30 @@
  "lon": 55.0,
  "began": "February 2026",
  "status": "Escalating",
- "updated": "2026-12-30",
- "line": "Iran is hitting tankers around the Strait of Hormuz and vows to break the US blockade, while large-scale US and Israeli air strikes on Iran stay paused and direct talks have not begun.",
- "summary": "The US and Israel launched strikes on Iran on February 28, 2026, killing Supreme Leader Ali Khamenei, and Iran struck back at Israel, US bases and Gulf states. A June agreement collapsed within weeks, and the US restarted a naval blockade of Iranian ports on July 14. The fight is now mostly at sea, with Iran restricting traffic through Hormuz and both sides saying the other must move first.",
- "toll": "Counts differ and most date from the spring: Iran's government reported 3,528 people killed there and the rights group HRANA 3,684, while the UN shipping agency counted at least 26 civilian seafarers killed in the region by early December.",
- "tollSource": "cas",
+ "updated": "2027-01-02",
+ "line": "The US and Israel resumed large-scale air strikes on Iran overnight into January 2. Iran is firing missiles and drones at Israel and Gulf states, and it is not confirmed whether its supreme leader is alive.",
+ "summary": "The US and Israel launched strikes on Iran on February 28, 2026, killing Supreme Leader Ali Khamenei, and Iran struck back at Israel, US bases and Gulf states. A June agreement collapsed within weeks, the US restarted a naval blockade on July 14, and the fight moved mostly to sea. On January 2, 2027 the US and Israel resumed heavy bombing across most of Iran, and Iran struck back around the region.",
+ "toll": "Iran's health ministry counted 97 people killed and 389 injured in the new strikes by January 2, 2027, and Saudi Arabia said falling debris from intercepted missiles killed 12 in Riyadh. Earlier counts differ: Iran's government reported 3,528 people killed there and the rights group HRANA 3,684, mostly in the spring of 2026.",
+ "tollSource": "abcau",
  "sides": [
   {
    "id": "us-israel",
    "name": "United States and Israel",
    "short": "US and Israel",
    "with": "Gulf states host US forces and have come under Iranian fire; the UK and others give defensive support",
-   "case": "The US and Israel say the war was needed to stop Iran getting a nuclear weapon and to weaken its missiles and allied armed groups. Washington says the blockade is a way to force a deal without more bombing, and that its navy is keeping world shipping moving. Israel says it will also act if Iran develops chemical weapons or enriches uranium to weapons grade.",
+   "case": "The US and Israel say the war was needed to stop Iran getting a nuclear weapon and to weaken its missiles and allied armed groups. Trump says he ordered the January strikes because Iran was attacking shipping, building chemical weapons and plotting to kill US officials. Israel says diplomacy was exhausted and that it aims to weaken Iran's nuclear and military power for the long term.",
    "wants": [
     "No Iranian nuclear or chemical weapons",
     "Free passage through Hormuz",
-    "A deal on US terms, with no upfront sanctions relief"
+    "Iran's military power weakened for the long term"
    ],
    "sources": [
     "axmeet",
     "cbsnov",
     "axletter",
-    "toi23"
+    "toi23",
+    "abcau",
+    "ajnow"
    ]
   },
   {
@@ -35,8 +37,9 @@
    "name": "Iran",
    "short": "Iran",
    "with": "Allied with Hezbollah, Yemen's Houthis and Iraqi armed groups",
-   "case": "Iran says it was attacked without cause in the middle of diplomacy and is defending itself under international law. It says the blockade is itself an act of war that cuts off nearly 90 million people. It says ships must follow its rules in Hormuz until the blockade ends, and that it will talk once its conditions are met.",
+   "case": "Iran says it was attacked without cause in the middle of diplomacy and is defending itself under international law. It says the blockade is itself an act of war that cuts off nearly 90 million people. It denies seeking chemical weapons, says the new strikes came just as it was about to host regional talks, and says it will decide when the fighting ends.",
    "wants": [
+    "An end to US and Israeli strikes",
     "End of the naval blockade",
     "Sanctions lifted",
     "An end to fighting on all fronts, including Lebanon",
@@ -47,7 +50,9 @@
     "saudig",
     "ibt",
     "arx2",
-    "pzx"
+    "pzx",
+    "ajpledge",
+    "ajnext"
    ]
   },
   {
@@ -59,7 +64,7 @@
    "wants": [
     "Direct or indirect talks",
     "Safe passage for ships",
-    "No return to full-scale strikes"
+    "An end to the new strikes"
    ],
    "sources": [
     "qatar",
@@ -68,6 +73,39 @@
   }
  ],
  "disputes": [
+  {
+   "q": "Was Supreme Leader Mojtaba Khamenei killed on January 2?",
+   "a": [
+    "US and Israel say possibly",
+    "Israel says it struck him in Mashhad and is still checking the result. Trump put the chance that he was killed at '50-50, maybe 70-30'."
+   ],
+   "b": [
+    "Iran says he is alive",
+    "Foreign Minister Araghchi told CNN he was 'confident that he is fine' but had not been in contact with him himself."
+   ],
+   "known": "No independent confirmation or public appearance had been reported when this page was updated on January 2. Iran did confirm the deaths of his senior adviser Saeed Jalili and the diplomat Ali Bagheri Kani.",
+   "sources": [
+    "week",
+    "ajnow",
+    "abcau",
+    "ajnext"
+   ]
+  },
+  {
+   "q": "Was Iran preparing chemical attacks?",
+   "a": [
+    "Trump says yes",
+    "He says Iran was quickly building chemical weapons and planned to spread fentanyl over cities."
+   ],
+   "b": [
+    "Iran says no",
+    "Its foreign minister rejected the accusations."
+   ],
+   "known": "The White House released intelligence documents. ABC News Australia reported that they do not describe a specific plot against the US and draw on information that was already public.",
+   "sources": [
+    "abcau"
+   ]
+  },
   {
    "q": "Why are tankers burning in the Strait of Hormuz?",
    "a": [
@@ -118,7 +156,7 @@
    ]
   },
   {
-   "q": "Who is holding up talks?",
+   "q": "Who held up talks before the January strikes?",
    "a": [
     "US says Iran",
     "Trump says Iran is 'desperate' for a deal, and US officials wrote to Tehran in December proposing direct talks within days."
@@ -127,11 +165,12 @@
     "Iran says the US",
     "Iran's foreign ministry says the letter was meant to 'create the impression' that Washington wants diplomacy while it keeps the blockade."
    ],
-   "known": "Axios reported that the letter offered no immediate relief from sanctions or the blockade. An outlet close to the Revolutionary Guard said Iran ignored it. Qatar says mediation continues.",
+   "known": "Axios reported that the letter offered no immediate relief from sanctions or the blockade. An outlet close to the Revolutionary Guard said Iran ignored it. Qatar was still passing messages in December. Iran was due to host regional foreign ministers on January 3.",
    "sources": [
     "axletter",
     "ibt",
-    "qatar"
+    "qatar",
+    "ajpledge"
    ]
   }
  ],
@@ -185,6 +224,21 @@
    "date": "2026-12-30",
    "text": "A tanker was hit entering the Strait of Hormuz, and an adviser to Iran's supreme leader said the strait would not reopen.",
    "source": "gulf30"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "The US and Israel launched large-scale strikes on Iran again after a lull of months, hitting Tehran, Mashhad, Isfahan and the Fordow nuclear site. Iran confirmed that Saeed Jalili, a senior adviser to the supreme leader, was killed.",
+   "source": "ajnext"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Iran fired missiles and drones at Israel and Gulf states and hit US embassies, including those in Riyadh and Baghdad. Saudi Arabia said 12 people were killed in Riyadh after missiles were intercepted.",
+   "source": "abcau"
+  },
+  {
+   "date": "2027-01-02",
+   "text": "Tanker traffic through the Strait of Hormuz all but stopped, Bloomberg reported, and Iran threatened to hit tankers and ports that load cargo.",
+   "source": "bbg"
   }
  ],
  "people": [
@@ -196,17 +250,25 @@
    "side": "us-israel",
    "country": "United States",
    "x": null,
-   "advocates": "Trump wants Iran to accept a deal that rules out nuclear weapons, using the blockade as pressure and keeping the threat of new strikes.",
-   "detail": "He ordered the first strikes on February 28 with Israel. In December he swung between saying no agreement was needed and saying one was very close. He posts mainly on Truth Social as realDonaldTrump, and he blames Democrats for making a deal harder.",
+   "advocates": "Trump wants to use force until Iran can no longer threaten the US, Israel or shipping, and says the campaign has no time limit.",
+   "detail": "He ordered the first strikes on February 28 with Israel. In December he swung between saying no agreement was needed and saying one was very close, and on January 1 he announced new joint strikes. He posts mainly on Truth Social as realDonaldTrump.",
    "wants": [
-    "No Iranian nuclear weapon",
-    "Keep the blockade",
-    "A deal on US terms"
+    "No Iranian nuclear or chemical weapons",
+    "The Revolutionary Guard broken",
+    "Open shipping in Hormuz"
    ],
    "lean": 2,
    "leanLabel": "Right",
    "leanWhy": "He leads the Republican Party, the main right-wing party in the US.",
    "quotes": [
+    {
+     "text": "It’s going to go on a long time, whatever it takes",
+     "where": "Interview with Fox News, on the new strikes",
+     "via": "interview",
+     "date": "2027-01-01",
+     "post": null,
+     "source": "ajnext"
+    },
     {
      "text": "We are on the one yard line with Iran",
      "where": "",
@@ -236,7 +298,8 @@
     "truth",
     "axmeet",
     "cbsdec",
-    "ibt"
+    "ibt",
+    "ajnext"
    ],
    "match": [
     "trump",
@@ -288,8 +351,8 @@
    "side": "us-israel",
    "country": "Israel",
    "x": "gadi_eisenkot",
-   "advocates": "Eisenkot wants to stop Iran's nuclear and chemical weapons work in close step with Washington, rather than make regime change the goal.",
-   "detail": "He is a former military chief who heads the Yashar party and leads a minority government. Israeli media reported that he and Trump agreed on 'red lines' that would trigger military action. He denies his government cancelled a strike that Netanyahu had ordered.",
+   "advocates": "Eisenkot wants to weaken Iran's nuclear and military power for the long term, in close step with Washington.",
+   "detail": "He is a former military chief who heads the Yashar party and leads a minority government. Israeli media reported that he and Trump agreed on 'red lines' that would trigger military action. On January 2 he said diplomacy had been exhausted and that Israel had joined the US in new strikes.",
    "wants": [
     "No nuclear or chemical weapons in Iran",
     "Coordination with the US"
@@ -310,7 +373,8 @@
    "sources": [
     "toi23",
     "ajc",
-    "axmeet"
+    "axmeet",
+    "ajnow"
    ],
    "match": [
     "eisenkot",
@@ -364,7 +428,7 @@
    "country": "Iran",
    "x": "MKhamenei_ir",
    "advocates": "Khamenei wants Iran to hold out against the US and Israel and to keep its people united against them.",
-   "detail": "He was named leader on March 8 after his father, Ali Khamenei, was killed in the opening strikes. He communicates mostly through written messages and posts. In December he urged unity between Sunni and Shia Muslims and warned against losing sight of the main enemy.",
+   "detail": "He was named leader on March 8 after his father, Ali Khamenei, was killed in the opening strikes. He communicates mostly through written messages and posts. Israel says it targeted him in Mashhad on January 2, 2027. Iran says he is alive, and there is no independent confirmation.",
    "wants": [
     "No surrender to US pressure",
     "National and religious unity"
@@ -393,7 +457,8 @@
    "sources": [
     "mkx",
     "prensa",
-    "ctp9"
+    "ctp9",
+    "week"
    ],
    "match": [
     "mojtaba khamenei",
@@ -455,7 +520,7 @@
    "side": "iran",
    "country": "Iran",
    "x": "araghchi",
-   "advocates": "Araghchi says Iran will return to diplomacy if the US meets its conditions first, and warns that Iran will keep fighting if not.",
+   "advocates": "Araghchi says the new strikes broke international law and that US pressure leads nowhere. Before them, he said Iran would return to diplomacy if the US met its conditions first.",
    "detail": "He is Iran's main public voice abroad and posts often in English. He said in December that messages were being passed with Washington but that no serious negotiation was under way. He says Iran's terms will harden if fighting gets worse.",
    "wants": [
     "An end to war on all fronts",
@@ -465,6 +530,14 @@
    "leanLabel": "Career diplomat",
    "leanWhy": "He is a career diplomat in a system without Western-style parties.",
    "quotes": [
+    {
+     "text": "I am confident that he is fine and you will see soon",
+     "where": "Interview with CNN, on Supreme Leader Mojtaba Khamenei",
+     "via": "interview",
+     "date": "2027-01-02",
+     "post": null,
+     "source": "abcau"
+    },
     {
      "text": "Iran is prepared to give diplomacy another chance if we see strong evidence of a sincere desire by US to build trust & reach a just solution. But if US chooses war over diplomacy, it'll certainly result in an even greater strategic failure.",
      "where": "",
@@ -485,7 +558,8 @@
    "sources": [
     "arx",
     "arx2",
-    "qatar"
+    "qatar",
+    "abcau"
    ],
    "match": [
     "araghchi",
@@ -501,7 +575,7 @@
    "side": "iran",
    "country": "Iran",
    "x": "drpezeshkian",
-   "advocates": "Pezeshkian says Iran is ready for dialogue but will not give up what it sees as its legal rights.",
+   "advocates": "Pezeshkian promises a crushing response to the new strikes and calls for unity. Before them, he said Iran was ready for dialogue but would not give up what it sees as its legal rights.",
    "detail": "He signed the June agreement with Trump that later collapsed. He has a softer public tone than Iran's security chiefs, but the supreme leader has the final say. His government is also facing inflation above 90 percent.",
    "wants": [
     "Dialogue without threats",
@@ -511,6 +585,14 @@
    "leanLabel": "Moderate within the system",
    "leanWhy": "He favours talks more openly than Iran's security officials, but the Western left to right scale does not fit Iran's system.",
    "quotes": [
+    {
+     "text": "Iran's response to the aggressors will be crushing, and the will of the Iranian nation is invincible.",
+     "where": "Statement published by state broadcaster IRIB (translated)",
+     "via": "statement",
+     "date": "2027-01-02",
+     "post": null,
+     "source": "jpz"
+    },
     {
      "text": "Iran seeks nothing beyond its rights, what it is entitled to, under international law.",
      "where": "",
@@ -532,7 +614,8 @@
     "pzx",
     "pzr",
     "iranintl30",
-    "mou"
+    "mou",
+    "jpz"
    ],
    "match": [
     "pezeshkian",
@@ -585,7 +668,7 @@
    "country": "United Nations",
    "x": "antonioguterres",
    "advocates": "Guterres wants ships and crews protected, free passage through Hormuz and a negotiated end to the war.",
-   "detail": "He has criticised attacks by the US, Israel and Iran alike. His term ends with the year. Catherine Pollard of Guyana takes over as caretaker on January 1 because the Security Council has not agreed on a permanent successor.",
+   "detail": "He has criticised attacks by the US, Israel and Iran alike. His term ended with 2026. Catherine Pollard of Guyana was due to take over as caretaker on January 1 because the Security Council has not agreed on a permanent successor.",
    "wants": [
     "Free navigation",
     "No attacks on civilian ships",
@@ -805,6 +888,41 @@
   "hgs": {
    "name": "GlobalSecurity.org, Iran war update for July 30",
    "url": "https://www.globalsecurity.org/military/ops/iran-war-20260730.htm",
+   "kind": "news"
+  },
+  "ajnow": {
+   "name": "Al Jazeera, what we know about the January strikes",
+   "url": "https://www.aljazeera.com/news/2027/1/2/us-and-israel-attack-iran-again-what-we-know-so-far",
+   "kind": "news"
+  },
+  "ajnext": {
+   "name": "Al Jazeera, analysis of the January strikes",
+   "url": "https://www.aljazeera.com/features/2027/1/2/as-us-israel-resume-strikes-on-iran-what-happens-next",
+   "kind": "news"
+  },
+  "abcau": {
+   "name": "ABC News Australia, live updates January 2",
+   "url": "https://www.abc.net.au/news/2027-01-02/explosions-heard-iran-tehran-mashhad-donald-trump-us/107551110",
+   "kind": "news"
+  },
+  "jpz": {
+   "name": "Jerusalem Post, report on Pezeshkian's statement",
+   "url": "https://www.jpost.com/middle-east/iran-news/article-920100",
+   "kind": "news"
+  },
+  "bbg": {
+   "name": "LB.ua, Ukrainian news site, citing Bloomberg on Hormuz shipping",
+   "url": "https://en.lb.ua/news/2027/01/02/57304_bloomberg_shipping_through.html",
+   "kind": "news"
+  },
+  "week": {
+   "name": "The Week, Indian magazine, on Khamenei's fate",
+   "url": "https://www.theweek.in/news/middle-east/2027/01/02/is-mojtaba-khamenei-alive-what-we-know-so-far-as-irgc-head-general-vahidi.html",
+   "kind": "news"
+  },
+  "ajpledge": {
+   "name": "Al Jazeera, report from Tehran on Iran's response",
+   "url": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials",
    "kind": "news"
   }
  },
